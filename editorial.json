@@ -1,7 +1,7 @@
 {
   "masthead": "The FM Times",
   "edition": "Global FM & AI Edition",
-  "colophon": "The FM Times · Automated global facilities management broadsheet. All news links are pulled directly from live publisher RSS feeds (Facilities Dive, FMLink, Google News Wire) with zero fabricated URLs. Refreshed automatically every 6 hours via GitHub Actions.",
+  "colophon": "The FM Times · Global English-speaking facilities management broadsheet covering US, Canada, UK & Ireland, English-business Europe, UAE/GCC, India, Australia & New Zealand, Singapore, and South Africa (excluding China & Japan). All news links come directly from live publisher RSS feeds and auto-refresh every 6 hours via GitHub Actions.",
   "thesis": [
     {
       "id": "H1 · MESSY MIDDLE",

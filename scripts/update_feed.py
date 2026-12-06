@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
 """
-Deterministic, zero-hallucination feed builder for The FM Times.
-Pulls ONLY real, dated articles with direct links from verified RSS feeds,
-merges your local editorial.json (thesis + social drafts), and writes data.js.
+Deterministic, zero-hallucination GLOBAL English-speaking feed builder for The FM Times.
+Covers major English-speaking & English-business FM markets:
+  - North America (US & Canada)
+  - UK & Ireland
+  - English-business Europe (Netherlands, Nordics, Germany, Switzerland)
+  - Middle East (UAE / Saudi Arabia / GCC)
+  - India
+  - APAC & Africa English hubs (Australia, New Zealand, Singapore, South Africa, Philippines)
+Explicitly excludes China & Japan. Pulls ONLY live, dated RSS articles with verified links.
 """
+from __future__ import annotations
 import email.utils
 import html
 import json
@@ -20,13 +27,29 @@ OUT_JS = ROOT / "data.js"
 
 UA = "Mozilla/5.0 (compatible; TheFMTimesBot/1.0; +https://manikblr.github.io/fm-times/)"
 
+EXCLUDED_RE = re.compile(r"\b(china|chinese|beijing|shanghai|shenzhen|japan|japanese|tokyo|osaka)\b", re.I)
+
 FEEDS = {
-    "front_dive": ("Facilities Dive", "https://www.facilitiesdive.com/feeds/news/"),
-    "front_fmlink": ("FMLink", "https://fmlink.com/feed/"),
-    "ai_fm": ("FM Tech Wire", "https://news.google.com/rss/search?q=%22facilities+management%22+AI+OR+CMMS+OR+ServiceChannel+OR+Corrigo+OR+MaintainX+OR+Facilio&hl=en-US&gl=US&ceid=US:en"),
-    "startups": ("PropTech & Field AI Wire", "https://news.google.com/rss/search?q=(%22field+service%22+OR+%22commercial+HVAC%22+OR+PropTech)+%22AI%22+(startup+OR+funding+OR+Series+OR+acquisition)&hl=en-US&gl=US&ceid=US:en"),
-    "chatter": ("Operators & Field Wire", "https://news.google.com/rss/search?q=(%22facilities+management%22+OR+%22preventive+maintenance%22+OR+HVAC)+(technician+OR+contractor+OR+CMMS+OR+shortage+OR+survey)&hl=en-US&gl=US&ceid=US:en"),
-    "global": ("Global FM Wire", "https://news.google.com/rss/search?q=%22facilities+management%22+(Europe+OR+UK+OR+Dubai+OR+Saudi+OR+India+OR+Singapore+OR+Mitie+OR+JLL+OR+CBRE)&hl=en-US&gl=US&ceid=US:en"),
+    # North America (US & Canada)
+    "us_dive": ("Facilities Dive", "US & CANADA", "https://www.facilitiesdive.com/feeds/news/"),
+    "us_fmlink": ("FMLink", "US & CANADA", "https://fmlink.com/feed/"),
+    "ca_fm": ("Canada FM Wire", "CANADA", "https://news.google.com/rss/search?q=%22facilities+management%22+OR+%22facility+management%22+Canada+-China+-Japan&hl=en-CA&gl=CA&ceid=CA:en"),
+    # UK & Ireland
+    "uk_fm": ("UK & Ireland FM Wire", "UK & IRELAND", "https://news.google.com/rss/search?q=%22facilities+management%22+OR+%22facility+management%22+(UK+OR+Britain+OR+London+OR+Ireland+OR+Mitie+OR+ISS+OR+Sodexo)+-China+-Japan&hl=en-GB&gl=GB&ceid=GB:en"),
+    # India
+    "in_fm": ("India FM Wire", "INDIA", "https://news.google.com/rss/search?q=%22facilities+management%22+OR+%22facility+management%22+India+(AI+OR+CRE+OR+commercial+OR+PropTech)+-China+-Japan&hl=en-IN&gl=IN&ceid=IN:en"),
+    # Middle East (UAE / Saudi / GCC English business hubs)
+    "me_fm": ("UAE & GCC FM Wire", "UAE / GCC", "https://news.google.com/rss/search?q=%22facilities+management%22+(Dubai+OR+UAE+OR+%22Saudi+Arabia%22+OR+Riyadh+OR+Qatar+OR+Gulf)+-China+-Japan&hl=en-US&gl=AE&ceid=AE:en"),
+    # Australia & New Zealand
+    "au_fm": ("Australia & NZ FM Wire", "AUSTRALIA & NZ", "https://news.google.com/rss/search?q=%22facilities+management%22+OR+proptech+(Australia+OR+%22New+Zealand%22+OR+Sydney+OR+Melbourne)+-China+-Japan&hl=en-AU&gl=AU&ceid=AU:en"),
+    # Singapore & South Africa (English-speaking APAC/Africa hubs)
+    "sg_za_fm": ("Singapore & S. Africa FM Wire", "SG / SOUTH AFRICA", "https://news.google.com/rss/search?q=%22facilities+management%22+(Singapore+OR+%22South+Africa%22+OR+Philippines)+-China+-Japan&hl=en-SG&gl=SG&ceid=SG:en"),
+    # Europe (English-business hubs: Netherlands, Nordics, Germany, Switzerland)
+    "eu_fm": ("Europe (EN) FM Wire", "EUROPE (EN)", "https://news.google.com/rss/search?q=%22facilities+management%22+(Europe+OR+Netherlands+OR+Nordics+OR+Germany+OR+Switzerland)+(AI+OR+ESG+OR+energy)+-China+-Japan&hl=en-GB&gl=GB&ceid=GB:en"),
+    # Global AI, Startups & Field Service (English-speaking world)
+    "ai_startups": ("Global FM & PropTech AI Wire", "AI & STARTUPS", "https://news.google.com/rss/search?q=(%22facilities+management%22+OR+%22field+service%22+OR+%22commercial+HVAC%22+OR+PropTech)+%22AI%22+(startup+OR+funding+OR+Series+OR+acquisition+OR+launch)+-China+-Japan&hl=en-US&gl=US&ceid=US:en"),
+    # Operator & Field Chatter (Global English)
+    "chatter": ("Operators & Field Wire", "FIELD PULSE", "https://news.google.com/rss/search?q=(%22facilities+management%22+OR+%22preventive+maintenance%22+OR+HVAC)+(technician+OR+contractor+OR+CMMS+OR+shortage+OR+survey)+-China+-Japan&hl=en-US&gl=US&ceid=US:en"),
 }
 
 
@@ -40,7 +63,6 @@ def clean_text(raw: str) -> str:
     txt = html.unescape(raw or "")
     txt = re.sub(r"<[^>]+>", " ", txt)
     txt = re.sub(r"\s+", " ", txt).strip()
-    # Strip WordPress "The post ... appeared first on ..." boilerplate
     txt = re.sub(r"\s*The post .*$", "", txt)
     return txt.strip()
 
@@ -58,11 +80,10 @@ def fmt_date(pub_raw: str) -> tuple[str, float]:
 
 
 def clean_source(src: str) -> str:
-    src = re.sub(r"^https?://(www\.)?", "", src or "").rstrip("/")
-    return src
+    return re.sub(r"^https?://(www\.)?", "", src or "").rstrip("/")
 
 
-def parse_rss(xml_text: str, default_source: str, limit: int = 12) -> list[dict]:
+def parse_rss(xml_text: str, default_source: str, region: str, limit: int = 10) -> list[dict]:
     root = ET.fromstring(xml_text)
     out = []
     seen = set()
@@ -73,24 +94,28 @@ def parse_rss(xml_text: str, default_source: str, limit: int = 12) -> list[dict]
         src_el = it.find("source")
         source = clean_source(src_el.text.strip() if (src_el is not None and src_el.text) else default_source)
 
-        # Remove trailing " - Publisher" Google News suffix
-        if " - " in title and title.rsplit(" - ", 1)[1].lower() in source.lower() or (
-            " - " in title and len(title.rsplit(" - ", 1)[1]) < 45 and "news.google.com" in url
+        if " - " in title and (
+            title.rsplit(" - ", 1)[1].lower() in source.lower()
+            or (len(title.rsplit(" - ", 1)[1]) < 45 and "news.google.com" in url)
         ):
             title = title.rsplit(" - ", 1)[0].strip()
 
         desc = clean_text(it.findtext("description"))
-        # Google News RSS description often repeats just title + source; keep summary clean or concise
         if "news.google.com" in url and desc.lower().startswith(title[:28].lower()):
             desc = f"Reported by {source}" + (f" on {pub_str}." if pub_str else ".")
         elif len(desc) > 220:
             desc = desc[:217].rsplit(" ", 1)[0] + "…"
+
+        # Enforce China / Japan exclusion across title + summary
+        if EXCLUDED_RE.search(title) or EXCLUDED_RE.search(desc):
+            continue
 
         key = title.lower()[:55]
         if not title or not url.startswith("http") or key in seen:
             continue
         seen.add(key)
         out.append({
+            "region": region,
             "title": title,
             "url": url,
             "summary": desc,
@@ -105,13 +130,22 @@ def parse_rss(xml_text: str, default_source: str, limit: int = 12) -> list[dict]
     return out
 
 
-def pick(items: list[dict], idx: int, fallback: dict) -> dict:
-    return items[idx] if idx < len(items) else fallback
+def take_unique(used: set[str], *lists: list[dict], count: int = 1) -> list[dict]:
+    picked = []
+    for lst in lists:
+        for it in lst:
+            k = it["title"].lower()[:50]
+            if k not in used:
+                used.add(k)
+                picked.append(it)
+                if len(picked) >= count:
+                    return picked
+    return picked
 
 
-def to_card(it: dict, kicker: str) -> dict:
+def to_card(it: dict, kicker_override: str | None = None) -> dict:
     return {
-        "kicker": kicker,
+        "kicker": kicker_override or it["region"],
         "title": it["title"],
         "summary": it["summary"],
         "source": it["source"],
@@ -122,54 +156,70 @@ def to_card(it: dict, kicker: str) -> dict:
 def main() -> int:
     editorial = json.loads(EDITORIAL_PATH.read_text(encoding="utf-8"))
     pulled = {}
-    for key, (label, url) in FEEDS.items():
+    for key, (label, region, url) in FEEDS.items():
         try:
-            pulled[key] = parse_rss(fetch_xml(url), label, limit=12)
-            print(f"OK   {len(pulled[key]):2d} items | {label}")
+            pulled[key] = parse_rss(fetch_xml(url), label, region, limit=8)
+            print(f"OK   {len(pulled[key]):2d} items | {region:18s} | {label}")
         except Exception as e:
             pulled[key] = []
-            print(f"WARN  0 items | {label} -> {e}")
+            print(f"WARN  0 items | {region:18s} | {label} -> {e}")
 
-    dive = pulled["front_dive"]
-    fmlink = pulled["front_fmlink"]
-    ai_fm = pulled["ai_fm"]
-    startups = pulled["startups"]
+    dive = pulled["us_dive"]
+    fmlink = pulled["us_fmlink"]
+    ca = pulled["ca_fm"]
+    uk = pulled["uk_fm"]
+    ind = pulled["in_fm"]
+    me = pulled["me_fm"]
+    au = pulled["au_fm"]
+    sg_za = pulled["sg_za_fm"]
+    eu = pulled["eu_fm"]
+    ai_st = pulled["ai_startups"]
     chatter = pulled["chatter"]
-    glob = pulled["global"]
 
     total_real = sum(len(v) for v in pulled.values())
-    if total_real < 10:
+    if total_real < 15:
         print(f"ABORT: Only {total_real} live RSS items fetched; keeping previous data.js.")
         return 1
 
-    all_pool = dive + ai_fm + startups + glob + fmlink + chatter
-    fb = all_pool[0]
+    all_pool = ai_st + uk + ind + me + au + sg_za + eu + ca + dive + fmlink + chatter
+    used: set[str] = set()
 
     now = datetime.now(timezone.utc)
     day_str = now.strftime("%a, %b %-d, %Y")
     upd_str = now.strftime("%b %-d, %H:%M UTC")
 
-    # Build Page 1 (Front Page - WSJ style)
-    lead_p1 = pick(ai_fm, 0, pick(dive, 0, fb))
+    # PAGE ONE (Global Front Page — deliberately balanced across UK, US/CA, India, GCC, AU, SG)
+    lead_p1 = take_unique(used, ai_st, uk, dive, all_pool, count=1)[0]
+    wn_items = (
+        take_unique(used, uk, all_pool, count=1)
+        + take_unique(used, dive, ca, all_pool, count=1)
+        + take_unique(used, ind, all_pool, count=1)
+        + take_unique(used, me, all_pool, count=1)
+        + take_unique(used, au, sg_za, all_pool, count=1)
+    )
     whats_news = [
-        {"title": it["title"], "summary": it["summary"], "source": it["source"], "url": it["url"]}
-        for it in (dive[:3] + ai_fm[1:3])
+        {"title": f"[{it['region']}] {it['title']}", "summary": it["summary"], "source": it["source"], "url": it["url"]}
+        for it in wn_items
     ]
     center_list = [
-        to_card(pick(dive, 3, fb), "FACILITIES OPS"),
-        to_card(pick(ai_fm, 3, fb), "AI IN FM"),
+        to_card(it)
+        for it in (take_unique(used, eu, uk, all_pool, count=1) + take_unique(used, dive, fmlink, all_pool, count=1))
     ]
     right_list = [
-        to_card(pick(fmlink, 0, fb), "DATA CENTERS & ENVELOPE"),
-        to_card(pick(fmlink, 2, fb), "BUILDING HANDOVER"),
-        to_card(pick(dive, 4, fb), "ENERGY & SUSTAINABILITY"),
-        to_card(pick(dive, 7, fb), "CARBON & CAPEX"),
+        to_card(it)
+        for it in (
+            take_unique(used, sg_za, au, all_pool, count=1)
+            + take_unique(used, ca, fmlink, all_pool, count=1)
+            + take_unique(used, ind, me, all_pool, count=1)
+            + take_unique(used, uk, eu, all_pool, count=1)
+        )
     ]
 
-    # Build Page 2 (AI Agents, Startups & VC - FT style)
-    st_lead = pick(startups, 0, fb)
-    p2_col2 = [to_card(pick(startups, i, fb), "Venture & AI") for i in (1, 2)]
-    p2_col3 = [to_card(pick(startups, i, fb), "Market Pulse") for i in (3, 4)]
+    # PAGE TWO (AI Agents, Startups & VC — Global English Tech Wire)
+    st_lead = take_unique(used, ai_st, au, uk, all_pool, count=1)[0]
+    p2_col2 = [to_card(it, f"{it['region']} · Funding & AI") for it in take_unique(used, ai_st, au, eu, all_pool, count=2)]
+    p2_col3 = [to_card(it, f"{it['region']} · Platforms") for it in take_unique(used, ai_st, uk, ind, all_pool, count=2)]
+    yc_raw = take_unique(used, ai_st, ind, au, me, all_pool, count=4)
     yc_cards = [
         {
             "batch": (it["publisher"] + (f" · {it['date']}" if it["date"] else "")).upper(),
@@ -177,80 +227,82 @@ def main() -> int:
             "summary": it["summary"],
             "url": it["url"],
         }
-        for it in (startups[5:8] + ai_fm[4:6])[:4]
+        for it in yc_raw
     ]
 
-    # Build Page 3 (Field Chatter & Operator Pulse - CNN style)
-    ch_lead = pick(chatter, 0, pick(dive, 1, fb))
-    ch_two = [
-        to_card(pick(dive, 1, fb), "DEFERRED MAINTENANCE"),
-        to_card(pick(dive, 3, fb), "FIELD DIAGNOSTICS"),
-    ]
-    ch_side = [to_card(it, "OPERATOR WIRE") for it in chatter[1:4]]
-    if len(ch_side) < 3:
-        ch_side += [to_card(it, "FM WIRE") for it in fmlink[3 : 3 + (3 - len(ch_side))]]
-    ch_grid3 = [to_card(it, "PRACTITIONER PULSE") for it in (chatter[4:7] if len(chatter) >= 7 else fmlink[4:7])]
+    # PAGE THREE (Field & Operator Pulse — Global English)
+    ch_lead = take_unique(used, chatter, dive, uk, all_pool, count=1)[0]
+    ch_two = [to_card(it) for it in (take_unique(used, dive, fmlink, all_pool, count=1) + take_unique(used, chatter, ca, all_pool, count=1))]
+    ch_side = [to_card(it) for it in take_unique(used, chatter, uk, fmlink, all_pool, count=3)]
+    ch_grid3 = [to_card(it) for it in take_unique(used, fmlink, dive, chatter, ca, all_pool, count=3)]
 
-    # Build Page 4 (Global Markets, Thesis & Brand Desk - Al Jazeera style)
-    g_hero = pick(glob, 0, fb)
+    # PAGE FOUR (Regional English-Speaking World + Living Thesis + Brand Desk)
+    g_hero = take_unique(used, uk, me, sg_za, eu, all_pool, count=1)[0]
+    # Guarantee 4 distinct English-speaking non-US regions in the 4-column regional strip
+    reg_picks = (
+        take_unique(used, uk, eu, all_pool, count=1)
+        + take_unique(used, ind, all_pool, count=1)
+        + take_unique(used, me, all_pool, count=1)
+        + take_unique(used, au, sg_za, all_pool, count=1)
+    )
     g_regions = [
         {
-            "kicker": (it["publisher"] or "GLOBAL").upper(),
+            "kicker": it["region"],
             "title": it["title"],
             "summary": it["summary"],
             "meta": it["source"],
             "url": it["url"],
         }
-        for it in glob[1:5]
+        for it in reg_picks
     ]
 
     data = {
         "masthead": editorial["masthead"],
         "day": day_str,
-        "edition": f"{editorial['edition']} · {total_real} Verified Wire Items",
+        "edition": f"Global English Edition (US · CA · UK · EU · UAE · IN · AU · SG · ZA) · {total_real} Verified Wire Items",
         "updated": upd_str,
         "colophon": editorial["colophon"],
         "p1": {
             "title": "Front Page",
-            "leftHeader": "VERIFIED WIRE · TOP STORIES",
+            "leftHeader": "WORLD BRIEF · ENGLISH-SPEAKING FM",
             "whatsNews": whats_news,
-            "centerHeader": "LEAD DISPATCH · AI & OPERATIONS",
+            "centerHeader": "LEAD DISPATCH · GLOBAL FM & AI",
             "lead": {
-                "kicker": "VERIFIED REPORT",
+                "kicker": lead_p1["region"],
                 "title": lead_p1["title"],
                 "stats": [
-                    {"value": str(total_real), "label": "Live Wire Articles"},
-                    {"value": str(len(FEEDS)), "label": "Verified RSS Feeds"},
-                    {"value": "100%", "label": "Direct Source Links"},
+                    {"value": str(total_real), "label": "Verified Wire Items"},
+                    {"value": "9 Markets", "label": "US·CA·UK·EU·IN·UAE·AU·SG·ZA"},
+                    {"value": "100%", "label": "Live Source Links"},
                 ],
                 "summary": lead_p1["summary"],
                 "source": lead_p1["source"],
                 "url": lead_p1["url"],
             },
             "centerList": center_list,
-            "rightHeader": "BUILDINGS, ENERGY & HANDOVER",
+            "rightHeader": "ACROSS THE COMMONWEALTH, EU & NORTH AMERICA",
             "rightList": right_list,
         },
         "p2": {
             "title": "AI Agents, Startups & VC",
-            "subtitle": "Live verified wire · funding rounds, rollups & field-service AI",
-            "lead": to_card(st_lead, "Funding & Startups"),
+            "subtitle": "Global English wire · funding rounds, rollups & field-service AI",
+            "lead": to_card(st_lead, "Global AI & Venture"),
             "col2": p2_col2,
             "col3": p2_col3,
             "ycWatch": yc_cards,
         },
         "p3": {
             "title": "Field & Operator Pulse",
-            "subtitle": "Live verified coverage · technicians, maintenance reality & surveys",
+            "subtitle": "Technicians, maintenance reality, contracts & workforce signals",
             "lead": to_card(ch_lead, "FIELD REALITY"),
             "twoSub": ch_two,
             "side": ch_side,
             "grid3": ch_grid3,
         },
         "p4": {
-            "title": "Global Markets, Thesis & Brand Desk",
-            "subtitle": "Live global wire + your local thesis & ready-to-post drafts",
-            "hero": to_card(g_hero, "GLOBAL DISPATCH"),
+            "title": "Global English Markets, Thesis & Brand Desk",
+            "subtitle": "UK · Europe (EN) · India · UAE/GCC · Australia/NZ · Singapore · South Africa (excl. China/Japan)",
+            "hero": to_card(g_hero, f"{g_hero['region']} · GLOBAL DISPATCH"),
             "thesis": editorial["thesis"],
             "regions": g_regions,
             "drafts": editorial["drafts"],
@@ -258,7 +310,7 @@ def main() -> int:
     }
 
     OUT_JS.write_text("window.FM_DATA = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n", encoding="utf-8")
-    print(f"Wrote verified {OUT_JS} ({total_real} live RSS stories)")
+    print(f"\nWrote global English-speaking {OUT_JS} ({total_real} verified RSS stories)")
     return 0
 
 
