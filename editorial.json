@@ -1,0 +1,39 @@
+{
+  "masthead": "The FM Times",
+  "edition": "Global FM & AI Edition",
+  "colophon": "The FM Times · Automated global facilities management broadsheet. All news links are pulled directly from live publisher RSS feeds (Facilities Dive, FMLink, Google News Wire) with zero fabricated URLs. Refreshed automatically every 6 hours via GitHub Actions.",
+  "thesis": [
+    {
+      "id": "H1 · MESSY MIDDLE",
+      "title": "Incumbents win intake; moats live in field ground truth + money",
+      "summary": "Ticket summaries and basic invoice checks are table stakes. Durable value sits in zero-app field capture, quote scoping, NTE negotiation, and SLA disputes."
+    },
+    {
+      "id": "H2 · CONTRACTOR WEDGE",
+      "title": "Commercial trades & rollups are the fastest-moving AI wedge",
+      "summary": "Capital is clustering around ops automation, AI rollups (Dwelly $170M), and contractor back-office agents that move revenue and first-time-fix immediately."
+    },
+    {
+      "id": "H3 · INFRA RE-RATING",
+      "title": "Maintenance & building data is now boardroom infrastructure",
+      "summary": "PE take-privates (Mitie), multi-billion PropTech AI rounds (EliseAI), and data-center cooling economics are pushing FM from cost center to C-suite priority."
+    },
+    {
+      "id": "H4 · GLOBAL ARBITRAGE",
+      "title": "Global FM budgets diverge sharply by region",
+      "summary": "US chases multi-site labor & retrofits; Europe chases carbon compliance; GCC chases cooling & digital FM; APAC/India scales mobile-first control centers."
+    }
+  ],
+  "drafts": [
+    {
+      "channel": "LINKEDIN",
+      "angle": "Operator Take (Verified Wire Signals)",
+      "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
+    },
+    {
+      "channel": "X / TWITTER",
+      "angle": "Vertical-AI Thesis (Verified Wire Signals)",
+      "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
+    }
+  ]
+}
