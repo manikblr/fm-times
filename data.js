@@ -1,30 +1,30 @@
 window.FM_DATA = {
   "masthead": "The FM Times",
   "day": "Mon, Dec 7, 2026",
-  "edition": "Global FM & AI Edition · 56 Verified Wire Items",
-  "updated": "Dec 7, 00:02 UTC",
+  "edition": "Global FM & AI Edition · 68 Verified Wire Items",
+  "updated": "Dec 7, 18:56 UTC",
   "colophon": "The FM Times · Automated global facilities management broadsheet. All news links are pulled directly from live publisher RSS feeds (Facilities Dive, FMLink, Google News Wire) with zero fabricated URLs. Refreshed automatically every 6 hours via GitHub Actions.",
   "p1": {
     "title": "Front Page",
     "leftHeader": "VERIFIED WIRE · TOP STORIES",
     "whatsNews": [
       {
-        "title": "First phase complete for JFK Terminal 6",
-        "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal hosts modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New…",
-        "source": "Facilities Dive · Dec 4, 2026",
-        "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/"
+        "title": "New analyses, fuller process led court to OK Kennedy Center closure",
+        "summary": "JLL and a construction consulting firm provided analyses concluding a two-year closure would be best way to proceed with renovations, according to a U.S. district court order lifting an injunction.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/news/new-analyses-fuller-process-led-court-to-ok-kennedy-center-closure/876511/"
       },
       {
-        "title": "Campus maintenance, safety factor into enrollment decisions: survey",
-        "summary": "Two-thirds of consumers say signs of deferred maintenance affect whether they want to attend a college, according to a report by real estate management technology company Accruent.",
-        "source": "Facilities Dive · Dec 4, 2026",
-        "url": "https://www.facilitiesdive.com/news/campus-maintenance-safety-factor-into-enrollment-decisions-survey/876422/"
+        "title": "Iran-linked hackers renew targeting of water, energy facilities",
+        "summary": "Programmable logic controllers used in Internet-connected operational technology should be removed as attacks become more sophisticated, cybersecurity company Palo Alto Networks says in a report.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-facilities/876549/"
       },
       {
-        "title": "Starbucks expands renovation program",
-        "summary": "The coffee giant is remodeling 2,000 stores in fiscal 2027 across markets ranging from Honolulu to Boston, after earlier waves of renovation raised sales.",
-        "source": "Facilities Dive · Dec 4, 2026",
-        "url": "https://www.facilitiesdive.com/news/starbucks-expands-renovation-program/876280/"
+        "title": "Improving resilience, lowering risks: how Energy-as-a-Service meets multiple facility needs",
+        "summary": "Learn how Energy-as-a-Service meets facility needs without straining your budget.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/spons/improving-resilience-lowering-risks-how-energy-as-a-service-meets-multipl/875948/"
       },
       {
         "title": "AI Adoption Accelerates Among Facilities Management",
@@ -45,7 +45,7 @@ window.FM_DATA = {
       "title": "AI cooling is reshaping the economics of data centre construction",
       "stats": [
         {
-          "value": "56",
+          "value": "68",
           "label": "Live Wire Articles"
         },
         {
@@ -64,10 +64,10 @@ window.FM_DATA = {
     "centerList": [
       {
         "kicker": "FACILITIES OPS",
-        "title": "Stop resetting the breaker: A trip is a fault report, not the problem.",
-        "summary": "Trips that cluster at 3 p.m. on hot days point toward load. Trips that follow rain point toward water. A breaker that trips no matter what is on points toward the breaker, a connection or the wiring itself.",
-        "source": "Facilities Dive · Dec 3, 2026",
-        "url": "https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/"
+        "title": "A storm response plan starts before the forecast",
+        "summary": "A practical framework for protecting people, documenting roof damage and restoring operations.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/"
       },
       {
         "kicker": "AI IN FM",
@@ -81,31 +81,31 @@ window.FM_DATA = {
     "rightList": [
       {
         "kicker": "DATA CENTERS & ENVELOPE",
+        "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
+        "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+        "source": "FMLink · Dec 7, 2026",
+        "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
+      },
+      {
+        "kicker": "BUILDING HANDOVER",
         "title": "Cool, calm and protected: A mission-critical guide to architectural louvers on data centers",
         "summary": "December 4, 2026 – A data center building envelope is much more than an exterior enclosure. It is a high-performance system designed to protect critical computing infrastructure while also supporting...",
         "source": "FMLink · Dec 4, 2026",
         "url": "https://www.fmlink.com/cool-calm-and-protected-a-mission-critical-guide-to-architectural-louvers-on-data-centers/"
       },
       {
-        "kicker": "BUILDING HANDOVER",
-        "title": "Four construction-to-operations risks threatening building handover",
-        "summary": "Provided by ABM December 3, 2026 – For facility managers, turning the key on Day 1 should represent a seamless launch. Yet for many, handover is plagued by unexpected closeout...",
-        "source": "FMLink · Dec 3, 2026",
-        "url": "https://www.fmlink.com/four-construction-to-operations-risks-threatening-building-handover/"
-      },
-      {
         "kicker": "ENERGY & SUSTAINABILITY",
-        "title": "Lego plant will use solar, battery storage for 80% of its energy",
-        "summary": "The Danish toymaker will also treat rainwater for reuse in the 115,000 square-meter manufacturing facility, the company said.",
-        "source": "Facilities Dive · Dec 3, 2026",
-        "url": "https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/"
+        "title": "First phase complete for JFK Airport Terminal 6",
+        "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal features modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and…",
+        "source": "Facilities Dive · Dec 4, 2026",
+        "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/"
       },
       {
         "kicker": "CARBON & CAPEX",
-        "title": "MoMA retrofits show benefit of combining capital planning and carbon compliance plans",
-        "summary": "The museum reduced energy use and emissions in compliance with New York City’s Local Law 97 in part by replacing systems that were at the end of their life, Grumman Butkus Associates says.",
-        "source": "Facilities Dive · Dec 2, 2026",
-        "url": "https://www.facilitiesdive.com/news/moma-retrofits-show-benefit-of-combining-capital-planning-and-carbon-compli/876158/"
+        "title": "Stop resetting the breaker: A trip is a fault report, not the problem.",
+        "summary": "Trips that cluster at 3 p.m. on hot days point toward load. Trips that follow rain point toward water. A breaker that trips no matter what is on points toward the breaker, a connection or the wiring itself.",
+        "source": "Facilities Dive · Dec 3, 2026",
+        "url": "https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/"
       }
     ]
   },
@@ -145,13 +145,19 @@ window.FM_DATA = {
       },
       {
         "kicker": "Market Pulse",
-        "title": "Sector Snapshot: Proptech Funding Holds Up, But Investors Are Placing Different Bets",
-        "summary": "Reported by Crunchbase News on Sep 1, 2026.",
-        "source": "Crunchbase News · Sep 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbUVHamVvbm1CR3FuQmhZWndyUnRFMkZkSlhPbTdDVkF3RVZJbGg1QTRrRnh5WnNXTktUMVF5bGd5eGlXQ0lrVmtyRjA2a29sV1ltRk5hRXJURTJXck1RQkttQkFrbmxnTHBCSEppdHUxZ1JTZWxqMVYtT25nVzhDZFBRMkVJQjFGdUJiNUk3dWtqTVU?oc=5"
+        "title": "Former proptech execs launch AI advisory startup",
+        "summary": "Reported by Green Street News on Sep 22, 2026.",
+        "source": "Green Street News · Sep 22, 2026",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkpiSkNTZlByeXI5UUZTdmczeFg4YW1CalgwbTlNRHpfYzhKZjgzSEdUbndKY2taLU5MOWN0a0c5b2FjVGlxSFd0NS1wSUd2RTQ2dTg1RFF5cC11UUp1OUp0WkxNUnMzOUE5WmIxa2o5S256c2JHZDk4NnBrUkNINURhTWJDY1RlS1haTFhn?oc=5"
       }
     ],
     "ycWatch": [
+      {
+        "batch": "CRUNCHBASE NEWS · SEP 1, 2026",
+        "name": "Sector Snapshot: Proptech Funding Holds Up, But Investors Are Placing Different Bets",
+        "summary": "Reported by Crunchbase News on Sep 1, 2026.",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbUVHamVvbm1CR3FuQmhZWndyUnRFMkZkSlhPbTdDVkF3RVZJbGg1QTRrRnh5WnNXTktUMVF5bGd5eGlXQ0lrVmtyRjA2a29sV1ltRk5hRXJURTJXck1RQkttQkFrbmxnTHBCSEppdHUxZ1JTZWxqMVYtT25nVzhDZFBRMkVJQjFGdUJiNUk3dWtqTVU?oc=5"
+      },
       {
         "batch": "MARKETSCALE · AUG 31, 2026",
         "name": "Proptech money is clustering around ops automation, not new listing sites",
@@ -163,12 +169,6 @@ window.FM_DATA = {
         "name": "AI proptech startup EliseAI is in talks to raise a new round of funding at a $3.7 billion valuation",
         "summary": "Reported by LinkedIn on Aug 17, 2026.",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnVNY2dURmlxRDZVU2tSWllUeG9uZkxwNUo3ai1PNWtEX2NtT3l1YmExUnlORFlQQ0J2dlozanJIZ0R4cXZ4cmgtN2NVMS00SDhCMkNYaVpLZmtYdW9Cc2ZkbUpyWURpdGdlWmktenpNV3VPWjhjRnBWb25ITFVZeUZKUG16V3VkYVEtZFdGLXhGQnplLWp6ZGM2ZndadVlZQ1lXVUdsWW8xVjJpYi1PRVg1VWJpLThlaTFBa2p0dHE?oc=5"
-      },
-      {
-        "batch": "BISNOW · JUL 28, 2026",
-        "name": "Proptech Firm Dwelly Raises $170M For Its AI-Forward Acquisition Plan",
-        "summary": "Reported by Bisnow on Jul 28, 2026.",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkRENHhmVEJDR3NkOTdpUTY5Z2VhbHEydTZzNnJzRWloYWR5NTVmcEFDRlQwUjJFWDZuSlgxZ281X1F5cktQWUR6S0YzeG42LWI4NmNLTGtVa18wMjgxWV82ejE4clVJNVVqTE5qLWlPVDFGNmY4ZEh2VjduM3BobE1MRTF2WUNDVHA5RVMzQWdmRm1GVUlLVm5pd05HSXVRWHA0UlBRN2NUZlVMUHZoamtKWjZxZw?oc=5"
       },
       {
         "batch": "ENGINEERING.COM · NOV 10, 2026",
@@ -183,25 +183,25 @@ window.FM_DATA = {
     "subtitle": "Live verified coverage · technicians, maintenance reality & surveys",
     "lead": {
       "kicker": "FIELD REALITY",
-      "title": "HVAC Technician Hiring: Your Next Technician Might Already Be in Your Network",
-      "summary": "Reported by ACHR News on Dec 5, 2026.",
-      "source": "ACHR News · Dec 5, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVE9RMkwtbVZtM3d4bDZWTTRJRU9Ga01LTGlNVlVXYURhRDBRTm9zN3hPa1ZYTEhmMjltdW9RajZTTTdIazFqZFZ1WFdwMWRxcmQyR00yZWhxZkRieVY1dTNKRUJjektscGI5ZFVLa1J6YWZkVXlUcEFpRE5vM2kxLTc4UWZTMGhkY0V0b2tQZFFBcGlJY2pkN1RxZ3pfczNvRXVscjRLeTBqazBUc3M4dmdJU01Ob0FU?oc=5"
+      "title": "AHRI, NATE: ‘Demographic drought’ puts pressure on HVAC labor market",
+      "summary": "Reported by Homepros on Dec 4, 2026.",
+      "source": "Homepros · Dec 4, 2026",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHFvaXE2OFhPLVNrZ2x1UEZ1NmFiZ21VbGJfTkpBcExlbHRwczFHcl9ZYjkzQ2hndkVKUTlCM29MZHM0di1NOUZ5Q1pHb0pSeDVzU01LSkxyLUFSUjJXVVJ3T21FYkxxR2FRNjZLTkxmRnFmR2JBaGdnNXcyN1FQb0hqUXExSUotd285MWdlWl8?oc=5"
     },
     "twoSub": [
       {
         "kicker": "DEFERRED MAINTENANCE",
-        "title": "Campus maintenance, safety factor into enrollment decisions: survey",
-        "summary": "Two-thirds of consumers say signs of deferred maintenance affect whether they want to attend a college, according to a report by real estate management technology company Accruent.",
-        "source": "Facilities Dive · Dec 4, 2026",
-        "url": "https://www.facilitiesdive.com/news/campus-maintenance-safety-factor-into-enrollment-decisions-survey/876422/"
+        "title": "Iran-linked hackers renew targeting of water, energy facilities",
+        "summary": "Programmable logic controllers used in Internet-connected operational technology should be removed as attacks become more sophisticated, cybersecurity company Palo Alto Networks says in a report.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-facilities/876549/"
       },
       {
         "kicker": "FIELD DIAGNOSTICS",
-        "title": "Stop resetting the breaker: A trip is a fault report, not the problem.",
-        "summary": "Trips that cluster at 3 p.m. on hot days point toward load. Trips that follow rain point toward water. A breaker that trips no matter what is on points toward the breaker, a connection or the wiring itself.",
-        "source": "Facilities Dive · Dec 3, 2026",
-        "url": "https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/"
+        "title": "A storm response plan starts before the forecast",
+        "summary": "A practical framework for protecting people, documenting roof damage and restoring operations.",
+        "source": "Facilities Dive · Dec 7, 2026",
+        "url": "https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/"
       }
     ],
     "side": [
@@ -230,17 +230,10 @@ window.FM_DATA = {
     "grid3": [
       {
         "kicker": "PRACTITIONER PULSE",
-        "title": "HVAC techs’ inventions get a new path to market",
-        "summary": "Reported by Homepros on Dec 3, 2026.",
-        "source": "Homepros · Dec 3, 2026",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0V3FDNTMwZXRNd0NHY2VRcjRqcTFQSFdOY0k1YUptVmJIbFRHT084ZS0wQlJTWXBkb1VjenU3a0M5R0M1Z2h0UFVRb1h5U3RTTkdWZ1MzVzVwV2RSams1UHBOU2h1alRRQ1ZyOEpTb1p4MU0xVTVEdA?oc=5"
-      },
-      {
-        "kicker": "PRACTITIONER PULSE",
-        "title": "Missouri homeowner grows suspicious after contractor slashes $20,736 HVAC quote to $13,500",
-        "summary": "Reported by The Cool Down on Dec 2, 2026.",
-        "source": "The Cool Down · Dec 2, 2026",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWlvcGlnaVNSM2hQdnpTQVJlODhSeDBBUzduTmpvSFo2YTF6NHhJbVdGYW5YeFNMVjNWZ0gxWlFmaFZGSkpET1YweUZ0OHVQLXdfcnJzVXVvU3RTR1pYNmV1UW91QTZQS2FFMUp4ZWdhcmlManlsMTRzNzZPQ0FqOXgzMA?oc=5"
+        "title": "Matt Michel: ‘This is the Best Time to be an HVAC Contractor in History’",
+        "summary": "Reported by ACHR News on Dec 3, 2026.",
+        "source": "ACHR News · Dec 3, 2026",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWsyRHpNcXIxV1F0WDJYc0p1YXd5bXpaMno5bmJ2T0RBeExzcndpSlFYZlJaNVJZclVOcDZGbGwzRU5teEMtMk5SX0hTclNtWVhXUnZTa19PVkg2b2h2a0c1VmpZX0pjRVFtXzhVTk5ZYlM0UVFYUWlEYl9PLUtlV0FjWjRiSkxJcXN5NWF5YzJjOXNOclZfTGliTXR6NVl1QmxzdmhybmdLc3l1QmJn?oc=5"
       },
       {
         "kicker": "PRACTITIONER PULSE",
@@ -248,6 +241,13 @@ window.FM_DATA = {
         "summary": "Reported by Yahoo on Dec 2, 2026.",
         "source": "Yahoo · Dec 2, 2026",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU2R0OXBENGlvNU9CUl9yZXpEQXZyeGdpbDctVC1rb3M2Q2ZoOGs5TEVWUU5KOTd1TEFTU3JpYzlnZWpQT0VzYVdoX1Q4WkF5dU16LWhBbVFtZ0UxRGxWMU1xWTFKeVZFcXp3Nk40bklhODJydkw2YURaQzBrMng1QW8xRC1nbnJXOE9OaWdOZ2pyUzlpQ3lQTGJRLTRHYmM3QTc4QWh0UVR4QkVBZk42MUhtaDBHeTVEZTVz?oc=5"
+      },
+      {
+        "kicker": "PRACTITIONER PULSE",
+        "title": "Solving the HVAC Workforce Shortage Starts With Building Better Career Paths",
+        "summary": "Reported by Contracting Business on Dec 1, 2026.",
+        "source": "Contracting Business · Dec 1, 2026",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzMtWFF4VWkxMF9JeTNKWHZGR2xOekljVWFvMHpYdTNCbERHa19PWExOTmdmelBtTjROdjZsdXBFVVJ3UXZLaVNjeDhLYnJieUxOLUNDMHBMWDhyWW10cEw3a25UNlQ4dllOLVo2NXVoNFRac1hPZ0FnN2tob1pnbXlud0lwaVc5eVBOanI5TEEzYW5KRDZzV1ZzNUN6ZmxZcUM2OHVNbnNrZThjOHBibVZCREZwV2hSVFdGOURzcmwtdExVdkE4US1ydDFYX0dQZ19GS2hlRkNNZWw4UnBvRUhHYw?oc=5"
       }
     ]
   },
@@ -256,10 +256,10 @@ window.FM_DATA = {
     "subtitle": "Live global wire + your local thesis & ready-to-post drafts",
     "hero": {
       "kicker": "GLOBAL DISPATCH",
-      "title": "First phase complete for JFK Terminal 6",
-      "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal hosts modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New…",
-      "source": "Facilities Dive · Dec 4, 2026",
-      "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/"
+      "title": "EHPA maps large-scale heat pump adoption projects across Europe",
+      "summary": "Reported by facilitiesmanagement-now.com on Dec 7, 2026.",
+      "source": "facilitiesmanagement-now.com · Dec 7, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2VESW94WXhaQVQ4d1htMUplXzBMVmRkd1FPUHhUNzJ2ZnVZZmhFQkxLYWhUV2N0Q3dDU20ydWZYaThLVVdJazcxdzNVTFJNNWRGTkhuTmplbC1pYXFaZDRmcnNJek1jeG9TRHZPM0czZlU1M2lXOEJJOFRCYzJ4aGtUbS1TUGdXMVZwd3J0NFRENGE4YmxGT2luRUNEaFZNVDRJQUFfMTNzbnVzMWtKZ3BjZm9RdmwzckE?oc=5"
     },
     "thesis": [
       {
@@ -283,7 +283,36 @@ window.FM_DATA = {
         "summary": "US chases multi-site labor & retrofits; Europe chases carbon compliance; GCC chases cooling & digital FM; APAC/India scales mobile-first control centers."
       }
     ],
-    "regions": [],
+    "regions": [
+      {
+        "kicker": "FACILITIESMANAGEMENT-NOW.COM",
+        "title": "Ben Houchen: 'North East will be Europe's data centre and computer capital within a decade'",
+        "summary": "Reported by facilitiesmanagement-now.com on Dec 7, 2026.",
+        "meta": "facilitiesmanagement-now.com · Dec 7, 2026",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQNmRycGw5Mmo5Qlh1S3JqcjFZeUx3aHNqY3dQcGRCTnJKY2ZSQnp2RlBUdUdVSnRha1htWDNNNWJrWThBb1BiMU40NVczNW1iRFY3X29vTC1KT2hMQjFVZ1RkODNRZm9hMFBibU9TaXhvelhNZW9zSHBmMkdHOFQyczdPTzUyTVd6NXphT1YwcXJwWUVXckhPTWJBYnM0cXRkaGZVX0hzb29TOWhjQ3dLM1R2bmJLS0VZQXdSMDV0UGEyNjhkdUVGaFJzZ3BHUFNuS2VlWHd1SFFnVlpLRDVxRnpsTEhKY3BsYmpWRk9yX1EyTVhoWHFPcVB2QkJ5RmNBUGVKblVDY2pHeXd5SkVUWW41RVpYemdFRkthNlpaWENDTWZnS2VGdkg3VDFsTFQ4YUtoandMOG9YN296RUxobXdMRDE5VVcxYk5MdTlHejRJUkdDRmdndk9KZVI2eUxIMnV6Xw?oc=5"
+      },
+      {
+        "kicker": "CLEANING & MAINTENANCE MANAGEMENT",
+        "title": "AI Adoption Accelerates Among Facilities Management",
+        "summary": "Reported by Cleaning & Maintenance Management on Dec 3, 2026.",
+        "meta": "Cleaning & Maintenance Management · Dec 3, 2026",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVhXaFhicko4WGM5VlB1MmY2dmFoUFg0THprNmVmMjNab2ZnTFowLXJrb0hxSUJrQlY0TGFuUGszLXNxRDlRdVYwQXZCS3Y1UnVsTl9XLXNUZi1GRVNFQWtIUGk3MmZqVHJUa0NNenFCNFNqZldRVnQ2Y1otdE1RQk9xbnk?oc=5"
+      },
+      {
+        "kicker": "CONNECTED WORLD",
+        "title": "The Future of Project and Facilities Management",
+        "summary": "Reported by Connected World on Nov 30, 2026.",
+        "meta": "Connected World · Nov 30, 2026",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGs2NnlYTnZRYTlwRGZnbkdvbXJfOWREWVBlRXBzdEhCNXY4Mk5NSmFwR1dOTlFLcG5IcFFobm5xYTlmdUw1dUdJdkNNSnhXeTRYWGx2Nm9kY00xRndjQWdiUDA5V0k0bjNFSHY5WFFOcUJhNDFvVmFWY0pKN0d5Vg?oc=5"
+      },
+      {
+        "kicker": "FACILITIESMANAGEMENT-NOW.COM",
+        "title": "JLL Appoints Rohan D'Costa As Senior Director",
+        "summary": "Reported by facilitiesmanagement-now.com on Nov 29, 2026.",
+        "meta": "facilitiesmanagement-now.com · Nov 29, 2026",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlJwLUIyQ2pYRXd4Z1hYaTMxOHN2TTdlOVI2bUQyUHJBM3dHNzBvZ1BpdnR3bUFaeWstaWFHZ0pPOHBzMWNsUFRET2NrNkJRQXdMVHlpSVQxVXpvVkYzcC1IYlVSN0VxSWNrcEJyYnB6cHVyQkxBWFhfNUk2RXhrX3M3dzBmS0tNTHIwRDhjMzNNenF5a29TOEs4dUs4TTlVSGc?oc=5"
+      }
+    ],
     "drafts": [
       {
         "channel": "LINKEDIN",
