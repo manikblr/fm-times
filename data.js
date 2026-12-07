@@ -1,16 +1,16 @@
 window.FM_DATA = {
   "masthead": "The FM Times",
-  "day": "Sun, Dec 6, 2026",
-  "edition": "Global FM & AI Edition · 68 Verified Wire Items",
-  "updated": "Dec 6, 17:37 UTC",
+  "day": "Mon, Dec 7, 2026",
+  "edition": "Global FM & AI Edition · 56 Verified Wire Items",
+  "updated": "Dec 7, 00:02 UTC",
   "colophon": "The FM Times · Automated global facilities management broadsheet. All news links are pulled directly from live publisher RSS feeds (Facilities Dive, FMLink, Google News Wire) with zero fabricated URLs. Refreshed automatically every 6 hours via GitHub Actions.",
   "p1": {
     "title": "Front Page",
     "leftHeader": "VERIFIED WIRE · TOP STORIES",
     "whatsNews": [
       {
-        "title": "First phase complete for JFK Airport Terminal 6",
-        "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal features modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and…",
+        "title": "First phase complete for JFK Terminal 6",
+        "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal hosts modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New…",
         "source": "Facilities Dive · Dec 4, 2026",
         "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/"
       },
@@ -45,7 +45,7 @@ window.FM_DATA = {
       "title": "AI cooling is reshaping the economics of data centre construction",
       "stats": [
         {
-          "value": "68",
+          "value": "56",
           "label": "Live Wire Articles"
         },
         {
@@ -256,10 +256,10 @@ window.FM_DATA = {
     "subtitle": "Live global wire + your local thesis & ready-to-post drafts",
     "hero": {
       "kicker": "GLOBAL DISPATCH",
-      "title": "Why Facilities Management Is Now a Strategic Priority for UK HR Leaders",
-      "summary": "Reported by hrnews.co.uk on Dec 5, 2026.",
-      "source": "hrnews.co.uk · Dec 5, 2026",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE9CUHo2NkpDTHVGWVBlRzRPZ3pNTGFteGd3T2hrRk14blhJRUExSjFCSzdHTnpxRTF0NkJEQXI3YVB5TldtV25fLWstcmdGQkN4NW1TVEVXU1c3bHdjenRyQVppTzA2Skd1NERFa0lmamNLM1pmdEFJdzk4dldrWmVPQnk1c0RoRGM3SU1NNnQ1SzV6aTdXaQ?oc=5"
+      "title": "First phase complete for JFK Terminal 6",
+      "summary": "A centerpiece of the airport’s $19 billion redevelopment project, the terminal hosts modernized gates, a new ground transportation center and a range of sustainability measures, the Port Authority of New York and New…",
+      "source": "Facilities Dive · Dec 4, 2026",
+      "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/"
     },
     "thesis": [
       {
@@ -283,36 +283,7 @@ window.FM_DATA = {
         "summary": "US chases multi-site labor & retrofits; Europe chases carbon compliance; GCC chases cooling & digital FM; APAC/India scales mobile-first control centers."
       }
     ],
-    "regions": [
-      {
-        "kicker": "FACILITIESMANAGEMENT-NOW.COM",
-        "title": "Compass Group UK & Ireland Announces New MD Appointments",
-        "summary": "Reported by facilitiesmanagement-now.com on Dec 4, 2026.",
-        "meta": "facilitiesmanagement-now.com · Dec 4, 2026",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3E1THRVR2xYSl9LTnkxajVIeGZDNGFjZlVfZmVNeng2MHJ5bXJabTh5dzVkdnZMXzh6MXZmcHRpbFhiblI4RDdQbTFmd0NueENUU0N2NHg0TFRyX1h4Z09iaExnVlItYmczUmZ4TTc2QWY2Q1NXcWhueEpkVXR0YVliMFRhZVc3aEJBa1hwX3VNQi1SQkQ1MV9yMkpyN2xzeHh0N0lLYTh3ZTJmaERFRg?oc=5"
-      },
-      {
-        "kicker": "CLEANING & MAINTENANCE MANAGEMENT",
-        "title": "AI Adoption Accelerates Among Facilities Management",
-        "summary": "Reported by Cleaning & Maintenance Management on Dec 3, 2026.",
-        "meta": "Cleaning & Maintenance Management · Dec 3, 2026",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVhXaFhicko4WGM5VlB1MmY2dmFoUFg0THprNmVmMjNab2ZnTFowLXJrb0hxSUJrQlY0TGFuUGszLXNxRDlRdVYwQXZCS3Y1UnVsTl9XLXNUZi1GRVNFQWtIUGk3MmZqVHJUa0NNenFCNFNqZldRVnQ2Y1otdE1RQk9xbnk?oc=5"
-      },
-      {
-        "kicker": "STREETINSIDER",
-        "title": "YYForce names facilities management veteran as group COO",
-        "summary": "Reported by StreetInsider on Dec 1, 2026.",
-        "meta": "StreetInsider · Dec 1, 2026",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUhaa2ExU0hLMDR4c0dZRzh3SFdVSHRIMHNDNEd6bzdyRXdtUTlXRUF0cjRlc2lmUUFTZzRKNXhQeDltNEczRXQtMVVHNURKZmZjc3VlbTlVdXp1a3NhWEhIT25NNjRIbVg2ck9hTm9RUkh0MFczQjdVUWp1N0ZpWnhBbXU4VjJXV1ZYUTlMT0FJNVlJRmZMaEZLb0pLb2tEdzhUQXlQZVhOZHZwMFRxS045OE0yTEtmNWNj?oc=5"
-      },
-      {
-        "kicker": "CONNECTED WORLD",
-        "title": "The Future of Project and Facilities Management",
-        "summary": "Reported by Connected World on Nov 30, 2026.",
-        "meta": "Connected World · Nov 30, 2026",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGs2NnlYTnZRYTlwRGZnbkdvbXJfOWREWVBlRXBzdEhCNXY4Mk5NSmFwR1dOTlFLcG5IcFFobm5xYTlmdUw1dUdJdkNNSnhXeTRYWGx2Nm9kY00xRndjQWdiUDA5V0k0bjNFSHY5WFFOcUJhNDFvVmFWY0pKN0d5Vg?oc=5"
-      }
-    ],
+    "regions": [],
     "drafts": [
       {
         "channel": "LINKEDIN",
