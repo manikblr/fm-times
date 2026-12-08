@@ -2,14 +2,14 @@ window.FM_DATA = {
   "masthead": "The FM Times",
   "day": "Tue, Dec 8, 2026",
   "edition": "Global English Edition",
-  "updated": "Dec 8, 10:36 UTC",
+  "updated": "Dec 8, 23:24 UTC",
   "colophon": "The FM Times · Global English-speaking facilities management broadsheet covering US, Canada, UK & Ireland, English-business Europe, UAE/GCC, India, Australia & New Zealand, Singapore, and South Africa (excluding China & Japan). All news links come directly from live publisher RSS feeds and auto-refresh every 6 hours via GitHub Actions.",
   "filters": [
     {
       "id": "all",
       "label": "All Regions",
       "count": 194,
-      "openCount": 178
+      "openCount": 177
     },
     {
       "id": "na",
@@ -21,19 +21,19 @@ window.FM_DATA = {
       "id": "me",
       "label": "Middle East",
       "count": 35,
-      "openCount": 33
+      "openCount": 32
     },
     {
       "id": "au",
       "label": "Australia",
       "count": 36,
-      "openCount": 34
+      "openCount": 35
     },
     {
       "id": "sea",
       "label": "South East Asia",
       "count": 36,
-      "openCount": 31
+      "openCount": 30
     },
     {
       "id": "eu",
@@ -60,80 +60,80 @@ window.FM_DATA = {
         "leftHeader": "BRIEFINGS · ALL REGIONS",
         "whatsNews": [
           {
-            "id": "a409ee64ff",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "TAILWIND",
-            "access": "locked",
+            "signal": "ATTENTION",
+            "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "Qatar facilities sector on track for $11.15bn boom | Gulf Times",
-            "insight": "Qatar's $11.15B FM pipeline expands long-term demand for integrated asset ops.",
-            "summary": "Reported by Gulf Times on Nov 25, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "Qatar's facilities management sector is projected to reach an $11.15B expansion wave.",
-              "Large-scale portfolio growth creates demand for multi-site CAFM and vendor automation.",
-              "Tailwind: Sustained Gulf capex fuels multi-year FM contract volume and tech adoption."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Gulf Times · Nov 25, 2026",
-            "publisher": "Gulf Times",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1diLTdjUEhMVUVicUVkSGVpaFhMMlE4RTRsWlVxaFRzY2Zva3VDclN2VjlWTEYtWDlEa0JzemRyM0FROXRXRU16UnJ2a0x3dTYxV0VUQU5qY1dHU0h3YU1uQzE2bUJ3ejRwWVJSOHVNcjNFR3JUN3NWRlZfcnNoLTN6YlRpaWs4UENKdGtIYkpYZmY3Mm5iSXlzd3jSAaIBQVVfeXFMTVU5eDN0enRhLUprVlQ2eWo5Q0EtdjdSVTlwUHphTUp5bUc2WHlQNVdUSUVleFJvVC04S2tGWlJiWjFKS0xsSWZoYW5zQl9qNVVqajJZT0xUWmZDWm9hM055WjVVR2NaeF8xZjJOLTJkdV9YV29YOVVOX1ZwQTQ4QzhMejdHVE9WOEc3eGM0REFFYXk2S1JnNXdwU0tYUlJ0OHNR?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
+            "signal": "TAILWIND",
             "access": "open",
             "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
           },
           {
-            "id": "e3cab7214d",
+            "id": "003f51e0ef",
             "region": "UK & EUROPE",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "UK & EUROPE",
-            "title": "Compass Group UK & Ireland named as a supplier on Government Facilities Management and Security Services Framework",
-            "insight": "Compass UK&I wins spot on public-sector FM and security framework, unlocking UK gov bids.",
-            "summary": "Reported by Compass Group UK&I on Dec 3, 2026.",
+            "title": "Peterborough firm recognised as London’s Integrated Security and Facilities Management Provider of the Year",
+            "insight": "Signal via Peterborough Telegraph — click to inspect source & wire context.",
+            "summary": "Reported by Peterborough Telegraph on Dec 8, 2026.",
             "bullets": [
-              "Compass Group UK & Ireland secured supplier status on a UK government FM and security framework.",
-              "Framework placement streamlines public-sector procurement and signals bundled soft-FM/security demand.",
-              "Money lens: pre-vetted government framework slots convert into multi-year public contract pipeline."
+              "Region & Wire: UK & EUROPE via Peterborough Telegraph (Dec 8, 2026)",
+              "Source excerpt: Reported by Peterborough Telegraph on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Compass Group UK&I · Dec 3, 2026",
-            "publisher": "Compass Group UK&I",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2FBV2pELWhDVGtsbVctMy1ZVGhxaTY1eV85c1IydkNHTEk0MFh6NUJVbTJOX1hVLXJZa2tzMzktdUx3Sy11SHlFeUt4VjVWeTBBMHNxS25KeFpoMmhaMzB3bFlzVDB4eHJMVzY0WWp5MmliT1p6ZzdSWjFDSURKVzJQT0R1SnJ5V0pXV01BeVRja09QOUhKcFJKOGR3YjlkM3VpQVFBVnNYVndCd2hBOG53ZmJPSktMWGN0TlNhdDdKdGtfNWpQOU1PREwway1Pa0R5VExodXcybm1CR0lfSlA1RHgwZw?oc=5",
-            "analyzed": true
+            "source": "Peterborough Telegraph · Dec 8, 2026",
+            "publisher": "Peterborough Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUTllUndNSnhmVFYwQ2RLWVluYzBFUE1XMXVZYXFQOExzOWNrbE9CakJYMW1UY3lMYzJrTzRXSy1hT1dhSjZoNENPaXhkb1hxbV9PcXhDMWd0bkxJU0lhcFM3S3pRY3V5aEI3WkhxMFBheVpsWW1DUVNxOEYwel8zc2hYY2tWT0xrN2lfSms1T3k0UXlJODV2ajRVUnFHbDZnaGU5bkJnR0syYU05XzdxRmRBYjcxSG9zcFdGMkl6YlUzZjFRaWk4cGJyRENYRkVuRG16alZnWXBJWTdIb2JoR01NVEdiU0Y1TzJWS3BKSG1TWVU?oc=5",
+            "analyzed": false
           },
           {
             "id": "7847879559",
@@ -177,63 +177,63 @@ window.FM_DATA = {
         },
         "centerList": [
           {
-            "id": "a9f8895645",
+            "id": "bcd8dde74d",
             "region": "NORTH AMERICA",
-            "signal": "TAILWIND",
+            "signal": "ACTION",
             "access": "open",
             "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
             "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
           },
           {
-            "id": "1da798c2b5",
+            "id": "a409ee64ff",
             "region": "MIDDLE EAST",
             "signal": "TAILWIND",
-            "access": "open",
+            "access": "locked",
             "kicker": "MIDDLE EAST",
-            "title": "Saudi Arabia facility management market set for strong growth, ETFacilities",
-            "insight": "Expanding KSA building stock accelerates shift from ad-hoc labor to managed FM.",
-            "summary": "Reported by facilities.economictimes.indiatimes.com on Nov 8, 2026.",
+            "title": "Qatar facilities sector on track for $11.15bn boom | Gulf Times",
+            "insight": "Qatar's $11.15B FM pipeline expands long-term demand for integrated asset ops.",
+            "summary": "Reported by Gulf Times on Nov 25, 2026.",
             "bullets": [
-              "Saudi Arabia's facility management market is forecast for strong near-term expansion.",
-              "Rapid asset additions require scalable digital workflows rather than manual oversight.",
-              "Tailwind: Kingdom-wide development continues pulling enterprise FM platforms into KSA."
+              "Qatar's facilities management sector is projected to reach an $11.15B expansion wave.",
+              "Large-scale portfolio growth creates demand for multi-site CAFM and vendor automation.",
+              "Tailwind: Sustained Gulf capex fuels multi-year FM contract volume and tech adoption."
             ],
-            "source": "facilities.economictimes.indiatimes.com · Nov 8, 2026",
-            "publisher": "facilities.economictimes.indiatimes.com",
-            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZDA4ZmRKSnk2S3ZFRXJFMV9kZzVfS194bDNnWG5FekJ2bVlKZ19zeWpteDY1WWh3NThrWFR3dllidGZTN0xuYUJHSnZSUGhMcUxSbFF5SW80YWVRWTlTNC10d3dNZjZCLXJIeGZaMmY3TDJsTVh3VzZ5cGVWd1NnN1JnZ05lcXdwamNYSkZUN1dUZ3JjaG1DQ29Xb0JWeXd0djlMTkk4YzBvZGZDVkR6bFVYNnhQVlhlQVhnTExlWmt1NGVlUzhwTVNUczZjeWwtQVcwSnE3Y1FIT2tDd3Q0?oc=5",
+            "source": "Gulf Times · Nov 25, 2026",
+            "publisher": "Gulf Times",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc1diLTdjUEhMVUVicUVkSGVpaFhMMlE4RTRsWlVxaFRzY2Zva3VDclN2VjlWTEYtWDlEa0JzemRyM0FROXRXRU16UnJ2a0x3dTYxV0VUQU5qY1dHU0h3YU1uQzE2bUJ3ejRwWVJSOHVNcjNFR3JUN3NWRlZfcnNoLTN6YlRpaWs4UENKdGtIYkpYZmY3Mm5iSXlzd3jSAaIBQVVfeXFMTVU5eDN0enRhLUprVlQ2eWo5Q0EtdjdSVTlwUHphTUp5bUc2WHlQNVdUSUVleFJvVC04S2tGWlJiWjFKS0xsSWZoYW5zQl9qNVVqajJZT0xUWmZDWm9hM055WjVVR2NaeF8xZjJOLTJkdV9YV29YOVVOX1ZwQTQ4QzhMejdHVE9WOEc3eGM0REFFYXk2S1JnNXdwU0tYUlJ0OHNR?oc=5",
             "analyzed": true
           }
         ],
         "rightHeader": "REGIONAL & ENTERPRISE SIGNALS",
         "rightList": [
           {
-            "id": "a19301926c",
+            "id": "b79181360f",
             "region": "AUSTRALIA",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "Kiwi proptech builds record A$183 million Series C",
-            "insight": "Late-stage capital is flowing into ANZ proptech, led by a record A$183M Series C round.",
-            "summary": "Reported by Startup Daily on Dec 2, 2026.",
+            "title": "New research reveals what Australia’s best-run buildings do differently",
+            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
+            "summary": "Reported by Build Australia on Dec 3, 2026.",
             "bullets": [
-              "A New Zealand proptech raised a record A$183M Series C round.",
-              "Signals strong institutional appetite for scaled ANZ property software platforms.",
-              "Money lens: mega-rounds arm regional rivals to expand product scope and M&A."
+              "New industry research examines operational traits of Australia's best-run buildings.",
+              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
+              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
             ],
-            "source": "Startup Daily · Dec 2, 2026",
-            "publisher": "Startup Daily",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzkzUUo2cGpXSU1yQVh5ekFtWE9iU0pqQU8tQ0hGY1JTMHJac1l0T2k3Z3BIV3pGZjlZd1VFd3dkc0szeGJPZExPbjhEbWV6dl9sT0NkaUFtWGFmUGlNQm95TEx2bXFFV0tTQTJKWWlaMnM4RTdhN01mR2tuaEVvWHphb0NHWC0tVUREWnBRVnIzN211Wm11MA?oc=5",
+            "source": "Build Australia · Dec 3, 2026",
+            "publisher": "Build Australia",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
             "analyzed": true
           },
           {
@@ -256,41 +256,41 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "ad46e3cca6",
+            "id": "13f15d6c8f",
             "region": "UK & EUROPE",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "UK & EUROPE",
-            "title": "AI in facilities management: Understanding where it can make a difference",
-            "insight": "UK FM operators are separating practical AI ROI from hype across maintenance and operations.",
-            "summary": "Reported by Planning, Building & Construction Today on Nov 13, 2026.",
+            "title": "My Job: Áine Mulcahy on moving facilities management from the plant room to the boardroom",
+            "insight": "Signal via Irish Examiner — click to inspect source & wire context.",
+            "summary": "Reported by Irish Examiner on Dec 8, 2026.",
             "bullets": [
-              "UK industry analysis examines where artificial intelligence delivers measurable value inside FM workflows.",
-              "Buyers increasingly demand concrete operational use cases over generic AI pitches from software vendors.",
-              "Attention lens: product teams must anchor AI roadmaps in triage, dispatch, and asset uptime."
+              "Region & Wire: UK & EUROPE via Irish Examiner (Dec 8, 2026)",
+              "Source excerpt: Reported by Irish Examiner on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Planning, Building & Construction Today · Nov 13, 2026",
-            "publisher": "Planning, Building & Construction Today",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTBvOF8yMkV4bkhTYnlNdzdBempVdnpqd0ZKaEd5a2l2a3F2RmlFNzg3Q0F0dE9tUUZLcWF6eXA5TEdJZVBOU1FWY1Zqd3huWTlRYlgzdlJyV29oMWg4Tlk5NDVKckVvaVAtcW8wLWpGWldjdG1jdmFBanFTYjBibFlmNll1V3QyUGhvcC1JLUpjTHJMeUZKYmdNTktFSk1VaTg5R195Vlo3UnRTbGFOSGZvcldSVkdnejM2LVNwQXBydUw1b2ZYdW9BUEh1b3VicnRJbw?oc=5",
-            "analyzed": true
+            "source": "Irish Examiner · Dec 8, 2026",
+            "publisher": "Irish Examiner",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wVGxuMnAwZFZrejZ1bkpzTEdMbjE1Z2hsT3hlWWlmX29BbjhWbXgzVlNmU2o0eWcxMDRLUGxjRXlqWXFCUzQwWnNvWkIwVkc1Y1lfZGdseWN0ODJXaXRMT3JVRFRNcHpweTNTT0MyZEIwWEdKQUE?oc=5",
+            "analyzed": false
           },
           {
-            "id": "9c6cfec4d2",
+            "id": "383537d275",
             "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "locked",
+            "signal": "ACTION",
+            "access": "open",
             "kicker": "INDIA",
-            "title": "Dharmvir Singh on Integrated Facility Management | TCFM",
-            "insight": "TCFM's Dharmvir Singh highlights the shift toward integrated facility management in India.",
-            "summary": "Reported by Machine Maker on Nov 9, 2026.",
+            "title": "ACE Facility Management Appoints Preeti Aggarwal as VP, Operations & Business Performance",
+            "insight": "ACE Facility Management hires Preeti Aggarwal as VP to tighten ops and performance.",
+            "summary": "Reported by Realty Plus Magazine on Nov 12, 2026.",
             "bullets": [
-              "TCFM leader Dharmvir Singh shared perspectives on India's integrated facility management market.",
-              "Highlights how Indian enterprises increasingly bundle hard and soft FM under single SLAs.",
-              "ATTENTION: Single-vendor IFM demand favors platforms uniting maintenance, soft services, and QA."
+              "ACE Facility Management appointed Preeti Aggarwal as VP of Operations & Business Performance.",
+              "Pairing operations with business performance signals pressure on SLA metrics and margin control.",
+              "ACTION: Indian FM operators are adding senior performance leaders to professionalize delivery."
             ],
-            "source": "Machine Maker · Nov 9, 2026",
-            "publisher": "Machine Maker",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTZIQlRMSmVsRVIyeFJYQnBRSm9tM1ZNNGpvZk9RZkFWX1FFdzZUZm1HVmxNM21BTlpJNm9TNS1mMnM1YVZqbVF4ZkpQbUFuY184OERyRXlrNWhVVVJhUXppZEhsT0wtUUVmeEdZWWdidi13MlhUODg4Ni1nM1pGMm5pZ3pLUXRHdWc5Sk1aSQ?oc=5",
+            "source": "Realty Plus Magazine · Nov 12, 2026",
+            "publisher": "Realty Plus Magazine",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3VZb3I5XzNqS2h2cXFlTEltRGNKQUx4ZEdRMS1ycV8yNlppM21Fc2pDNHdvU01JN3B6WXpGc1dMMEh3X21kaVA3QXlrWUUwMmE4S3RGSWZaWF9vblA5cVpfV0ZMTkNZQkxjTkpuNEpJOVBOODRCdkFhNDZLVkp4dXZuZDZqMS1MZXV2clM2enRiYkJjdzBNWFpDd2lNbjVyS2t1VmQ0SWttS2pPTmsxengwUUtmS3RqLW5xQjJWWl9TNjY3aVpPTkxQOEpkcG56Mmg5Uw?oc=5",
             "analyzed": true
           }
         ]
@@ -299,25 +299,84 @@ window.FM_DATA = {
         "title": "AI, Capital & Startups",
         "subtitle": "All Regions · where money and technical attention are moving",
         "lead": {
-          "id": "42ec93c099",
+          "id": "a9f8895645",
           "region": "NORTH AMERICA",
           "signal": "TAILWIND",
           "access": "open",
           "kicker": "NORTH AMERICA",
-          "title": "AI Adoption Accelerates Among Facilities Management",
-          "insight": "FM teams are picking up the pace on AI adoption across daily operations and maintenance.",
-          "summary": "Reported by Cleaning & Maintenance Management on Dec 3, 2026.",
+          "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
+          "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
+          "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
           "bullets": [
-            "Cleaning & Maintenance Management highlights accelerating AI adoption across North American FM teams.",
-            "Faster frontline uptake lowers buyer friction for automated scheduling, inspection, and work-order tools.",
-            "Tailwind lens: AI-native features are shifting from experimental add-ons to expected FM table stakes."
+            "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
+            "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
+            "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
           ],
-          "source": "Cleaning & Maintenance Management · Dec 3, 2026",
-          "publisher": "Cleaning & Maintenance Management",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVhXaFhicko4WGM5VlB1MmY2dmFoUFg0THprNmVmMjNab2ZnTFowLXJrb0hxSUJrQlY0TGFuUGszLXNxRDlRdVYwQXZCS3Y1UnVsTl9XLXNUZi1GRVNFQWtIUGk3MmZqVHJUa0NNenFCNFNqZldRVnQ2Y1otdE1RQk9xbnk?oc=5",
+          "source": "FMLink · Dec 7, 2026",
+          "publisher": "FMLink",
+          "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
           "analyzed": true
         },
         "col2": [
+          {
+            "id": "42ec93c099",
+            "region": "NORTH AMERICA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "AI Adoption Accelerates Among Facilities Management",
+            "insight": "FM teams are picking up the pace on AI adoption across daily operations and maintenance.",
+            "summary": "Reported by Cleaning & Maintenance Management on Dec 3, 2026.",
+            "bullets": [
+              "Cleaning & Maintenance Management highlights accelerating AI adoption across North American FM teams.",
+              "Faster frontline uptake lowers buyer friction for automated scheduling, inspection, and work-order tools.",
+              "Tailwind lens: AI-native features are shifting from experimental add-ons to expected FM table stakes."
+            ],
+            "source": "Cleaning & Maintenance Management · Dec 3, 2026",
+            "publisher": "Cleaning & Maintenance Management",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVhXaFhicko4WGM5VlB1MmY2dmFoUFg0THprNmVmMjNab2ZnTFowLXJrb0hxSUJrQlY0TGFuUGszLXNxRDlRdVYwQXZCS3Y1UnVsTl9XLXNUZi1GRVNFQWtIUGk3MmZqVHJUa0NNenFCNFNqZldRVnQ2Y1otdE1RQk9xbnk?oc=5",
+            "analyzed": true
+          },
+          {
+            "id": "a19301926c",
+            "region": "AUSTRALIA",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "Kiwi proptech builds record A$183 million Series C",
+            "insight": "Late-stage capital is flowing into ANZ proptech, led by a record A$183M Series C round.",
+            "summary": "Reported by Startup Daily on Dec 2, 2026.",
+            "bullets": [
+              "A New Zealand proptech raised a record A$183M Series C round.",
+              "Signals strong institutional appetite for scaled ANZ property software platforms.",
+              "Money lens: mega-rounds arm regional rivals to expand product scope and M&A."
+            ],
+            "source": "Startup Daily · Dec 2, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzkzUUo2cGpXSU1yQVh5ekFtWE9iU0pqQU8tQ0hGY1JTMHJac1l0T2k3Z3BIV3pGZjlZd1VFd3dkc0szeGJPZExPbjhEbWV6dl9sT0NkaUFtWGFmUGlNQm95TEx2bXFFV0tTQTJKWWlaMnM4RTdhN01mR2tuaEVvWHphb0NHWC0tVUREWnBRVnIzN211Wm11MA?oc=5",
+            "analyzed": true
+          }
+        ],
+        "col3": [
+          {
+            "id": "f4b1f0b3fe",
+            "region": "SOUTH EAST ASIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "More Singapore occupiers planning to increase office space; AI impact on demand still unclear: CBRE survey",
+            "insight": "Signal via EdgeProp Singapore — click to inspect source & wire context.",
+            "summary": "Reported by EdgeProp Singapore on Nov 24, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via EdgeProp Singapore (Nov 24, 2026)",
+              "Source excerpt: Reported by EdgeProp Singapore on Nov 24, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "EdgeProp Singapore · Nov 24, 2026",
+            "publisher": "EdgeProp Singapore",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajVfY1VYM3luTGppUS0xS2JrejdadnlsSzBmb0ZNSzk3RHR4ZlVwVGhIS0dSRFBVQ1FQRmI0a2d0anBkV01nRElfYmJnZFhNdnkxNWdtRUNmTnNMRktGSGliMS1CbTBqVDdhYUt3NXBYN2hfcXFOaFFvNGlyTmdTTnRXZnpoa0R6Q3J5RFlxdXBlS2gxM1ZIcHB3ZmJoSUhyRC1haDNNS3JhU1A5MTAzdS1rM09vbndyZW5MOGRnaE5oV1dETE5VbVpieXpXTkJVUnc?oc=5",
+            "analyzed": false
+          },
           {
             "id": "968fbb8469",
             "region": "AUSTRALIA",
@@ -336,28 +395,28 @@ window.FM_DATA = {
             "publisher": "The Post NZ",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajAtSUF3MTYyMmg5R1NIalV4ejE0TmhSSGlDVmJSV2hRaXpTdVJzWmtUWHl2ZV9WMTdweEkxWWlPMGZXWHQ3T2ttWEdHZXRyWV9Gam1iZjRqQWJ1QWxyOGtJeEJRbDNObjhpYzdJVzV4bl91c2tEdUd6aHpvNDEwd1A0T1Y1YXA2Mm85THZ4RGRhNy15N3VEY0FId3NxTGNYTFBFc1dPSHNBV1Y1c2YwSm1EOWE?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "c0ed55a1a3",
-            "region": "NORTH AMERICA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Inside TMA Systems' $68 Million Bet on the Software Nobody Notices Until Something Breaks",
-            "insight": "Signal via yespress.io — click to inspect source & wire context.",
-            "summary": "Reported by yespress.io on Nov 15, 2026.",
-            "bullets": [
-              "Region & Wire: NORTH AMERICA via yespress.io (Nov 15, 2026)",
-              "Source excerpt: Reported by yespress.io on Nov 15, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "yespress.io · Nov 15, 2026",
-            "publisher": "yespress.io",
-            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42SFZRODZQRmdKLVVJZFg3NnVBSndqU1BMR2dVWjZPZHlfZmQ2RXpmNEY2S3M3WEJjNGs1c3hMN0R1alluS3c?oc=5",
-            "analyzed": false
           }
         ],
-        "col3": [
+        "ycWatch": [
+          {
+            "id": "ad46e3cca6",
+            "region": "NORTH AMERICA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "AI in facilities management: Understanding where it can make a difference",
+            "insight": "UK FM operators are separating practical AI ROI from hype across maintenance and operations.",
+            "summary": "Reported by Planning, Building & Construction Today on Nov 13, 2026.",
+            "bullets": [
+              "UK industry analysis examines where artificial intelligence delivers measurable value inside FM workflows.",
+              "Buyers increasingly demand concrete operational use cases over generic AI pitches from software vendors.",
+              "Attention lens: product teams must anchor AI roadmaps in triage, dispatch, and asset uptime."
+            ],
+            "source": "Planning, Building & Construction Today · Nov 13, 2026",
+            "publisher": "Planning, Building & Construction Today",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTBvOF8yMkV4bkhTYnlNdzdBempVdnpqd0ZKaEd5a2l2a3F2RmlFNzg3Q0F0dE9tUUZLcWF6eXA5TEdJZVBOU1FWY1Zqd3huWTlRYlgzdlJyV29oMWg4Tlk5NDVKckVvaVAtcW8wLWpGWldjdG1jdmFBanFTYjBibFlmNll1V3QyUGhvcC1JLUpjTHJMeUZKYmdNTktFSk1VaTg5R195Vlo3UnRTbGFOSGZvcldSVkdnejM2LVNwQXBydUw1b2ZYdW9BUEh1b3VicnRJbw?oc=5",
+            "analyzed": true
+          },
           {
             "id": "4107e87bf3",
             "region": "SOUTH EAST ASIA",
@@ -395,27 +454,6 @@ window.FM_DATA = {
             "publisher": "DataCenterNews Asia Pacific",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUFWVUtmU0UxSndSSlVpQlpxbW52YjhGVm9ydmpMUGlvdTYwbGw4WF9Ld3BCTV83eUdpdDVTZU9VQmp2VzkwbDhYWl9HX1JNTkxFd3g2NWpMT2t0Z09xQURJc2d3YS0tNGw2Rjh6UHN0LWNLSnc0RVgwZnFmU3hEOEJ6RGxKU213ZE8ybXNJUHZxUHZMVF9v?oc=5",
             "analyzed": true
-          }
-        ],
-        "ycWatch": [
-          {
-            "id": "b862dbef86",
-            "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "INDIA",
-            "title": "Sunday PropTech acquires 89-room hotel in Kolkata, enters eastern India",
-            "insight": "Signal via ET TravelWorld — click to inspect source & wire context.",
-            "summary": "Reported by ET TravelWorld on Nov 9, 2026.",
-            "bullets": [
-              "Region & Wire: INDIA via ET TravelWorld (Nov 9, 2026)",
-              "Source excerpt: Reported by ET TravelWorld on Nov 9, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "ET TravelWorld · Nov 9, 2026",
-            "publisher": "ET TravelWorld",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2tFQ0gxWUs2a05GUzN5elg2azRsNU9OT0ZNRFRhUF9zSE4xcTlDYjFsTExNbzMxTXd5OFRuNmdaM25qT2hzVFUwRW9yQkFwUnlhREprYUl1d3IzeHhvTHNUMUttR19GZkVwZ3ZIM2FGZk1ZbUtxUTM3d3AtOHhCR0ZKRTA0Ym41bkxCN25OQmhlcmFweHBpSm4yd3M2V05tTGpUUE80emkwa1dzM1hOS1lqQnp4YnZUNUMxbFd4NGY1eXVmSUZDbjB5UkJReG95c2p2VWlPUnjSAd4BQVVfeXFMT0FEMmFBNERWQmxzRGd1dHBQODdHRHJmVk51Sl9RZmwyVUY1dzdRRnVzVkEtZmlfOENRQ1N6Mm1NdjBhNTE4Sm8ycG1VdFNTNjJKbDgyMzJCeUFycmxYRFhaTUl1d1ppVlhWYW1GQmZxQTRuV0J4cnhGczlHeEZiZnFFUWxiNXZnNjlxZVhlZnRMaWRfd1ExMWhlLS03Y01yVzIwdTBlRmpsaEJxZkhiNk9kQVRIb2otdWtHQUdfQzJ2ck5lM2ZCR19iMHBXa241VjdqQVNfbTVFMzBzbGFB?oc=5",
-            "analyzed": false
           },
           {
             "id": "3d6810bdea",
@@ -435,44 +473,6 @@ window.FM_DATA = {
             "publisher": "PropNewsTime",
             "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHgyYkk0c2VtQ0ROQ2xyeTlGRUxad1hYLUFtU2JNZEJZeUFyX0Jlbjk4bmRiSjFzNDVMdkFGa2JZczJPYTFBVDMwN3h0Q1JDT0Z3ZC1oM0s5dGRWOEp3U04ybFlIRE1CbE8tVEo2bGxWUHVGUlNtclJiaHJqR1g4aFVBTUFreU5PSzNXcGxTM0Q4bVhBQXlPekRBVmtJN3p5SF9yaWFqZm5JbDdGZi1HZnVSNkFHcktZV3JCeWhGSUJsdlNUZGgxZ2h3?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "79a1006fe1",
-            "region": "UK & EUROPE",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "Block management proptech raises £21m to disrupt ‘inefficient’ sector",
-            "insight": "A UK block-management proptech raised £21M to automate an administration-heavy segment.",
-            "summary": "Reported by The Negotiator on Nov 5, 2026.",
-            "bullets": [
-              "A UK residential block-management proptech secured £21M to modernize an inefficient legacy sector.",
-              "Heavy admin and compliance burdens in multi-tenant buildings make block ops prime for workflow AI.",
-              "Money lens: institutional capital is funding vertical software targeting underserved property ops."
-            ],
-            "source": "The Negotiator · Nov 5, 2026",
-            "publisher": "The Negotiator",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0tWMkJzaFlmSU1yYUtxRllYeVdMaVBveHRRYzNmZ2JBR3g2ZGtGWTNUenRTa3JmY1FLc1duVTBuTFlfWTlJNEVjMGc4TXZGRUgwemNNSXZESWxjSVpUUHR0eGw4ZnlHUjR3QzdaanNja012U2lGbjdUWU9TVm4wRXItTTFwZ3o2M2lqUjRMcjV5UVlvNjRDRG9IdXRpQTcyNEE?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "473176d416",
-            "region": "UK & EUROPE",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "Supa Raises £21M in Seed Funding to Transform UK Residential Block Management",
-            "insight": "Supa lands £21M seed round to modernize UK residential block operations and service workflows.",
-            "summary": "Reported by PropTech Connect on Nov 4, 2026.",
-            "bullets": [
-              "Supa raised £21M in seed funding to overhaul UK residential block management.",
-              "Large seed checks enable full-stack platforms combining resident comms, maintenance, and compliance.",
-              "Money lens: confirms strong investor conviction in automating fragmented UK residential FM."
-            ],
-            "source": "PropTech Connect · Nov 4, 2026",
-            "publisher": "PropTech Connect",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUh2T2R4YnJIQ1BsWk5rTkxBSTRsZHF2LVlheTd6VHc0UWtkaDFzc0pVSXVqSHB6bjkzTm1KU0lfS2ltRGdHSXRRTmo4QjNnVnhHN2Z5LVFJa2pDeFhKSG9mdUtpMXBKalg1WVowTml5d2FZZWVSSm1zUm0tLXg5ZVdYSmdjbGNCWjVhVFhEVDRwZGhZTUJJZXVvZW45U3B2dEg0WkZMNWI?oc=5",
-            "analyzed": true
           }
         ]
       },
@@ -480,25 +480,65 @@ window.FM_DATA = {
         "title": "Field & Operator Pulse",
         "subtitle": "All Regions · tailwinds, headwinds & what operators are doing",
         "lead": {
-          "id": "5dc9e7c0a7",
+          "id": "15f9d2d105",
           "region": "NORTH AMERICA",
-          "signal": "ATTENTION",
+          "signal": "MONEY",
           "access": "open",
           "kicker": "NORTH AMERICA",
-          "title": "ReWorld, Cumming, Wells Fargo and Topgolf post FM leader roles on FMLink’s Job Board",
-          "insight": "Enterprise brands still hire FM leaders despite a surprise November U.S. jobs drop.",
-          "summary": "December 7, 2026 – Surprise drop, that’s what the networks reported when the job numbers for November were announced on the morning of December 4. The Bureau of Labor Statistics...",
+          "title": "Congress proposes $1.5B for water cybersecurity",
+          "insight": "The Water Cyber Shield Act would establish federal security standards and provide $600 million per…",
+          "summary": "The Water Cyber Shield Act would establish federal security standards and provide $600 million per year through 2032 to help local water facilities strengthen their defenses. Experts say it may be too little too late.",
           "bullets": [
-            "ReWorld, Cumming, Wells Fargo, and Topgolf listed FM leadership roles despite weak Nov BLS job data.",
-            "Large multi-site operators continue investing in senior facilities talent even as macro hiring cools.",
-            "Attention lens: leadership hiring signals organizational maturation and tech-buying continuity."
+            "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+            "Source excerpt: The Water Cyber Shield Act would establish federal security standards and provide $600 million per year through 2032 to help local water facilities strengthen their defenses. Experts say it may be too little too late.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
           ],
-          "source": "FMLink · Dec 7, 2026",
-          "publisher": "FMLink",
-          "url": "https://www.fmlink.com/reworld-cumming-wells-fargo-and-topgolf-post-fm-leader-roles-on-fmlinks-job-board/",
-          "analyzed": true
+          "source": "Facilities Dive · Dec 8, 2026",
+          "publisher": "Facilities Dive",
+          "url": "https://www.facilitiesdive.com/news/congress-proposes-15b-for-water-cybersecurity/876625/",
+          "analyzed": false
         },
         "twoSub": [
+          {
+            "id": "23f62dab9d",
+            "region": "NORTH AMERICA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Video surveillance evolving into broader data strategy role: survey",
+            "insight": "Executives see cameras helping with maintenance, workflows and other types of decision support, says…",
+            "summary": "Executives see cameras helping with maintenance, workflows and other types of decision support, says a report prepared for video technology company Hanwha Vision.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: Executives see cameras helping with maintenance, workflows and other types of decision support, says a report prepared for video technology company Hanwha Vision.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/video-surveillance-evolving-into-broader-data-strategy-role-survey/876679/",
+            "analyzed": false
+          },
+          {
+            "id": "5dc9e7c0a7",
+            "region": "NORTH AMERICA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "ReWorld, Cumming, Wells Fargo and Topgolf post FM leader roles on FMLink’s Job Board",
+            "insight": "Enterprise brands still hire FM leaders despite a surprise November U.S. jobs drop.",
+            "summary": "December 7, 2026 – Surprise drop, that’s what the networks reported when the job numbers for November were announced on the morning of December 4. The Bureau of Labor Statistics...",
+            "bullets": [
+              "ReWorld, Cumming, Wells Fargo, and Topgolf listed FM leadership roles despite weak Nov BLS job data.",
+              "Large multi-site operators continue investing in senior facilities talent even as macro hiring cools.",
+              "Attention lens: leadership hiring signals organizational maturation and tech-buying continuity."
+            ],
+            "source": "FMLink · Dec 7, 2026",
+            "publisher": "FMLink",
+            "url": "https://www.fmlink.com/reworld-cumming-wells-fargo-and-topgolf-post-fm-leader-roles-on-fmlinks-job-board/",
+            "analyzed": true
+          }
+        ],
+        "side": [
           {
             "id": "4130b83fff",
             "region": "NORTH AMERICA",
@@ -507,7 +547,7 @@ window.FM_DATA = {
             "kicker": "NORTH AMERICA",
             "title": "New analyses, fuller process led court to OK Kennedy Center closure",
             "insight": "JLL's advisory analysis cleared a two-year Kennedy Center shutdown for major renovations.",
-            "summary": "JLL and a construction consulting firm provided analyses concluding a two-year closure would be best way to proceed with renovations, according to a U.S. district court order lifting an injunction.",
+            "summary": "JLL and a construction consulting firm provided analyses concluding a two-year closure would be the best way to proceed with renovations, according to a U.S. district court order lifting an injunction.",
             "bullets": [
               "A U.S. court lifted an injunction after JLL and consultants backed a two-year Kennedy Center closure.",
               "Data-backed capital planning increasingly dictates full-closure vs. phased-renovation decisions.",
@@ -516,6 +556,25 @@ window.FM_DATA = {
             "source": "Facilities Dive · Dec 7, 2026",
             "publisher": "Facilities Dive",
             "url": "https://www.facilitiesdive.com/news/new-analyses-fuller-process-led-court-to-ok-kennedy-center-closure/876511/",
+            "analyzed": true
+          },
+          {
+            "id": "073d2d9314",
+            "region": "NORTH AMERICA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Expanding biotechs lead life science market demand, JLL says",
+            "insight": "Expanding biotechs drive life-science demand, keeping leasing concentrated in core hubs.",
+            "summary": "Companies growing out of their existing facilities are looking to lower-cost markets, but most of the leasing volume is still taking place in high-cost hubs, the firm says.",
+            "bullets": [
+              "JLL reports expanding biotechs lead life-science demand, exploring cheaper markets but leasing in top hubs.",
+              "High-spec lab facilities require specialized MEP, cleanroom compliance, and zero-downtime FM.",
+              "Tailwind lens: sustained biotech expansion supports premium technical FM and calibration tooling."
+            ],
+            "source": "Facilities Dive · Dec 7, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/expanding-biotechs-lead-life-science-market-demand-jll-says/876573/",
             "analyzed": true
           },
           {
@@ -538,26 +597,7 @@ window.FM_DATA = {
             "analyzed": true
           }
         ],
-        "side": [
-          {
-            "id": "4eb6301f41",
-            "region": "NORTH AMERICA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Improving resilience, lowering risks: how Energy-as-a-Service meets multiple facility needs",
-            "insight": "Energy-as-a-Service lets operators fund resilience upgrades without upfront CapEx strain.",
-            "summary": "Learn how Energy-as-a-Service meets facility needs without straining your budget.",
-            "bullets": [
-              "Energy-as-a-Service (EaaS) models are positioned to address resilience needs without straining budgets.",
-              "Shifting upgrades to OpEx lets capital-constrained FM teams modernize aging HVAC and power assets.",
-              "Money lens: third-party financing unlocks energy retrofits that traditional CapEx cycles stall."
-            ],
-            "source": "Facilities Dive · Dec 7, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/spons/improving-resilience-lowering-risks-how-energy-as-a-service-meets-multipl/875948/",
-            "analyzed": true
-          },
+        "grid3": [
           {
             "id": "b4f2903a1a",
             "region": "NORTH AMERICA",
@@ -575,6 +615,25 @@ window.FM_DATA = {
             "source": "Facilities Dive · Dec 7, 2026",
             "publisher": "Facilities Dive",
             "url": "https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/",
+            "analyzed": true
+          },
+          {
+            "id": "4eb6301f41",
+            "region": "NORTH AMERICA",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Improving resilience, lowering risks: how Energy-as-a-Service meets multiple facility needs",
+            "insight": "Energy-as-a-Service lets operators fund resilience upgrades without upfront CapEx strain.",
+            "summary": "Learn how Energy-as-a-Service meets facility needs without straining your budget.",
+            "bullets": [
+              "Energy-as-a-Service (EaaS) models are positioned to address resilience needs without straining budgets.",
+              "Shifting upgrades to OpEx lets capital-constrained FM teams modernize aging HVAC and power assets.",
+              "Money lens: third-party financing unlocks energy retrofits that traditional CapEx cycles stall."
+            ],
+            "source": "Facilities Dive · Dec 7, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/spons/improving-resilience-lowering-risks-how-energy-as-a-service-meets-multipl/875948/",
             "analyzed": true
           },
           {
@@ -596,87 +655,28 @@ window.FM_DATA = {
             "url": "https://www.facilitiesdive.com/news/first-phase-complete-for-jfk-terminal-6/876458/",
             "analyzed": true
           }
-        ],
-        "grid3": [
-          {
-            "id": "9a45f5d78c",
-            "region": "NORTH AMERICA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Cool, calm and protected: A mission-critical guide to architectural louvers on data centers",
-            "insight": "Data center envelopes require specialized louver specs to shield cooling and critical compute.",
-            "summary": "December 4, 2026 – A data center building envelope is much more than an exterior enclosure. It is a high-performance system designed to protect critical computing infrastructure while also supporting...",
-            "bullets": [
-              "Technical guide details how architectural louvers protect data center airflow and critical equipment.",
-              "Thermal and weather resilience at the building envelope directly governs uptime and PUE efficiency.",
-              "Action lens: integrate envelope and airflow component specs into mission-critical PM schedules."
-            ],
-            "source": "FMLink · Dec 4, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cool-calm-and-protected-a-mission-critical-guide-to-architectural-louvers-on-data-centers/",
-            "analyzed": true
-          },
-          {
-            "id": "aab22c9ce4",
-            "region": "NORTH AMERICA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Campus maintenance, safety factor into enrollment decisions: survey",
-            "insight": "Deferred maintenance directly hurts college enrollment for two-thirds of prospective students.",
-            "summary": "Two-thirds of consumers say signs of deferred maintenance affect whether they want to attend a college, according to a report by real estate management technology company Accruent.",
-            "bullets": [
-              "Accruent survey finds two-thirds of consumers say visible deferred maintenance impacts college choice.",
-              "Campus upkeep is no longer a back-office cost; visible facility decay directly erodes tuition revenue.",
-              "Headwind lens: aging campus backlogs create urgent pressure to prioritize visible capital repairs."
-            ],
-            "source": "Facilities Dive · Dec 4, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/news/campus-maintenance-safety-factor-into-enrollment-decisions-survey/876422/",
-            "analyzed": true
-          },
-          {
-            "id": "c71893b61f",
-            "region": "NORTH AMERICA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "The holiday shutdown checklist: What happens to your building when everyone goes home?",
-            "insight": "Unmonitored holiday vacancies turn minor mechanical and water faults into major failures.",
-            "summary": "Buildings don’t recognize holidays. Mechanical equipment doesn’t know it’s Christmas, and water lines don’t care that it’s Thanksgiving. When buildings sit empty for an extended break, small problems can turn...",
-            "bullets": [
-              "FMLink flags extended holiday shutdowns as peak risk windows for undetected HVAC and water leaks.",
-              "Empty buildings lack human eyes, amplifying value of remote sensors and automated shutoff checks.",
-              "Action lens: automate pre-break shutdown checklists and alert thresholds before holiday periods."
-            ],
-            "source": "FMLink · Dec 4, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/holiday-shutdown-checklist-what-happens-to-your-building-when-everyone-goes-home/",
-            "analyzed": true
-          }
         ]
       },
       "p4": {
         "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
-          "id": "ff0e7b86f3",
+          "id": "1da798c2b5",
           "region": "MIDDLE EAST",
-          "signal": "ACTION",
+          "signal": "TAILWIND",
           "access": "open",
           "kicker": "MIDDLE EAST",
-          "title": "UAE launches Jais 3, Arabic-native AI for speech, writing and agents",
-          "insight": "Arabic-native agentic AI unlocks localized voice work orders and field copilots.",
-          "summary": "Reported by Gulf News on Oct 15, 2026.",
+          "title": "Saudi Arabia facility management market set for strong growth, ETFacilities",
+          "insight": "Expanding KSA building stock accelerates shift from ad-hoc labor to managed FM.",
+          "summary": "Reported by facilities.economictimes.indiatimes.com on Nov 8, 2026.",
           "bullets": [
-            "UAE released Jais 3, an Arabic-native AI model supporting speech, text, and agents.",
-            "Bilingual field teams can adopt voice-first dispatch, intake, and inspection agents.",
-            "Action: Evaluate Arabic-native voice and agent workflows for GCC technician tooling."
+            "Saudi Arabia's facility management market is forecast for strong near-term expansion.",
+            "Rapid asset additions require scalable digital workflows rather than manual oversight.",
+            "Tailwind: Kingdom-wide development continues pulling enterprise FM platforms into KSA."
           ],
-          "source": "Gulf News · Oct 15, 2026",
-          "publisher": "Gulf News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3VzQU1qTldiMWJGUGpuRmxhUUwzdTlCQUgzYnB2TmdHWWlaZGpEeWVPZE1ZNTUzUUJHMkVxZ0xaLWVSd3lpTHF6MkgyU3hpOFhhbmljS1hrWmRWZ3hTUXRIQTFDMEZsWm43R3doV1N5Nk1jRG5QdUhLVHhrdnNZZmxMZzJxQ2l6b2tqbWFKV1lqS1IySTRkNnZKTXNBTmZOX0pWZjdB0gG2AUFVX3lxTE1lLTBKRVpNWDM0ZFJUbThxWDhVc25XcHpiX1M5MG9EYW9FWHd5Y1NpbGZPcFM4VklCUGtSY2NHdnd0VUlSalAydFhJYW9kN21keVlOZXRPdUgxNUhaV0VWaU4ydGN5MnhnTmlLalBTUHN6cnV3Mk1yZTBEMlBvbHhQU1RqUndMbU54bENoQWxMNDUzRkFVd054TmhENnl2OW9vVUVnZ05XM2JJY1cyZDJzblVsODRB?oc=5",
+          "source": "facilities.economictimes.indiatimes.com · Nov 8, 2026",
+          "publisher": "facilities.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZDA4ZmRKSnk2S3ZFRXJFMV9kZzVfS194bDNnWG5FekJ2bVlKZ19zeWpteDY1WWh3NThrWFR3dllidGZTN0xuYUJHSnZSUGhMcUxSbFF5SW80YWVRWTlTNC10d3dNZjZCLXJIeGZaMmY3TDJsTVh3VzZ5cGVWd1NnN1JnZ05lcXdwamNYSkZUN1dUZ3JjaG1DQ29Xb0JWeXd0djlMTkk4YzBvZGZDVkR6bFVYNnhQVlhlQVhnTExlWmt1NGVlUzhwTVNUczZjeWwtQVcwSnE3Y1FIT2tDd3Q0?oc=5",
           "analyzed": true
         },
         "thesis": [
@@ -703,61 +703,131 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
+            "signal": "TAILWIND",
             "access": "open",
             "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
+          }
+        ]
+      }
+    },
+    "na": {
+      "pulse": {
+        "money": "PE buys commercial HVAC (Thermal Concepts), Simpro opens Montréal AI hub; JFK $19B & Starbucks 2k-store CapEx.",
+        "tailwinds": "Agentic & mobile AI shipping via TK Elevator, Zuper, Carrier, Salesforce; CBRE sees AI net-positive for offices.",
+        "headwinds": "Iran-linked hackers target water/energy OT; deferred maintenance hits college enrollment; poor handover risks.",
+        "action": "Decommission web-exposed PLCs, diagnose breaker patterns over resets, and enforce winter/holiday checklists."
+      },
+      "p1": {
+        "leftHeader": "BRIEFINGS · NORTH AMERICA",
+        "whatsNews": [
+          {
+            "id": "15f9d2d105",
+            "region": "NORTH AMERICA",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Congress proposes $1.5B for water cybersecurity",
+            "insight": "The Water Cyber Shield Act would establish federal security standards and provide $600 million per…",
+            "summary": "The Water Cyber Shield Act would establish federal security standards and provide $600 million per year through 2032 to help local water facilities strengthen their defenses. Experts say it may be too little too late.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The Water Cyber Shield Act would establish federal security standards and provide $600 million per year through 2032 to help local water facilities strengthen their defenses. Experts say it may be too little too late.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/congress-proposes-15b-for-water-cybersecurity/876625/",
+            "analyzed": false
+          },
+          {
+            "id": "23f62dab9d",
+            "region": "NORTH AMERICA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Video surveillance evolving into broader data strategy role: survey",
+            "insight": "Executives see cameras helping with maintenance, workflows and other types of decision support, says…",
+            "summary": "Executives see cameras helping with maintenance, workflows and other types of decision support, says a report prepared for video technology company Hanwha Vision.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: Executives see cameras helping with maintenance, workflows and other types of decision support, says a report prepared for video technology company Hanwha Vision.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/video-surveillance-evolving-into-broader-data-strategy-role-survey/876679/",
+            "analyzed": false
           },
           {
             "id": "a9f8895645",
@@ -777,20 +847,7 @@ window.FM_DATA = {
             "publisher": "FMLink",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
             "analyzed": true
-          }
-        ]
-      }
-    },
-    "na": {
-      "pulse": {
-        "money": "PE buys commercial HVAC (Thermal Concepts), Simpro opens Montréal AI hub; JFK $19B & Starbucks 2k-store CapEx.",
-        "tailwinds": "Agentic & mobile AI shipping via TK Elevator, Zuper, Carrier, Salesforce; CBRE sees AI net-positive for offices.",
-        "headwinds": "Iran-linked hackers target water/energy OT; deferred maintenance hits college enrollment; poor handover risks.",
-        "action": "Decommission web-exposed PLCs, diagnose breaker patterns over resets, and enforce winter/holiday checklists."
-      },
-      "p1": {
-        "leftHeader": "BRIEFINGS · NORTH AMERICA",
-        "whatsNews": [
+          },
           {
             "id": "5dc9e7c0a7",
             "region": "NORTH AMERICA",
@@ -818,7 +875,7 @@ window.FM_DATA = {
             "kicker": "NORTH AMERICA",
             "title": "New analyses, fuller process led court to OK Kennedy Center closure",
             "insight": "JLL's advisory analysis cleared a two-year Kennedy Center shutdown for major renovations.",
-            "summary": "JLL and a construction consulting firm provided analyses concluding a two-year closure would be best way to proceed with renovations, according to a U.S. district court order lifting an injunction.",
+            "summary": "JLL and a construction consulting firm provided analyses concluding a two-year closure would be the best way to proceed with renovations, according to a U.S. district court order lifting an injunction.",
             "bullets": [
               "A U.S. court lifted an injunction after JLL and consultants backed a two-year Kennedy Center closure.",
               "Data-backed capital planning increasingly dictates full-closure vs. phased-renovation decisions.",
@@ -827,6 +884,47 @@ window.FM_DATA = {
             "source": "Facilities Dive · Dec 7, 2026",
             "publisher": "Facilities Dive",
             "url": "https://www.facilitiesdive.com/news/new-analyses-fuller-process-led-court-to-ok-kennedy-center-closure/876511/",
+            "analyzed": true
+          }
+        ],
+        "centerHeader": "LEAD SIGNAL · NORTH AMERICA",
+        "lead": {
+          "id": "bcd8dde74d",
+          "region": "NORTH AMERICA",
+          "signal": "ACTION",
+          "access": "open",
+          "kicker": "NORTH AMERICA",
+          "title": "40+ organizations partner with IWBI to improve IAQ testing",
+          "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+          "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+          "bullets": [
+            "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+            "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+          ],
+          "source": "Facilities Dive · Dec 8, 2026",
+          "publisher": "Facilities Dive",
+          "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+          "analyzed": false
+        },
+        "centerList": [
+          {
+            "id": "073d2d9314",
+            "region": "NORTH AMERICA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "Expanding biotechs lead life science market demand, JLL says",
+            "insight": "Expanding biotechs drive life-science demand, keeping leasing concentrated in core hubs.",
+            "summary": "Companies growing out of their existing facilities are looking to lower-cost markets, but most of the leasing volume is still taking place in high-cost hubs, the firm says.",
+            "bullets": [
+              "JLL reports expanding biotechs lead life-science demand, exploring cheaper markets but leasing in top hubs.",
+              "High-spec lab facilities require specialized MEP, cleanroom compliance, and zero-downtime FM.",
+              "Tailwind lens: sustained biotech expansion supports premium technical FM and calibration tooling."
+            ],
+            "source": "Facilities Dive · Dec 7, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/expanding-biotechs-lead-life-science-market-demand-jll-says/876573/",
             "analyzed": true
           },
           {
@@ -846,6 +944,28 @@ window.FM_DATA = {
             "source": "Facilities Dive · Dec 7, 2026",
             "publisher": "Facilities Dive",
             "url": "https://www.facilitiesdive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-facilities/876549/",
+            "analyzed": true
+          }
+        ],
+        "rightHeader": "NORTH AMERICA · BUILDINGS & OPS",
+        "rightList": [
+          {
+            "id": "b4f2903a1a",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "A storm response plan starts before the forecast",
+            "insight": "Pre-storm playbooks protect occupants, speed roof-damage claims, and cut downtime.",
+            "summary": "A practical framework for protecting people, documenting roof damage and restoring operations.",
+            "bullets": [
+              "Guidance outlines pre-forecast storm prep covering life safety, roof documentation, and recovery.",
+              "Timestamped pre-loss asset photos and digital checklists accelerate insurance claims and vendor dispatch.",
+              "Action lens: embed pre-weather inspection triggers and mobile photo capture into CMMS workflows."
+            ],
+            "source": "Facilities Dive · Dec 7, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/",
             "analyzed": true
           },
           {
@@ -867,47 +987,6 @@ window.FM_DATA = {
             "url": "https://www.facilitiesdive.com/spons/improving-resilience-lowering-risks-how-energy-as-a-service-meets-multipl/875948/",
             "analyzed": true
           },
-          {
-            "id": "b4f2903a1a",
-            "region": "NORTH AMERICA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "A storm response plan starts before the forecast",
-            "insight": "Pre-storm playbooks protect occupants, speed roof-damage claims, and cut downtime.",
-            "summary": "A practical framework for protecting people, documenting roof damage and restoring operations.",
-            "bullets": [
-              "Guidance outlines pre-forecast storm prep covering life safety, roof documentation, and recovery.",
-              "Timestamped pre-loss asset photos and digital checklists accelerate insurance claims and vendor dispatch.",
-              "Action lens: embed pre-weather inspection triggers and mobile photo capture into CMMS workflows."
-            ],
-            "source": "Facilities Dive · Dec 7, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/spons/a-storm-response-plan-starts-before-the-forecast-1/876500/",
-            "analyzed": true
-          }
-        ],
-        "centerHeader": "LEAD SIGNAL · NORTH AMERICA",
-        "lead": {
-          "id": "a9f8895645",
-          "region": "NORTH AMERICA",
-          "signal": "TAILWIND",
-          "access": "open",
-          "kicker": "NORTH AMERICA",
-          "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-          "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-          "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
-          "bullets": [
-            "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-            "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-            "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
-          ],
-          "source": "FMLink · Dec 7, 2026",
-          "publisher": "FMLink",
-          "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-          "analyzed": true
-        },
-        "centerList": [
           {
             "id": "0237c3e32d",
             "region": "NORTH AMERICA",
@@ -944,85 +1023,6 @@ window.FM_DATA = {
             "source": "FMLink · Dec 4, 2026",
             "publisher": "FMLink",
             "url": "https://www.fmlink.com/cool-calm-and-protected-a-mission-critical-guide-to-architectural-louvers-on-data-centers/",
-            "analyzed": true
-          }
-        ],
-        "rightHeader": "NORTH AMERICA · BUILDINGS & OPS",
-        "rightList": [
-          {
-            "id": "aab22c9ce4",
-            "region": "NORTH AMERICA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Campus maintenance, safety factor into enrollment decisions: survey",
-            "insight": "Deferred maintenance directly hurts college enrollment for two-thirds of prospective students.",
-            "summary": "Two-thirds of consumers say signs of deferred maintenance affect whether they want to attend a college, according to a report by real estate management technology company Accruent.",
-            "bullets": [
-              "Accruent survey finds two-thirds of consumers say visible deferred maintenance impacts college choice.",
-              "Campus upkeep is no longer a back-office cost; visible facility decay directly erodes tuition revenue.",
-              "Headwind lens: aging campus backlogs create urgent pressure to prioritize visible capital repairs."
-            ],
-            "source": "Facilities Dive · Dec 4, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/news/campus-maintenance-safety-factor-into-enrollment-decisions-survey/876422/",
-            "analyzed": true
-          },
-          {
-            "id": "c71893b61f",
-            "region": "NORTH AMERICA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "The holiday shutdown checklist: What happens to your building when everyone goes home?",
-            "insight": "Unmonitored holiday vacancies turn minor mechanical and water faults into major failures.",
-            "summary": "Buildings don’t recognize holidays. Mechanical equipment doesn’t know it’s Christmas, and water lines don’t care that it’s Thanksgiving. When buildings sit empty for an extended break, small problems can turn...",
-            "bullets": [
-              "FMLink flags extended holiday shutdowns as peak risk windows for undetected HVAC and water leaks.",
-              "Empty buildings lack human eyes, amplifying value of remote sensors and automated shutoff checks.",
-              "Action lens: automate pre-break shutdown checklists and alert thresholds before holiday periods."
-            ],
-            "source": "FMLink · Dec 4, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/holiday-shutdown-checklist-what-happens-to-your-building-when-everyone-goes-home/",
-            "analyzed": true
-          },
-          {
-            "id": "2c500ce2be",
-            "region": "NORTH AMERICA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Starbucks expands renovation program",
-            "insight": "Starbucks will remodel 2,000 U.S. stores in FY27 after prior refreshes lifted store sales.",
-            "summary": "The coffee giant is remodeling 2,000 stores in fiscal 2027 across markets ranging from Honolulu to Boston, after earlier waves of renovation raised sales.",
-            "bullets": [
-              "Starbucks plans to remodel 2,000 stores in fiscal 2027 after earlier renovations boosted sales.",
-              "High-velocity retail rollouts stress multi-site project tracking, contractor SLAs, and asset handovers.",
-              "Money lens: proven ROI from store refreshes drives major multi-site vendor and CapEx software spend."
-            ],
-            "source": "Facilities Dive · Dec 4, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/news/starbucks-expands-renovation-program/876280/",
-            "analyzed": true
-          },
-          {
-            "id": "ab2e3475b2",
-            "region": "NORTH AMERICA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "Stop resetting the breaker: A trip is a fault report, not the problem.",
-            "insight": "Breaker trip patterns diagnose load, moisture, or wiring faults—stop blind resets.",
-            "summary": "Trips that cluster at 3 p.m. on hot days point toward load. Trips that follow rain point toward water. A breaker that trips no matter what is on points toward the breaker, a connection or the wiring itself.",
-            "bullets": [
-              "Facilities Dive notes hot-afternoon, rainy, or random breaker trips signal distinct root causes.",
-              "Repeated manual resets mask electrical hazards and risk equipment damage or fire incidents.",
-              "Action lens: capture trip time and weather context in work orders to route root-cause repairs."
-            ],
-            "source": "Facilities Dive · Dec 3, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/news/stop-resetting-breaker-trip-fault-report-problem/876200/",
             "analyzed": true
           }
         ]
@@ -1051,24 +1051,45 @@ window.FM_DATA = {
         },
         "col2": [
           {
-            "id": "c0ed55a1a3",
+            "id": "ad46e3cca6",
             "region": "NORTH AMERICA",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "NORTH AMERICA",
-            "title": "Inside TMA Systems' $68 Million Bet on the Software Nobody Notices Until Something Breaks",
-            "insight": "Signal via yespress.io — click to inspect source & wire context.",
-            "summary": "Reported by yespress.io on Nov 15, 2026.",
+            "title": "AI in facilities management: Understanding where it can make a difference",
+            "insight": "UK FM operators are separating practical AI ROI from hype across maintenance and operations.",
+            "summary": "Reported by Planning, Building & Construction Today on Nov 13, 2026.",
             "bullets": [
-              "Region & Wire: NORTH AMERICA via yespress.io (Nov 15, 2026)",
-              "Source excerpt: Reported by yespress.io on Nov 15, 2026.",
+              "UK industry analysis examines where artificial intelligence delivers measurable value inside FM workflows.",
+              "Buyers increasingly demand concrete operational use cases over generic AI pitches from software vendors.",
+              "Attention lens: product teams must anchor AI roadmaps in triage, dispatch, and asset uptime."
+            ],
+            "source": "Planning, Building & Construction Today · Nov 13, 2026",
+            "publisher": "Planning, Building & Construction Today",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTBvOF8yMkV4bkhTYnlNdzdBempVdnpqd0ZKaEd5a2l2a3F2RmlFNzg3Q0F0dE9tUUZLcWF6eXA5TEdJZVBOU1FWY1Zqd3huWTlRYlgzdlJyV29oMWg4Tlk5NDVKckVvaVAtcW8wLWpGWldjdG1jdmFBanFTYjBibFlmNll1V3QyUGhvcC1JLUpjTHJMeUZKYmdNTktFSk1VaTg5R195Vlo3UnRTbGFOSGZvcldSVkdnejM2LVNwQXBydUw1b2ZYdW9BUEh1b3VicnRJbw?oc=5",
+            "analyzed": true
+          },
+          {
+            "id": "3d16cc06dd",
+            "region": "NORTH AMERICA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "AI isn’t a tool, it’s a teammate: facilities management CEO",
+            "insight": "Signal via Facilities Dive — click to inspect source & wire context.",
+            "summary": "Reported by Facilities Dive on Oct 5, 2026.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Oct 5, 2026)",
+              "Source excerpt: Reported by Facilities Dive on Oct 5, 2026.",
               "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "yespress.io · Nov 15, 2026",
-            "publisher": "yespress.io",
-            "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42SFZRODZQRmdKLVVJZFg3NnVBSndqU1BMR2dVWjZPZHlfZmQ2RXpmNEY2S3M3WEJjNGs1c3hMN0R1alluS3c?oc=5",
+            "source": "Facilities Dive · Oct 5, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVFXd3BFS1JUTVp6d25qSHpJSkZuSlFDMDhPSm1hNWxmWURCRDdrNDdFakdNbjJTM1k4ZzBVNGN6cHVPLTY0S1pPcnhRbExNdmNvRTcyRGs1SFVqS1p0ME9XeVczeThIWkE3SGVVdWlGeXdwQkJTbUdlTjRURjRFVUdGZ2t2NmdFSDVubVF4VF82WGVJQktFQ2FmTWE2M3V5MUVUMjBvUQ?oc=5",
             "analyzed": false
-          },
+          }
+        ],
+        "col3": [
           {
             "id": "d91e5a8380",
             "region": "NORTH AMERICA",
@@ -1087,9 +1108,7 @@ window.FM_DATA = {
             "publisher": "Salesforce",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnVtOEExTDdHSnlndjVfNE8zYWNKcGVFOFdzd0pnVjFJX2E0Q09TZlZYMUYtOVFpNmxQSEZVR281Z1Z6VUNvamhrdVV4Q2JON3U5UXUwT3AxalF3ZkpXN0JuZjFPcFpNTjg1MzNPTHpHZm1xekQtT1RWVXRZRkNsQ1dkLWV1TXpHYmgtTVRWcHpVd0xhalVVandYQ3hTVlpSTzZNTXIyZHdyc19TTF9KcmVIRnY?oc=5",
             "analyzed": true
-          }
-        ],
-        "col3": [
+          },
           {
             "id": "adac9ddddf",
             "region": "NORTH AMERICA",
@@ -1108,7 +1127,9 @@ window.FM_DATA = {
             "publisher": "Roofing Contractor",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0IwTVZhZ2V0b29hZEcyZVgzdE9zQ29VYk1ULVBjbWJLSi01Q3ZhLUdqYzVHZGUyQUhxYTd3VURrVUlMTEdpdkFkV3g5dGZjcVo4WTlmbXdBdTdHdGd5UExGLTF0akdGZnRtLWg3b3RrdmR4dEs2U3BTcW8xdFhXaVVXMmo2SmpSYWotZlVab1paYzY0MnFrWjdsRWxYN1Nn?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "ycWatch": [
           {
             "id": "148e3d6116",
             "region": "NORTH AMERICA",
@@ -1127,9 +1148,7 @@ window.FM_DATA = {
             "publisher": "Facilities Dive",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNmsxU1Q0bEFGUTladnNxc0pHLTBGN3FTR0VEdy1BZkd5V1prS21uaWxzdXNySDNJVHhpQjZJRGxvZGVrVW93Zmp5UFpiSFlZczNYYmwxZm5LaXN0NVpKRDg4bU5mUGw5LVY2Sm5raWQzbFFGYjhacld5SUhkSUtnVVNZOFVHempGUFRfVFl4cGw1QzlPQ2ZDRF90MDhRYmJ0N19nVW1SWG44TW5KQjN3?oc=5",
             "analyzed": true
-          }
-        ],
-        "ycWatch": [
+          },
           {
             "id": "a681d82419",
             "region": "NORTH AMERICA",
@@ -1186,25 +1205,6 @@ window.FM_DATA = {
             "publisher": "G2 Learn Hub",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvTnJIYm96MHJZYkpPSGRsWkpIeDlCbjEwbWlNWDhjZjRXTWdxT01ZaEVMdzhqWFZIR25ZaDNJMUxRcVJjVUNSRURWR2J3Y29sdmlCOGlSRUNKRXVNNVFCMGNvZUltQ2_SAXdBVV95cUxNSFJXMGhyTTF1NFFlaVl1d201NWRLWTBWSXdXNTdiSEsyOENLOGRMWmxBUUl4d045VEc1M0dWc2I1NVM4LWNMZXVuSXhUbGwta2pxMXNsRFVQX1A4SmJzXzBHTndLTEZrUzB2a2ZCZ3oxTmlzZVJpVQ?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "58194832c4",
-            "region": "NORTH AMERICA",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "The AI Revolution and its Impact on Facilities Management",
-            "insight": "Industry commentary underscores AI shifting FM from reactive upkeep to tech-led workflows.",
-            "summary": "Reported by Facilitiesnet on Apr 28, 2026.",
-            "bullets": [
-              "Facilitiesnet examines how the broader AI wave is reshaping core facilities management practices.",
-              "Growing trade-press education primes conservative FM buyers to budget for AI-assisted operations.",
-              "Tailwind lens: market awareness supports faster adoption of automated triage and analytics."
-            ],
-            "source": "Facilitiesnet · Apr 28, 2026",
-            "publisher": "Facilitiesnet",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUZKY2kwRVdySXRVQU9JLTJYRkFIdzR6SXhtYmo2VmxycjlON1BXVmdQVmpyeDk5RXBOMS1jTk1DZkdKMy1lOEE1N21ONmltYnNRcVhiMlNjZ2t1bkctVC1GZV93V3YzbVV4bzlGV3BJYTN1eUwtOFlFdEFVdlhjc1pzNE96UTJPNFd5NlVTMTVWaDRVdVk5Z1ZvMTVncXRzdUNWNWU5UVd0V00zRXB5ag?oc=5",
-            "analyzed": true
           }
         ]
       },
@@ -1212,43 +1212,43 @@ window.FM_DATA = {
         "title": "Field & Operator Pulse",
         "subtitle": "North America · tailwinds, headwinds & what operators are doing",
         "lead": {
-          "id": "4c79b8dacd",
+          "id": "aab22c9ce4",
           "region": "NORTH AMERICA",
-          "signal": "TAILWIND",
+          "signal": "HEADWIND",
           "access": "open",
           "kicker": "NORTH AMERICA",
-          "title": "Lego plant will use solar, battery storage for 80% of its energy",
-          "insight": "Lego's 115k sqm plant targets 80% solar-plus-storage power and onsite rainwater reuse.",
-          "summary": "The Danish toymaker will also treat rainwater for reuse in the 115,000 square-meter manufacturing facility, the company said.",
+          "title": "Campus maintenance, safety factor into enrollment decisions: survey",
+          "insight": "Deferred maintenance directly hurts college enrollment for two-thirds of prospective students.",
+          "summary": "Two-thirds of consumers say signs of deferred maintenance affect whether they want to attend a college, according to a report by real estate management technology company Accruent.",
           "bullets": [
-            "Lego will power 80% of a 115,000 sqm plant via solar and battery storage plus treated rainwater.",
-            "Large industrial facilities increasingly embed microgrids and closed-loop water systems on site.",
-            "Tailwind lens: industrial sustainability mandates expand FM scope into DER and water-ops software."
+            "Accruent survey finds two-thirds of consumers say visible deferred maintenance impacts college choice.",
+            "Campus upkeep is no longer a back-office cost; visible facility decay directly erodes tuition revenue.",
+            "Headwind lens: aging campus backlogs create urgent pressure to prioritize visible capital repairs."
           ],
-          "source": "Facilities Dive · Dec 3, 2026",
+          "source": "Facilities Dive · Dec 4, 2026",
           "publisher": "Facilities Dive",
-          "url": "https://www.facilitiesdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876212/",
+          "url": "https://www.facilitiesdive.com/news/campus-maintenance-safety-factor-into-enrollment-decisions-survey/876422/",
           "analyzed": true
         },
         "twoSub": [
           {
-            "id": "645048fd29",
+            "id": "c71893b61f",
             "region": "NORTH AMERICA",
-            "signal": "HEADWIND",
+            "signal": "ACTION",
             "access": "open",
             "kicker": "NORTH AMERICA",
-            "title": "Security in Richmond, Virginia, facilities would benefit from citywide standards and processes, audit finds",
-            "insight": "Each city agency manages its own access control, guard staffing and contract administration, the…",
-            "summary": "Each city agency manages its own access control, guard staffing and contract administration, the city’s auditor found. The report recommended 10 steps for improvement.",
+            "title": "The holiday shutdown checklist: What happens to your building when everyone goes home?",
+            "insight": "Unmonitored holiday vacancies turn minor mechanical and water faults into major failures.",
+            "summary": "Buildings don’t recognize holidays. Mechanical equipment doesn’t know it’s Christmas, and water lines don’t care that it’s Thanksgiving. When buildings sit empty for an extended break, small problems can turn...",
             "bullets": [
-              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 3, 2026)",
-              "Source excerpt: Each city agency manages its own access control, guard staffing and contract administration, the city’s auditor found. The report recommended 10 steps for improvement.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+              "FMLink flags extended holiday shutdowns as peak risk windows for undetected HVAC and water leaks.",
+              "Empty buildings lack human eyes, amplifying value of remote sensors and automated shutoff checks.",
+              "Action lens: automate pre-break shutdown checklists and alert thresholds before holiday periods."
             ],
-            "source": "Facilities Dive · Dec 3, 2026",
-            "publisher": "Facilities Dive",
-            "url": "https://www.facilitiesdive.com/news/security-in-richmond-virginia-facilities-would-benefit-from-citywide-stan/876265/",
-            "analyzed": false
+            "source": "FMLink · Dec 4, 2026",
+            "publisher": "FMLink",
+            "url": "https://www.fmlink.com/holiday-shutdown-checklist-what-happens-to-your-building-when-everyone-goes-home/",
+            "analyzed": true
           },
           {
             "id": "3cfecec4a7",
@@ -1435,6 +1435,95 @@ window.FM_DATA = {
         ],
         "regions": [
           {
+            "id": "f51d019d04",
+            "region": "MIDDLE EAST",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "MIDDLE EAST",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
+            "bullets": [
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "556d5b8f93",
+            "region": "AUSTRALIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
+            "bullets": [
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "04ace3d19d",
+            "region": "SOUTH EAST ASIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
+          }
+        ]
+      }
+    },
+    "me": {
+      "pulse": {
+        "money": "Sovereign funds, PE, and DFDF back GCC district cooling M&A, Saudi workforce housing tech, and IFM roll-ups.",
+        "tailwinds": "$50B+ Saudi FM, $11.15B Qatar growth, and UAE PropTech doubling fuel shift from reactive fixes to uptime SLAs.",
+        "headwinds": "Hormuz escalation and surging oil threaten Gulf spares supply chains, squeezing fixed-price FM contract margins.",
+        "action": "Adopt Arabic-native Jais 3 agents, build KSA consultancy ties, and pitch unified IFM/predictive uptime platforms."
+      },
+      "p1": {
+        "leftHeader": "BRIEFINGS · MIDDLE EAST",
+        "whatsNews": [
+          {
             "id": "b258dd89ee",
             "region": "MIDDLE EAST",
             "signal": "MONEY",
@@ -1453,76 +1542,6 @@ window.FM_DATA = {
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
             "analyzed": true
           },
-          {
-            "id": "b79181360f",
-            "region": "AUSTRALIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
-            "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
-            ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "f3b9adad9b",
-            "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
-            "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
-            ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
-          }
-        ]
-      }
-    },
-    "me": {
-      "pulse": {
-        "money": "Sovereign funds, PE, and DFDF back GCC district cooling M&A, Saudi workforce housing tech, and IFM roll-ups.",
-        "tailwinds": "$50B+ Saudi FM, $11.15B Qatar growth, and UAE PropTech doubling fuel shift from reactive fixes to uptime SLAs.",
-        "headwinds": "Hormuz escalation and surging oil threaten Gulf spares supply chains, squeezing fixed-price FM contract margins.",
-        "action": "Adopt Arabic-native Jais 3 agents, build KSA consultancy ties, and pitch unified IFM/predictive uptime platforms."
-      },
-      "p1": {
-        "leftHeader": "BRIEFINGS · MIDDLE EAST",
-        "whatsNews": [
           {
             "id": "a409ee64ff",
             "region": "MIDDLE EAST",
@@ -1598,7 +1617,29 @@ window.FM_DATA = {
             "publisher": "CairoScene",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOakFaZHZoZU9KTVFyemtDVGhVa2JSdjViZnhaYVM0OFFvNmNlamtmZ1JuUXB6Y1JnYXF5QTVUbnBzRmo3QkpCZ0NzVHZMcVJSb0FTbW9ucDExWWxONXAxNHNyRjJ3ZHRIcjJiLXgwQ1NQQ3B4SzQwMXBFNWFRaVFHdElZMFNNQUtNbk1kNmk5THZYMlNoQmtsem85RzRoaVhzZkxVWQ?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "centerHeader": "LEAD SIGNAL · MIDDLE EAST",
+        "lead": {
+          "id": "f51d019d04",
+          "region": "MIDDLE EAST",
+          "signal": "ATTENTION",
+          "access": "open",
+          "kicker": "MIDDLE EAST",
+          "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+          "insight": "Signal via Today.Az — click to inspect source & wire context.",
+          "summary": "Reported by Today.Az on Dec 8, 2026.",
+          "bullets": [
+            "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+            "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+          ],
+          "source": "Today.Az · Dec 8, 2026",
+          "publisher": "Today.Az",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+          "analyzed": false
+        },
+        "centerList": [
           {
             "id": "1fe43371ed",
             "region": "MIDDLE EAST",
@@ -1617,29 +1658,7 @@ window.FM_DATA = {
             "publisher": "وزارة البلديات والإسكان",
             "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5USk9GS1dfMUFMdDNvanNLU2V4TGJJV2NJTzVjWExmMlppV1daTjM5dUJaZFdiVjZRWFpaMUMwTXBYWVVBeGhRbEtnZUZYWUpuOER5d291dnFiM0xOMWpqdGdTa0swVTFa?oc=5",
             "analyzed": true
-          }
-        ],
-        "centerHeader": "LEAD SIGNAL · MIDDLE EAST",
-        "lead": {
-          "id": "b258dd89ee",
-          "region": "MIDDLE EAST",
-          "signal": "MONEY",
-          "access": "open",
-          "kicker": "MIDDLE EAST",
-          "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-          "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-          "summary": "Reported by Dealroom on Dec 8, 2026.",
-          "bullets": [
-            "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-            "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-            "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
-          ],
-          "source": "Dealroom · Dec 8, 2026",
-          "publisher": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-          "analyzed": true
-        },
-        "centerList": [
+          },
           {
             "id": "98b04908da",
             "region": "MIDDLE EAST",
@@ -1658,7 +1677,10 @@ window.FM_DATA = {
             "publisher": "Nemetschek",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHJtWjJiVXVJV1RzRmoyaDM5M20yZmdQeTBvblN0ckc3YnhSYmlXRWFVLXR4U3lUYVRYRFprSDhjeXBfU3c3ZC1JQTRIUm9oZHYzU0lFXzlqU0lIbVJ4TGlHMWlBdWpnMFdUbDFNYksxaEtKNmNZN1pYcmNUZU84YlQ3TVpmMUctSmIzOVRfc09XZzIzOVVRdW96em1xN1pndkc3b29hZklKdmc4SEQxT0hsazNEN0FKeWlpdGpmOWNvLWFt?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "rightHeader": "MIDDLE EAST · BUILDINGS & OPS",
+        "rightList": [
           {
             "id": "657fbdf379",
             "region": "MIDDLE EAST",
@@ -1677,10 +1699,7 @@ window.FM_DATA = {
             "publisher": "Fast Company Middle East",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUkxGMlEtNGV6UjZQRGlQbFVSMnJqRVFOTWlnNDVJQS1NT3RtcTg2aVQ1Y1FPTjBQSEd4NmFrbmNvUlhnbFU3d1FMMi1Ucy1zTF9RN3NVWDdTV183d0VWdjZSY0FpY21kMFh0d2g4UVZGbjhWdlk4ci1ZU3BEUDMwQXUwcEMwdy14LWVISjFBdWY1LVduSWEtUXJ4WHJMN1A0OWc?oc=5",
             "analyzed": true
-          }
-        ],
-        "rightHeader": "MIDDLE EAST · BUILDINGS & OPS",
-        "rightList": [
+          },
           {
             "id": "22a6c58029",
             "region": "MIDDLE EAST",
@@ -1701,6 +1720,25 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
+            "id": "2a6f9e4b26",
+            "region": "MIDDLE EAST",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "MIDDLE EAST",
+            "title": "Saudi facility management market surpasses $50bn, driven by smart cities",
+            "insight": "Signal via Arab News — click to inspect source & wire context.",
+            "summary": "Reported by Arab News on Sep 21, 2026.",
+            "bullets": [
+              "Region & Wire: MIDDLE EAST via Arab News (Sep 21, 2026)",
+              "Source excerpt: Reported by Arab News on Sep 21, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Arab News · Sep 21, 2026",
+            "publisher": "Arab News",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEZzMnpLM2dVVmczUWt4RktJQ2lUa2c2TGwtSHNWX2o0Zl9wMEV6NHNQWnZjWFpyMWdGdE4yUlhzVmVDdDB0N19wbEdNcWl3RG9CeHRNY1FuMW5pd2tGSnZzUEdOVmM4UEMzSy1pWm80V3E4dnNYanM3QWxZVlVlN29yVmM3MUFRdVUzekpkcl9vOFFpemFxT2NlX1BKQWR0cEFFamxwdTdIeVNrbFM2WjZB?oc=5",
+            "analyzed": false
+          },
+          {
             "id": "07bc96b45d",
             "region": "MIDDLE EAST",
             "signal": "TAILWIND",
@@ -1717,44 +1755,6 @@ window.FM_DATA = {
             "source": "Gulf Daily News (Bahrain) · Sep 21, 2026",
             "publisher": "Gulf Daily News (Bahrain)",
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZOTFwMDI3dTNkVzdqWVlub3h3RmRzY3BCazJlNFdtaVB5MmZpMGprd285ZWNxU2h4MEdBT04yQl9EbTVHWWFBSkFiTVkxNnBjaDF3?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "66f987b84e",
-            "region": "MIDDLE EAST",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "MIDDLE EAST",
-            "title": "Al Yamamah University and Institut Français de la Mode Sign Strategic Academic Partnership in Fashion Management",
-            "insight": "Non-FM headline on Saudi fashion academia; reflects broader KSA sector diversification.",
-            "summary": "Reported by وكالة الأنباء السعودية on Aug 28, 2026.",
-            "bullets": [
-              "Al Yamamah University signed a fashion management partnership with IFM in KSA.",
-              "Adjacent luxury retail expansion eventually adds specialized mall and store FM needs.",
-              "Attention: Low direct FM impact; monitor only as an indicator of retail buildout."
-            ],
-            "source": "وكالة الأنباء السعودية · Aug 28, 2026",
-            "publisher": "وكالة الأنباء السعودية",
-            "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DMW1ZbWVvdTUtNzFaWE5CNGlLaUtEVURiWGJkUHlQT1FpNnZVbURFc0FLbF9iVHNCVVoySlZsWmswUnJj?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "6d0e60d37a",
-            "region": "MIDDLE EAST",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "MIDDLE EAST",
-            "title": "Saudi Arabia’s workplaces raise the bar on cleanliness, safety and facilities management",
-            "insight": "Stricter Saudi workplace hygiene and safety norms force auditable SLA tracking.",
-            "summary": "Reported by Saudi Gazette on Aug 25, 2026.",
-            "bullets": [
-              "Saudi workplaces are raising standards across cleanliness, safety, and FM execution.",
-              "Higher quality bars require digital checklists, photo proof, and inspection trails.",
-              "Tailwind: Rising SLA expectations push operators off paper toward mobile FM tools."
-            ],
-            "source": "Saudi Gazette · Aug 25, 2026",
-            "publisher": "Saudi Gazette",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcEQyNy1PWlAyX1AyWkxycVZZZl9zVUQ2UGlnOGVrTUttZEtCcjk3aTd4RDdCbFZPSF9BYmk0WWdhaWpRN3hBMjJwaW9mRnM2eTdGcGtncWtqMXZYVmlyR2lwTnU2MDAxWDYyazdST1Rta09uSWpQejlwVzFiQW5aUHBMSk11ZEtBU0JOUjhfa25TbnUyTUhBVFJLR2p6RTlhUVZlVk92MUVYOFhoMnlLMXE2dEN3RWExdUFVcFZfX0xvdXRqWDNDVURwam1GT0hfV2JETw?oc=5",
             "analyzed": true
           }
         ]
@@ -1863,22 +1863,22 @@ window.FM_DATA = {
         ],
         "ycWatch": [
           {
-            "id": "24b34f2658",
+            "id": "f9fac50218",
             "region": "MIDDLE EAST",
-            "signal": "TAILWIND",
-            "access": "open",
+            "signal": "MONEY",
+            "access": "locked",
             "kicker": "MIDDLE EAST",
-            "title": "Qatar issues new regulations to accelerate district cooling sector growth",
-            "insight": "New Qatari cooling rules standardize licensing and accelerate regulated buildout.",
-            "summary": "Reported by Utilities Middle East on Jun 15, 2026.",
+            "title": "Saudi, Qatar Add District Cooling Assets to Gulf Deals Pipeline",
+            "insight": "Saudi and Qatar monetize cooling plants, creating an active Gulf M&A pipeline.",
+            "summary": "Reported by Bloomberg.com on Jun 18, 2026.",
             "bullets": [
-              "Qatar issued new regulations designed to accelerate district cooling sector growth.",
-              "Regulatory clarity de-risks private investment and mandates compliance reporting.",
-              "Tailwind: Policy support in Qatar boosts long-term cooling plant FM demand."
+              "Saudi Arabia and Qatar added district cooling assets to the Gulf deals pipeline.",
+              "Asset privatization pushes new private owners to optimize plant ops and margins.",
+              "Money: Gulf cooling M&A drives demand for lifecycle asset performance software."
             ],
-            "source": "Utilities Middle East · Jun 15, 2026",
-            "publisher": "Utilities Middle East",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdi1JRDdCVll1a2RETG5sZmZfQmNfXy1iMGM5cDBaMlpNdXhMUTVkSmN4UWc4cHdoWTRHTnBYSzFGSGJYYjRFemw1Zmp2SWs2M195UmJzZUdPNVBuVGJfeHhYdEpCbTlrLW55aEVCUjh5MU5ud1lqWllzRnZQcWh5UzU4amROd3RNbS0zZFZqcTgzQmhmRHRLc2lzU0F0UUZ6NG9wblJ3TFYzTjQ?oc=5",
+            "source": "Bloomberg.com · Jun 18, 2026",
+            "publisher": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZU5pOS1LMjdVVDZ4aGZyUjhuUk5RQkFrLWxlWnlPbUVoUkc4OFpBN1JfRnBYaGdaZURfc1RjMFp1NzRfaHhXYW03OVJycm5LTTZhalpraEw0c0U0TGhFd0hNV2xGYnZrUTVUcUlIS29GTmlsRmRSNHdVYmVSV2h0aXJ2bXRNWG1kYlZySm9fYjNpNEgzZS1sckFrTXdtXzNITkZ1RFFkZTRULWRROGdfRWNSdw?oc=5",
             "analyzed": true
           },
           {
@@ -1901,25 +1901,6 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
-            "id": "98593efc63",
-            "region": "MIDDLE EAST",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "MIDDLE EAST",
-            "title": "Global Proptech Summit 2025 kicks off in Riyadh with participation of global real estate sector leaders and experts",
-            "insight": "Riyadh's Global Proptech Summit convenes real estate buyers to vet digital ops tech.",
-            "summary": "Reported by jawlah.co on Apr 27, 2026.",
-            "bullets": [
-              "Global real estate leaders gathered in Riyadh for the Global Proptech Summit.",
-              "High-level summits shape enterprise procurement priorities across Saudi mega-projects.",
-              "Attention: Track enterprise buyer themes emerging from Riyadh's proptech circuit."
-            ],
-            "source": "jawlah.co · Apr 27, 2026",
-            "publisher": "jawlah.co",
-            "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5VWnE1aUdIMmQ3S3FSOTFFQlZfVkhlODJCWmdhNi1FTzIySHRtSm5PSkJqY2tXVHBuYUZaSFlIYw?oc=5",
-            "analyzed": true
-          },
-          {
             "id": "11e271aaec",
             "region": "MIDDLE EAST",
             "signal": "ACTION",
@@ -1937,6 +1918,25 @@ window.FM_DATA = {
             "publisher": "Nemetschek",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGRKS2hXNlpVT2pDb0o0dTlnVDVrSFk0Q1plR3ZGLTQyc1FEZzlBRHl1M242NEt4MGdPSzhycU9ldWxFZC0zOFlZTWVFUVU3cFRHLTh2dmFqZW91YVdWeERFWVlnR2R0RG52N0hHd3JLUk91UEZJMlNMSUg1MWwwc1E1Tld4bG91eGpENnBqYld4SmZ2ZEZkWW0xRDBTek5hYXE5eHdlLTYtWlFPR19FRnRQQTMtemFZR18yY0hjSVAyVTVp?oc=5",
             "analyzed": true
+          },
+          {
+            "id": "00da04b664",
+            "region": "MIDDLE EAST",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "MIDDLE EAST",
+            "title": "Muheel selects MRI Software to power next-generation Facilities Management across KSA",
+            "insight": "Signal via Intelligent CIO — click to inspect source & wire context.",
+            "summary": "Reported by Intelligent CIO on Jan 8, 2026.",
+            "bullets": [
+              "Region & Wire: MIDDLE EAST via Intelligent CIO (Jan 8, 2026)",
+              "Source excerpt: Reported by Intelligent CIO on Jan 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Intelligent CIO · Jan 8, 2026",
+            "publisher": "Intelligent CIO",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdXVLMm9VZUFmOV8tVk1aOXFOUE5PdUtHaUJMMllaN3haTXZ0Wkp0NXhUNmp6UTI3ZlJwYVVVcUJxZWdVRkoweUQ4a0F4bHRqdV9jajg5NHZTWl94QTVfSjdFNmhZd1NmVGxhX1B2U3ZuZmxFRnNsb1ZTZWtpdTUzME1GMXM5dUREZjJ5eG14QjBkdV9VTXU2TjBVaGMzUjg5NTVyNzRSUGtOZVJvVm1YbC1TZ3FiR1pvb0ItdVJWb2ZscTNvX3A0ZnNjSQ?oc=5",
+            "analyzed": false
           }
         ]
       },
@@ -1944,25 +1944,44 @@ window.FM_DATA = {
         "title": "Field & Operator Pulse",
         "subtitle": "Middle East · tailwinds, headwinds & what operators are doing",
         "lead": {
-          "id": "fd4934ce80",
+          "id": "66f987b84e",
           "region": "MIDDLE EAST",
-          "signal": "TAILWIND",
+          "signal": "ATTENTION",
           "access": "open",
           "kicker": "MIDDLE EAST",
-          "title": "Facility Management in Dubai: From Reactive Maintenance to Building Uptime",
-          "insight": "Dubai asset owners are shifting budgets from reactive repairs to guaranteed uptime.",
-          "summary": "Reported by intlbm on Aug 19, 2026.",
+          "title": "Al Yamamah University and Institut Français de la Mode Sign Strategic Academic Partnership in Fashion Management",
+          "insight": "Non-FM headline on Saudi fashion academia; reflects broader KSA sector diversification.",
+          "summary": "Reported by وكالة الأنباء السعودية on Aug 28, 2026.",
           "bullets": [
-            "Dubai FM is pivoting from reactive break-fix maintenance toward building uptime.",
-            "Uptime-linked contracts require predictive maintenance, IoT alerts, and PM automation.",
-            "Tailwind: Outcome-based FM in Dubai favors predictive AI over basic ticketing tools."
+            "Al Yamamah University signed a fashion management partnership with IFM in KSA.",
+            "Adjacent luxury retail expansion eventually adds specialized mall and store FM needs.",
+            "Attention: Low direct FM impact; monitor only as an indicator of retail buildout."
           ],
-          "source": "intlbm · Aug 19, 2026",
-          "publisher": "intlbm",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFNncGhOYTlxbVB4aG54TkRFTFh0TFBuTGdDV2VBeW9GbUtfUDRSbTJsUmhwMVhoYmlQV0VFc0d3eXNVRnllems3WlNQMEtSY3M4OGFESjlORGRva2FIRlR0ZnlBT1M5dWhFVUxIZ1hNa2JZZ2Z0UkxXYkw1Q1gxb0x3d0tPY3hldVEwc0d1VWpzOXRKZFlUdC1DNVFMNVR3eFU0RTJwYw?oc=5",
+          "source": "وكالة الأنباء السعودية · Aug 28, 2026",
+          "publisher": "وكالة الأنباء السعودية",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DMW1ZbWVvdTUtNzFaWE5CNGlLaUtEVURiWGJkUHlQT1FpNnZVbURFc0FLbF9iVHNCVVoySlZsWmswUnJj?oc=5",
           "analyzed": true
         },
         "twoSub": [
+          {
+            "id": "6d0e60d37a",
+            "region": "MIDDLE EAST",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "MIDDLE EAST",
+            "title": "Saudi Arabia’s workplaces raise the bar on cleanliness, safety and facilities management",
+            "insight": "Stricter Saudi workplace hygiene and safety norms force auditable SLA tracking.",
+            "summary": "Reported by Saudi Gazette on Aug 25, 2026.",
+            "bullets": [
+              "Saudi workplaces are raising standards across cleanliness, safety, and FM execution.",
+              "Higher quality bars require digital checklists, photo proof, and inspection trails.",
+              "Tailwind: Rising SLA expectations push operators off paper toward mobile FM tools."
+            ],
+            "source": "Saudi Gazette · Aug 25, 2026",
+            "publisher": "Saudi Gazette",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcEQyNy1PWlAyX1AyWkxycVZZZl9zVUQ2UGlnOGVrTUttZEtCcjk3aTd4RDdCbFZPSF9BYmk0WWdhaWpRN3hBMjJwaW9mRnM2eTdGcGtncWtqMXZYVmlyR2lwTnU2MDAxWDYyazdST1Rta09uSWpQejlwVzFiQW5aUHBMSk11ZEtBU0JOUjhfa25TbnUyTUhBVFJLR2p6RTlhUVZlVk92MUVYOFhoMnlLMXE2dEN3RWExdUFVcFZfX0xvdXRqWDNDVURwam1GT0hfV2JETw?oc=5",
+            "analyzed": true
+          },
           {
             "id": "540f3b1806",
             "region": "MIDDLE EAST",
@@ -1981,7 +2000,9 @@ window.FM_DATA = {
             "publisher": "Financial Post",
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalBqWERHeElyTUJnUE5pNGVIdnJmOGpQaW8tYlptTlB3TmUxV25hTjJONW85Y3M2b2VKeFU1LTlDbG9VYVpWdUZtTWdhRVFFR2pvMndmeVJBLTJ4b01RZWtPei1Sa19RUXFIY2lBVFM1QjU4RkwyY044YXI2R1B4UjltS1ZDajZ3d1NlWnpnWkV0UHhfR3NYTDNFNkdValA3QW1QaVpkaw?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "side": [
           {
             "id": "86206274fa",
             "region": "MIDDLE EAST",
@@ -2000,9 +2021,7 @@ window.FM_DATA = {
             "publisher": "Amusement Today",
             "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbjk0NVc4YzAyajlvdXBnalRtdXA4Q3NqRmZVMGp6el8wekJvOXVTd3k0OXMyU3BqWW5sV2Y4TWpsTFdCTWhNV1J5X3BLbkxTZ1hyYThWMEZNRy1lOGZRM0RmbmdDWjh6ZV9vS3Fsa3pLU3cxX1h1Sy1R?oc=5",
             "analyzed": true
-          }
-        ],
-        "side": [
+          },
           {
             "id": "62e4e75307",
             "region": "MIDDLE EAST",
@@ -2040,7 +2059,9 @@ window.FM_DATA = {
             "publisher": "SMH.com.au",
             "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdTA1N2pnRjdvZkhHTnlIMFhPZmNESjdpNEt6ZVZwTTZIQzFicTlsdWJocGZKNGN0VTdXSTVwNGlRcndwMjRONjhUZ01Mc2pZVjBMMFROS01uTnhJTTFHMWhhZGtONzRleU5rVUVWQXozZkZiaWNTSURlRDZLekZBMkQ0czNRb3F6LWNrODhMYWxlbzZDMEI5eGw4SVhoUFR4NUZ1bV9IMElyb09uMVdSVEp0ekNpR3ZGQTFYQlVfa3J3TGJHanhZTzZlRGVYNkVrQ3kwQw?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "grid3": [
           {
             "id": "f6185845fb",
             "region": "MIDDLE EAST",
@@ -2059,9 +2080,7 @@ window.FM_DATA = {
             "publisher": "Construction Week Online",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkhaejg5VFJKdXVmTlZPeDdxdjljM1IzWXdMVXM3RGNUUlF2WDFiNWJjVXcwczhZbnBCZU5jNDJtWVc0UmVBVkNoLVVGR25PYUxRZ25hd1BHOWJqZmNMT25uY0tOTlEyYzB2aHExYzVMRmxmZDNENjltNDFmcGNfWA?oc=5",
             "analyzed": false
-          }
-        ],
-        "grid3": [
+          },
           {
             "id": "f02c839a8d",
             "region": "MIDDLE EAST",
@@ -2099,25 +2118,6 @@ window.FM_DATA = {
             "publisher": "Vocal",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3d3enZUYUdRM1BzcXl2QkhRUHc2Mk9vQXZ4RzlLVF80czY4YkxmbWtUcjB3cldUSkpaenFSRzhEOXdtMWdPak1SdVc1anU5Y3I2Uk0ycDNRZGdrb3pRd3htcDFMemN0UkZKQmhVY1BlTVlta19rdERWNHVrdmI0N2NseVVMRmdDaUdFOHpuWmFBR1BVS2FfaFo1Y0pocmxKSWdXcUtON0lhZG9UUGJsMmp5UGJUdw?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "60f5b08709",
-            "region": "MIDDLE EAST",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "MIDDLE EAST",
-            "title": "Optimus General Sets New Standards for HVAC Excellence as the Leading AC Supplier in the UAE",
-            "insight": "UAE AC supplier competition highlights focus on efficiency and vendor reliability.",
-            "summary": "Reported by USA Today on Mar 20, 2026.",
-            "bullets": [
-              "Optimus General touted its positioning as a leading AC supplier in the UAE market.",
-              "Hardware vendors compete on reliability and efficiency in extreme cooling climates.",
-              "Attention: Promotional supplier release; signals active UAE cooling equipment demand."
-            ],
-            "source": "USA Today · Mar 20, 2026",
-            "publisher": "USA Today",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV21PdFI1VnBhN0QtOWpYd2MtUTZZcUpXUjBFMkQxa1FZc0wzMTJNWXozZXFOM1NmbEVHa0JPZlF5amhxUmtlZGZDdk45Rmt0SDFydDc4Q0FtdnFVX1lDNmdXN2tjWVJzb0JEVkJSS3FsU2R5endhOU1rRnRzalBfeHI1eU9RbjhPaU5zaEdGQ0wtdHJNeHdXOUppMEJ3c0F0OWJtdklPbllSQ1NjVUo4dzJRUG50X2g2cEFYMWc4Uk1hZDNuY21GMEVFVE1OQ211MGhNSXNuV2tId0pf?oc=5",
-            "analyzed": true
           }
         ]
       },
@@ -2125,22 +2125,22 @@ window.FM_DATA = {
         "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
-          "id": "b43db8eed6",
+          "id": "60f5b08709",
           "region": "MIDDLE EAST",
           "signal": "ATTENTION",
           "access": "open",
           "kicker": "MIDDLE EAST",
-          "title": "IFM announces landmark benchmark whitepaper on Dubai’s primary care reform",
-          "insight": "Healthcare institute ('IFM') whitepaper on Dubai clinics; not Facilities Management.",
-          "summary": "Reported by www.wam.ae on Feb 25, 2026.",
+          "title": "Optimus General Sets New Standards for HVAC Excellence as the Leading AC Supplier in the UAE",
+          "insight": "UAE AC supplier competition highlights focus on efficiency and vendor reliability.",
+          "summary": "Reported by USA Today on Mar 20, 2026.",
           "bullets": [
-            "An institute abbreviated IFM released a whitepaper on Dubai primary care reform.",
-            "Acronym overlap with Integrated Facilities Management creates keyword noise in feeds.",
-            "Attention: Filter out healthcare 'IFM' acronym collisions in FM intel pipelines."
+            "Optimus General touted its positioning as a leading AC supplier in the UAE market.",
+            "Hardware vendors compete on reliability and efficiency in extreme cooling climates.",
+            "Attention: Promotional supplier release; signals active UAE cooling equipment demand."
           ],
-          "source": "www.wam.ae · Feb 25, 2026",
-          "publisher": "www.wam.ae",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjdVTXJIRnVyelBzUC1xWnRGa09mRjItQVRuVlJDU2VOTDl1ZXdqRklDZFd0YnkybzVYQVpqTk5Idk1oM1psMnVBLVE4ck0wekZTUkp4bFFMajdSX0ZhN2hQWVRuWk02X2o1elZPS05rTTBqYWpTck44QzZwTUUtLTgxcVNXMElO?oc=5",
+          "source": "USA Today · Mar 20, 2026",
+          "publisher": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV21PdFI1VnBhN0QtOWpYd2MtUTZZcUpXUjBFMkQxa1FZc0wzMTJNWXozZXFOM1NmbEVHa0JPZlF5amhxUmtlZGZDdk45Rmt0SDFydDc4Q0FtdnFVX1lDNmdXN2tjWVJzb0JEVkJSS3FsU2R5endhOU1rRnRzalBfeHI1eU9RbjhPaU5zaEdGQ0wtdHJNeHdXOUppMEJ3c0F0OWJtdklPbllSQ1NjVUo4dzJRUG50X2g2cEFYMWc4Uk1hZDNuY21GMEVFVE1OQ211MGhNSXNuV2tId0pf?oc=5",
           "analyzed": true
         },
         "thesis": [
@@ -2167,24 +2167,94 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
+          {
+            "id": "556d5b8f93",
+            "region": "AUSTRALIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
+            "bullets": [
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "04ace3d19d",
+            "region": "SOUTH EAST ASIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
+          }
+        ]
+      }
+    },
+    "au": {
+      "pulse": {
+        "money": "Record A$183M proptech C, EQT-PropertyMe, SCEE's $112M MEP buy, plus Coles (10-yr) & Stockland (5-yr) FM deals.",
+        "tailwinds": "Data centre cooling/power, NZ campus AI, Daikin WA HVAC hubs, healthcare assets, and industrial inflows.",
+        "headwinds": "Proptech rollout friction and budget tax/SMSF curbs squeezing multi-property and small-commercial capital.",
+        "action": "Target 10-yr retail/REIT portals, existing-building HVAC retrofits, and mobile ops for remote/council sites."
+      },
+      "p1": {
+        "leftHeader": "BRIEFINGS · AUSTRALIA",
+        "whatsNews": [
           {
             "id": "b79181360f",
             "region": "AUSTRALIA",
@@ -2204,57 +2274,6 @@ window.FM_DATA = {
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
             "analyzed": true
           },
-          {
-            "id": "f3b9adad9b",
-            "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
-            "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
-            ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
-          }
-        ]
-      }
-    },
-    "au": {
-      "pulse": {
-        "money": "Record A$183M proptech C, EQT-PropertyMe, SCEE's $112M MEP buy, plus Coles (10-yr) & Stockland (5-yr) FM deals.",
-        "tailwinds": "Data centre cooling/power, NZ campus AI, Daikin WA HVAC hubs, healthcare assets, and industrial inflows.",
-        "headwinds": "Proptech rollout friction and budget tax/SMSF curbs squeezing multi-property and small-commercial capital.",
-        "action": "Target 10-yr retail/REIT portals, existing-building HVAC retrofits, and mobile ops for remote/council sites."
-      },
-      "p1": {
-        "leftHeader": "BRIEFINGS · AUSTRALIA",
-        "whatsNews": [
           {
             "id": "a19301926c",
             "region": "AUSTRALIA",
@@ -2330,7 +2349,29 @@ window.FM_DATA = {
             "publisher": "Logistics Magazine - Australia",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVlYRFdGQllxcm96UmdLV0cxZUhLZG5nOUNSemNMQlUyVk1WeFZaQ1hfNklMcUhtbmdIZmw5bmRlcV9TNnVyVFRqdWtTM1N3SFVRNzNpX0tlcVFIOHk2QmpRQkVSMl9ZRWJJZlZFZU9JT1Z2anBxWE9FQXdXQU95R0RMS3NZRkpFNUlmYXBPbWlDSFh1MmdsbjNRdERQM2FvZkZLT3Q2Y0g?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "centerHeader": "LEAD SIGNAL · AUSTRALIA",
+        "lead": {
+          "id": "556d5b8f93",
+          "region": "AUSTRALIA",
+          "signal": "ATTENTION",
+          "access": "open",
+          "kicker": "AUSTRALIA",
+          "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+          "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+          "summary": "Reported by Startup Daily on Dec 4, 2026.",
+          "bullets": [
+            "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+            "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+          ],
+          "source": "Startup Daily · Dec 4, 2026",
+          "publisher": "Startup Daily",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+          "analyzed": false
+        },
+        "centerList": [
           {
             "id": "beaa09cd69",
             "region": "AUSTRALIA",
@@ -2349,29 +2390,7 @@ window.FM_DATA = {
             "publisher": "Climate Control News",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkk1VmtWcUdtdzNYZ2RrTVJRMmljMlc1QVZpQ0YxbFk2RUNvNVU5SExWSmFkdTN0aEdQLVFGZWF5Q3dscDJkT2x5N2M4RjNiSTJ5eDE5elIwWkdTQ0lmSThCSDJHbjNsb2NRU0QycC1MNmMtejJJTkhSN0JiTmdPRjlEN3d2MW8?oc=5",
             "analyzed": true
-          }
-        ],
-        "centerHeader": "LEAD SIGNAL · AUSTRALIA",
-        "lead": {
-          "id": "b79181360f",
-          "region": "AUSTRALIA",
-          "signal": "ATTENTION",
-          "access": "open",
-          "kicker": "AUSTRALIA",
-          "title": "New research reveals what Australia’s best-run buildings do differently",
-          "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-          "summary": "Reported by Build Australia on Dec 3, 2026.",
-          "bullets": [
-            "New industry research examines operational traits of Australia's best-run buildings.",
-            "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-            "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
-          ],
-          "source": "Build Australia · Dec 3, 2026",
-          "publisher": "Build Australia",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-          "analyzed": true
-        },
-        "centerList": [
+          },
           {
             "id": "968fbb8469",
             "region": "AUSTRALIA",
@@ -2390,7 +2409,10 @@ window.FM_DATA = {
             "publisher": "The Post NZ",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajAtSUF3MTYyMmg5R1NIalV4ejE0TmhSSGlDVmJSV2hRaXpTdVJzWmtUWHl2ZV9WMTdweEkxWWlPMGZXWHQ3T2ttWEdHZXRyWV9Gam1iZjRqQWJ1QWxyOGtJeEJRbDNObjhpYzdJVzV4bl91c2tEdUd6aHpvNDEwd1A0T1Y1YXA2Mm85THZ4RGRhNy15N3VEY0FId3NxTGNYTFBFc1dPSHNBV1Y1c2YwSm1EOWE?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "rightHeader": "AUSTRALIA · BUILDINGS & OPS",
+        "rightList": [
           {
             "id": "fe0bb33bd6",
             "region": "AUSTRALIA",
@@ -2408,28 +2430,6 @@ window.FM_DATA = {
             "source": "The Globe and Mail · Nov 4, 2026",
             "publisher": "The Globe and Mail",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcU1ZZG1OZVlTMGg5Nl9pcjQ2Tktmam1CbWJyd3hrQXI5NXFBRmpVcjZ0b0dfTzl3TFQ2YVdFbmJhbFRrbnNwOHlMYzNyWDNDRzBodmRqYmlleGlFb2RubjhBQmN2bWEySmExY3dncDdSYnNYcnF4d1oyZDJTMHhhS1dMXzl6a1ozeC1PUktVU0VncmdmZmZPQm5QdVlRUVBwMGVweWhKRVNwYUtFSkJrM3NTc2duWENhSC1RNWxDOE10a3JtR3hJT3IweGw?oc=5",
-            "analyzed": true
-          }
-        ],
-        "rightHeader": "AUSTRALIA · BUILDINGS & OPS",
-        "rightList": [
-          {
-            "id": "37ed37b58c",
-            "region": "AUSTRALIA",
-            "signal": "MONEY",
-            "access": "locked",
-            "kicker": "AUSTRALIA",
-            "title": "EQT to invest in cloud-based PropTech company PropertyMe",
-            "insight": "Global PE giant EQT is backing PropertyMe, validating cloud property management economics.",
-            "summary": "Reported by PEI Private Equity on Nov 3, 2026.",
-            "bullets": [
-              "Private equity firm EQT agreed to invest in cloud-based proptech PropertyMe.",
-              "PE backing accelerates cloud platform consolidation across ANZ property operations.",
-              "Money lens: global buyout funds see durable recurring revenue in ANZ cloud workflows."
-            ],
-            "source": "PEI Private Equity · Nov 3, 2026",
-            "publisher": "PEI Private Equity",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRFWWxBQ1pTNFNsd2xZVkpMR0lsZmZPNzVzVDhSbFRncE40ZFZ3OGlvLWdONklBaUp4OWFKNUhEZnN5bDNqMkw3Slg3UEN1R1FOYXJ2VEVad3BjMXJUYWNFQjlFTUx6a2tORXp2UjhPUEctRktsa0p3UVBRMTBCRjI4MjVjeXdVYktHUkMyaGhTeGFyMk4zOExvVGRJbmRSZVE?oc=5",
             "analyzed": true
           },
           {
@@ -2452,42 +2452,42 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "c136e01133",
+            "id": "23c7c4c5a1",
             "region": "AUSTRALIA",
-            "signal": "ACTION",
+            "signal": "MONEY",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "How Commonwealth property management is creating meaningful change in remote and regional Australia",
-            "insight": "Federal portfolios are raising the bar on remote and regional property execution across Australia.",
-            "summary": "Reported by JLL on Oct 15, 2026.",
+            "title": "City Facilities Management enters 10-year national maintenance agreement with Coles Group",
+            "insight": "Coles locked in City FM for 10 years nationally, cementing enterprise multi-site consolidation.",
+            "summary": "Reported by Medianet News Hub on Oct 13, 2026.",
             "bullets": [
-              "JLL highlighted how Commonwealth property management drives impact in remote and regional areas.",
-              "Dispersed regional sites require mobile-first vendor dispatch, offline tools, and strict SLAs.",
-              "Action lens: public-sector portfolios reward FM platforms built for low-density coverage."
+              "City Facilities Management signed a 10-year national maintenance deal with Coles Group.",
+              "National retail deals demand unified work-order, refrigeration, and compliance telemetry.",
+              "Money lens: mega-retailers are consolidating spend into single long-term FM partnerships."
             ],
-            "source": "JLL · Oct 15, 2026",
-            "publisher": "JLL",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORS11eklvVDRtcERySXhHMkRjR1lCNWlFd1dPT002ejdYOWxONWV6UjNHZngzcHJLMzNjcU45VVN6MW9kai1icnBsWFloR0xmZjhpYWhoRlAzS2swMUdibnBxOVViWUNRSzc5MzFEVGJoUTJXeUNFZ2xQZEVmZENaalpoc1Z4a0RvbGhOU2NKTWpkUHJReU9hb1o3b2JhRUZ6VFdyM3BFR1lCYnAwSUhFVEE0S1V5UEdUaEhIVlUtNGRGUVc0czU2U2d1Vng?oc=5",
+            "source": "Medianet News Hub · Oct 13, 2026",
+            "publisher": "Medianet News Hub",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLW5TRTR1WDM1VkNMNldTYUVUWUZiWUZ6YVpNNXliQmlfNFdBR09wc3NEb1l3R1RqVWVETHAxLWlrMDRVTUFnZEIzWjZTWWYyVW01U01zZjM1enRrWUNWMkpKNG9UaDZoenR0OXlFZ0w3SXdBamtWUlJGRkZCZ3ZmdEhtcHVmMHBMX3FqUHUtM0kzcjlqNU9SQkdNenNqRkk3LU1oRVY5U1hpTEtsNnd3a0tJU0hWODkzQ2xnNUdjdWZEWmo2ZDlLMW1ybGs2UEVMWEJJ?oc=5",
             "analyzed": true
           },
           {
-            "id": "e44eaa04e4",
+            "id": "2864dff0c4",
             "region": "AUSTRALIA",
-            "signal": "ATTENTION",
+            "signal": "MONEY",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "Australia needs more skilled workers. It also needs to stop wasting their time",
-            "insight": "Signal via IT Brief Australia — click to inspect source & wire context.",
-            "summary": "Reported by IT Brief Australia on Oct 14, 2026.",
+            "title": "SCEE lifts guidance after snaring Melbourne fire and HVAC group Entire for up to $112m",
+            "insight": "SCEE's up-to-$112M Entire buy shows M&A roll-up momentum in fire and HVAC MEP services.",
+            "summary": "Reported by Business News Australia on Oct 12, 2026.",
             "bullets": [
-              "Region & Wire: AUSTRALIA via IT Brief Australia (Oct 14, 2026)",
-              "Source excerpt: Reported by IT Brief Australia on Oct 14, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+              "SCEE raised earnings guidance after acquiring Melbourne fire and HVAC firm Entire for up to $112M.",
+              "MEP contractor consolidation creates larger, multi-trade service partners with bigger IT budgets.",
+              "Money lens: public engineering groups are paying up for recurring fire and HVAC cash flows."
             ],
-            "source": "IT Brief Australia · Oct 14, 2026",
-            "publisher": "IT Brief Australia",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNE5DTjVJT3FTZUtUZ3p2UklwRzBuSlc0Q3FHVTZoazZSSnQwQVp6aXBPaW5ETEZXYmRjdkhJMUgtQzl2WjJ1Z1Y0Yko1MnB3Z0EtV3RuOTRNZGFTaGl4T25uUWk1dGpsVlhGR0E0ZmVMWW5CQ2Z3eURYWFNrSDlpeThRRUFUQU9rVGlhc3NCX2M2YUcyYWRyNkFsY2JhVmZ1OENtTXpSQmdwQQ?oc=5",
-            "analyzed": false
+            "source": "Business News Australia · Oct 12, 2026",
+            "publisher": "Business News Australia",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVJDQ0dacnFLUHo2N0Q2SEVkWm1EcUZUc2RHSmEzM055NkEyMmJXYmNBQ3ZiWkFMbVZVdGZaazYxMV9ZSnAtblRsYmc0cnBObUVycFRjRFB4N2FFR2M2TmQ2UzdNWF9sS3BoXzFSZzNsSWp4QW9yQ0FadF96QmRYUDRHTmdkdHduV2xGdFAtLXhjUVhidlVHSzhPdk5aajJ5ejRncV83MHZTanM1dFFlQUVBaXV2eUs3alpIcnc2NndlN1lLRFFQOHJFdndDalZzS0lR0gHfAUFVX3lxTE1KMkl4T0JtMkdVYV84bTBzNlNMUFBRZVpSWkM2cFREQUVWa2k1MEJZdHFDbTZCelcycTZtazk3TEN6NDZaSFNxRUJrMGlyajVnTGM3ZGtfaTBka2doNDZDTEZEckxlbUVyVlBuX0wxZ0FxUVduS0UyNXUtN0F1dGdFUU4xWlFyWUxvWkE3T3NhRFJNV08yaTA2bHIxYld2alB2cDZWckladmNoMldxUldQam9SRk9zNkRzM1R3Mmw5LXphYmwxYzJjWTJnTE8xa2M4SkdoUG50dFBNcjdUVU0?oc=5",
+            "analyzed": true
           }
         ]
       },
@@ -2614,44 +2614,6 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "23c7c4c5a1",
-            "region": "AUSTRALIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "City Facilities Management enters 10-year national maintenance agreement with Coles Group",
-            "insight": "Coles locked in City FM for 10 years nationally, cementing enterprise multi-site consolidation.",
-            "summary": "Reported by Medianet News Hub on Oct 13, 2026.",
-            "bullets": [
-              "City Facilities Management signed a 10-year national maintenance deal with Coles Group.",
-              "National retail deals demand unified work-order, refrigeration, and compliance telemetry.",
-              "Money lens: mega-retailers are consolidating spend into single long-term FM partnerships."
-            ],
-            "source": "Medianet News Hub · Oct 13, 2026",
-            "publisher": "Medianet News Hub",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLW5TRTR1WDM1VkNMNldTYUVUWUZiWUZ6YVpNNXliQmlfNFdBR09wc3NEb1l3R1RqVWVETHAxLWlrMDRVTUFnZEIzWjZTWWYyVW01U01zZjM1enRrWUNWMkpKNG9UaDZoenR0OXlFZ0w3SXdBamtWUlJGRkZCZ3ZmdEhtcHVmMHBMX3FqUHUtM0kzcjlqNU9SQkdNenNqRkk3LU1oRVY5U1hpTEtsNnd3a0tJU0hWODkzQ2xnNUdjdWZEWmo2ZDlLMW1ybGs2UEVMWEJJ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "2864dff0c4",
-            "region": "AUSTRALIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "SCEE lifts guidance after snaring Melbourne fire and HVAC group Entire for up to $112m",
-            "insight": "SCEE's up-to-$112M Entire buy shows M&A roll-up momentum in fire and HVAC MEP services.",
-            "summary": "Reported by Business News Australia on Oct 12, 2026.",
-            "bullets": [
-              "SCEE raised earnings guidance after acquiring Melbourne fire and HVAC firm Entire for up to $112M.",
-              "MEP contractor consolidation creates larger, multi-trade service partners with bigger IT budgets.",
-              "Money lens: public engineering groups are paying up for recurring fire and HVAC cash flows."
-            ],
-            "source": "Business News Australia · Oct 12, 2026",
-            "publisher": "Business News Australia",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVJDQ0dacnFLUHo2N0Q2SEVkWm1EcUZUc2RHSmEzM055NkEyMmJXYmNBQ3ZiWkFMbVZVdGZaazYxMV9ZSnAtblRsYmc0cnBObUVycFRjRFB4N2FFR2M2TmQ2UzdNWF9sS3BoXzFSZzNsSWp4QW9yQ0FadF96QmRYUDRHTmdkdHduV2xGdFAtLXhjUVhidlVHSzhPdk5aajJ5ejRncV83MHZTanM1dFFlQUVBaXV2eUs3alpIcnc2NndlN1lLRFFQOHJFdndDalZzS0lR0gHfAUFVX3lxTE1KMkl4T0JtMkdVYV84bTBzNlNMUFBRZVpSWkM2cFREQUVWa2k1MEJZdHFDbTZCelcycTZtazk3TEN6NDZaSFNxRUJrMGlyajVnTGM3ZGtfaTBka2doNDZDTEZEckxlbUVyVlBuX0wxZ0FxUVduS0UyNXUtN0F1dGdFUU4xWlFyWUxvWkE3T3NhRFJNV08yaTA2bHIxYld2alB2cDZWckladmNoMldxUldQam9SRk9zNkRzM1R3Mmw5LXphYmwxYzJjWTJnTE8xa2M4SkdoUG50dFBNcjdUVU0?oc=5",
-            "analyzed": true
-          },
-          {
             "id": "b8d2f5bc17",
             "region": "AUSTRALIA",
             "signal": "TAILWIND",
@@ -2669,32 +2631,26 @@ window.FM_DATA = {
             "publisher": "CommercialRealEstate.com.au",
             "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnNVWV9iNXZMOGpWQ2hCb09vWWZDT043OTdVSndUTVR1dlN2eE5kZXVwVHdBSWI4TDBsamVXUll0bUNCOFJLb3NoRjhja0tJX2x6QUFPYnFicjZwaHpGQmNzbG1UMV8zM1Q3V2h4NTVHS2g4SkZoOHl5a2VsbnlfRFA2blBIUUJZWS1vYUdOZTBWZk45MFZhYmxxMjNTUGFKWl9HMWFCcm0wVUxLMlQ4SWlxaFBRSWZYMHZKaWtZSUhCYnNxUFhYc1cxb1I2WWc?oc=5",
             "analyzed": true
-          }
-        ]
-      },
-      "p3": {
-        "title": "Field & Operator Pulse",
-        "subtitle": "Australia · tailwinds, headwinds & what operators are doing",
-        "lead": {
-          "id": "8fdc49a97b",
-          "region": "AUSTRALIA",
-          "signal": "ATTENTION",
-          "access": "locked",
-          "kicker": "AUSTRALIA",
-          "title": "Should residential investors start buying commercial property?",
-          "insight": "Mainstream wealth media is nudging residential investors to consider commercial assets.",
-          "summary": "Reported by Forbes Australia on Jul 30, 2026.",
-          "bullets": [
-            "Forbes Australia examined whether residential investors should shift into commercial property.",
-            "New commercial entrants lack in-house ops teams and need turnkey compliance and maintenance.",
-            "Attention lens: investor migration from resi to commercial swells demand for managed services."
-          ],
-          "source": "Forbes Australia · Jul 30, 2026",
-          "publisher": "Forbes Australia",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2ZrVUF4TWZvdHZyMUF4RHp4ZTVsQy16QWs2RzlUa1VKT0FIMTVwSVVkN1RXdGNOdEplUmJrTUZGeFkxUnpyVmVJeUMxV2E0MlNodVRzU0dQY0lEczQxRE82dENOT05IZk9KY3NTcWdlNHdlSE5EQk85eUMyaVJvTTJDMml3V0FrTzgyRk1PRF9JeHFpQkFGRDBLTzJsZnlOc296aFpB?oc=5",
-          "analyzed": true
-        },
-        "twoSub": [
+          },
+          {
+            "id": "8fdc49a97b",
+            "region": "AUSTRALIA",
+            "signal": "ATTENTION",
+            "access": "locked",
+            "kicker": "AUSTRALIA",
+            "title": "Should residential investors start buying commercial property?",
+            "insight": "Mainstream wealth media is nudging residential investors to consider commercial assets.",
+            "summary": "Reported by Forbes Australia on Jul 30, 2026.",
+            "bullets": [
+              "Forbes Australia examined whether residential investors should shift into commercial property.",
+              "New commercial entrants lack in-house ops teams and need turnkey compliance and maintenance.",
+              "Attention lens: investor migration from resi to commercial swells demand for managed services."
+            ],
+            "source": "Forbes Australia · Jul 30, 2026",
+            "publisher": "Forbes Australia",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2ZrVUF4TWZvdHZyMUF4RHp4ZTVsQy16QWs2RzlUa1VKT0FIMTVwSVVkN1RXdGNOdEplUmJrTUZGeFkxUnpyVmVJeUMxV2E0MlNodVRzU0dQY0lEczQxRE82dENOT05IZk9KY3NTcWdlNHdlSE5EQk85eUMyaVJvTTJDMml3V0FrTzgyRk1PRF9JeHFpQkFGRDBLTzJsZnlOc296aFpB?oc=5",
+            "analyzed": true
+          },
           {
             "id": "b672649ec3",
             "region": "AUSTRALIA",
@@ -2712,6 +2668,50 @@ window.FM_DATA = {
             "source": "Ray White Commercial · Jul 17, 2026",
             "publisher": "Ray White Commercial",
             "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHpuQ2NET1ZvT1NvTGU2NGRiY0hjbVBjZ2JkbWJCWDQyMmpEUTZIaVdDelVORHBQT3lvRkhCa1pWN1NCeFh1ZnNyRy1udnhQVk5kcVBmNVlFZFFkbHlEV0pyREt0MFhrMTVDZVNaUUY1Y2JZQllIZUp3MW9SbHFZdGVJUDg3QmNDaDhhR2V2aldWaVpNMzdqejZkU0NGc0pGYklFVjB1WTVpVmdpYmIyek92WjFoMkpaZi1pNlN5WE5pM2twN0RfZnBOSQ?oc=5",
+            "analyzed": true
+          }
+        ]
+      },
+      "p3": {
+        "title": "Field & Operator Pulse",
+        "subtitle": "Australia · tailwinds, headwinds & what operators are doing",
+        "lead": {
+          "id": "6cf0fe9f45",
+          "region": "AUSTRALIA",
+          "signal": "ATTENTION",
+          "access": "open",
+          "kicker": "AUSTRALIA",
+          "title": "Programmed partners with AngloGold Ashanti",
+          "insight": "Signal via businessnews.com.au — click to inspect source & wire context.",
+          "summary": "Reported by businessnews.com.au on Jun 30, 2026.",
+          "bullets": [
+            "Region & Wire: AUSTRALIA via businessnews.com.au (Jun 30, 2026)",
+            "Source excerpt: Reported by businessnews.com.au on Jun 30, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+          ],
+          "source": "businessnews.com.au · Jun 30, 2026",
+          "publisher": "businessnews.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQckdoVWQtd25WaFZ0SWY4ajNiSTE5azFJNUp5OTlYZnVURXJnakQzN0dyNl83NUNQaVVva2VNMy00SVF6S0lNWkd6ekhrU0NtMFlyQXl4by1OaEVtTmdKejYyNFhBREFYbFRkNFR6WnhFd2ppbFJKS01hZTY0VE13MXFvdTlNcDhBM2c?oc=5",
+          "analyzed": false
+        },
+        "twoSub": [
+          {
+            "id": "5502b004b2",
+            "region": "AUSTRALIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "Australia & New Zealand property markets stay resilient",
+            "insight": "Resilient ANZ property fundamentals are protecting operating budgets and asset tech spend.",
+            "summary": "Reported by IT Brief Australia on Jun 29, 2026.",
+            "bullets": [
+              "Coverage reports that Australia and New Zealand property markets remain resilient.",
+              "Steady occupancy and valuations reduce the risk of sudden commercial maintenance cuts.",
+              "Tailwind lens: macro resilience in ANZ supports steady SaaS renewal and expansion cycles."
+            ],
+            "source": "IT Brief Australia · Jun 29, 2026",
+            "publisher": "IT Brief Australia",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRldaMmh2VkFOVmtJc2tSaVhXMTA4bzdFbW9ZbUZfT0pSbEJZY2ZfN21CT21YVkZWVWtvV1VfT3N6YU9GNzJYTHJ6Uzl6LVB3QnJSTldyUnBfeEhSajF2cUNVU3FjbzJZUGNGdDVXcUFHTDZiQ3pQbUc1U0JqZ3hqQXBadzN1UlZfNXc?oc=5",
             "analyzed": true
           },
           {
@@ -2755,45 +2755,24 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "1687f231b5",
+            "id": "8bce9dd3af",
             "region": "AUSTRALIA",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "Downer EDI signs five-year facilities management contract with Stockland",
-            "insight": "Downer won a 5-year Stockland FM mandate, reinforcing major REIT outsourcing to tier-1s.",
-            "summary": "Reported by Capital Brief on Mar 24, 2026.",
+            "title": "Why Australia's industrial property sector is impossible to ignore - sponsored content news - API Magazine",
+            "insight": "Signal via Australian Property Investor Magazine — click to inspect source & wire context.",
+            "summary": "Reported by Australian Property Investor Magazine on Mar 18, 2026.",
             "bullets": [
-              "Downer EDI signed a five-year facilities management contract with property group Stockland.",
-              "Tier-1 REIT contracts require integrated vendor portals, ESG tracking, and asset telemetry.",
-              "Money lens: institutional landlords continue locking in multi-year FM partners at scale."
+              "Region & Wire: AUSTRALIA via Australian Property Investor Magazine (Mar 18, 2026)",
+              "Source excerpt: Reported by Australian Property Investor Magazine on Mar 18, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Capital Brief · Mar 24, 2026",
-            "publisher": "Capital Brief",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM3FDZTV6WVllUVN2MWV3STZDNi1DNXZNSFBtRG9CTHpPVzA2ZTR0YXFUQU90TXVTQUFMRnU0NnVWdEQ4aUwyLTdLNGlVcG1xUmxTZ0JmZTEyb1FIcHRENGJZVzZYZWVwbFNGb2dlVGItd1lQdG1zWDlqTzZZNk5RQm1xQmtSdnhLQVF0b19uWVEycWN0cWFYMjhsdi1CS2lXSkZxNVlCdlBkNEJ1d08xQ0N2SXltdnBzRnJGVVFwMGgzdWYyZjRlSUdSXzFpSHFMdTlEa2dlTlBzY1ZXV1hOSktn?oc=5",
-            "analyzed": true
+            "source": "Australian Property Investor Magazine · Mar 18, 2026",
+            "publisher": "Australian Property Investor Magazine",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEw5eDFGYmtsclpjNGdsX0VRRFZvVEFsN0JrNmhkVldiUDhiT0diekFSY0pqSDA0U0xpbm9FNTM4RlUzTGxiZ29mUlFjbjRwdGxEMzVpQ0RrTTBYTkRNS003NmVtQUhwZkhlV2NfSWRselRUbjN1U1c0WTB5T1hTYWV4V3lQRjNLcWRmWE1HenZzT2J1ejFZcXFlWmEyaHgzQUVQMVZoVVpUbjg1aHc?oc=5",
+            "analyzed": false
           },
-          {
-            "id": "46cf3fb998",
-            "region": "AUSTRALIA",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "Why investors are increasingly turning to healthcare real estate",
-            "insight": "Capital is flowing into Australian healthcare real estate, a high-compliance FM vertical.",
-            "summary": "Reported by CommercialRealEstate.com.au on Mar 10, 2026.",
-            "bullets": [
-              "Investors are increasingly targeting Australian healthcare real estate assets.",
-              "Healthcare buildings demand strict air-quality, sterilization, and compliance audit trails.",
-              "Tailwind lens: healthcare asset growth pulls demand toward compliance-grade FM software."
-            ],
-            "source": "CommercialRealEstate.com.au · Mar 10, 2026",
-            "publisher": "CommercialRealEstate.com.au",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGYtNk5aM0NuQmNuVHN4MDZoZnJXX1F0ZmZaY3RHa2UtZWw1eHFiaXpNX012UU0wa0xvN2JpcWhfcEtGcGx4THhycVd4dVkzM0dzZ0JpN25SYk1qOURrS21zNWxBMVZwVHhCT1RfOTdNSDNUWVBoUjM3Z1Jvbm9Qa1Q3NzA2YWZUblkwZEN1Sm9uQ0ZsYVFybjVFY1hxd1NOVUVDWXZpbE5tcWMwX3pEM2xnYzEzRDk2ZlE?oc=5",
-            "analyzed": true
-          }
-        ],
-        "grid3": [
           {
             "id": "c9cfb66039",
             "region": "AUSTRALIA",
@@ -2812,7 +2791,9 @@ window.FM_DATA = {
             "publisher": "HVAC&R News",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEtnWjAzMHhkMU5Sa2xTOWwzMTY4QUYyZzh5Ui0xWGIzQ0VXUHh2MWswWVlZelFhZl9vRXZGMHM5SzZGM2wxY3c1VjRzeWRPMHp6aTMzZUVTT2stdGM0NmtVRk5SaXhpYV91TWtIRkN2cWQ3MGRrUmJkUHRpTG5UUnVPbE11LUk5b2pLMzF5NjFzUVAzcVM0YmFNZDhWYk54cUNnUW1Tc1dwaFVpdkpXNA?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "grid3": [
           {
             "id": "2c9f05534c",
             "region": "AUSTRALIA",
@@ -2850,6 +2831,25 @@ window.FM_DATA = {
             "publisher": "Money magazine",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrNTd1S2RZUWpvR2JiVDl1ei1sdk5IaTRGZ3JwWHBYZXpQeWJTYkUwck1YRzhldjJOTWVrTXlrdENIeEh3TDFobjl0cUNJZklrVHozVHc4aVM4R3ZpRzR1S29ZR0dTMUhkLW9fZlduRXgtREVFQVE?oc=5",
             "analyzed": true
+          },
+          {
+            "id": "f13280d8d6",
+            "region": "AUSTRALIA",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "White & Case advises on divestment of three social infrastructure PPP projects in Australia",
+            "insight": "Secondary PPP stake sales show active infrastructure capital turnover in Australian social assets.",
+            "summary": "Reported by White & Case LLP on May 20, 2024.",
+            "bullets": [
+              "White & Case advised on the divestment of three Australian social infrastructure PPP projects.",
+              "PPP handovers depend on clean lifecycle asset registers and long-term maintenance compliance.",
+              "Money lens: active secondary PPP trading rewards auditable, investor-grade asset data."
+            ],
+            "source": "White & Case LLP · May 20, 2024",
+            "publisher": "White & Case LLP",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRV9OZGNzc1RkX1MxR2tWTUZ5R1B6T3dHbUZLUW83MkVUbmdzWmNwb25PeTFTZDAxVzhsQmxHdVdFTHdVTUJQQU5IVWs4WXpXMExiQlQycWNMUDZJU0lfYVdvelBwLXVZZ3hvTE1rbWlJaHZKTi1iWnNmZUx3eWRLUldXR3pxSXczYWwwc1hOOTkzZzIta0pQeUV2TThGYmFaLUdBOENId1dVNkQwVTBYSkh5Y2xYSjVlWFppTl9vOU82Uk0?oc=5",
+            "analyzed": true
           }
         ]
       },
@@ -2857,23 +2857,23 @@ window.FM_DATA = {
         "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
-          "id": "f13280d8d6",
+          "id": "f13b363257",
           "region": "AUSTRALIA",
-          "signal": "MONEY",
+          "signal": "ACTION",
           "access": "open",
           "kicker": "AUSTRALIA",
-          "title": "White & Case advises on divestment of three social infrastructure PPP projects in Australia",
-          "insight": "Secondary PPP stake sales show active infrastructure capital turnover in Australian social assets.",
-          "summary": "Reported by White & Case LLP on May 20, 2024.",
+          "title": "Urban Utilities selects facilities management partner",
+          "insight": "Signal via Utility Magazine — click to inspect source & wire context.",
+          "summary": "Reported by Utility Magazine on Feb 27, 2024.",
           "bullets": [
-            "White & Case advised on the divestment of three Australian social infrastructure PPP projects.",
-            "PPP handovers depend on clean lifecycle asset registers and long-term maintenance compliance.",
-            "Money lens: active secondary PPP trading rewards auditable, investor-grade asset data."
+            "Region & Wire: AUSTRALIA via Utility Magazine (Feb 27, 2024)",
+            "Source excerpt: Reported by Utility Magazine on Feb 27, 2024.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
           ],
-          "source": "White & Case LLP · May 20, 2024",
-          "publisher": "White & Case LLP",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRV9OZGNzc1RkX1MxR2tWTUZ5R1B6T3dHbUZLUW83MkVUbmdzWmNwb25PeTFTZDAxVzhsQmxHdVdFTHdVTUJQQU5IVWs4WXpXMExiQlQycWNMUDZJU0lfYVdvelBwLXVZZ3hvTE1rbWlJaHZKTi1iWnNmZUx3eWRLUldXR3pxSXczYWwwc1hOOTkzZzIta0pQeUV2TThGYmFaLUdBOENId1dVNkQwVTBYSkh5Y2xYSjVlWFppTl9vOU82Uk0?oc=5",
-          "analyzed": true
+          "source": "Utility Magazine · Feb 27, 2024",
+          "publisher": "Utility Magazine",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDlkdThVcm80MUxtbWIydnlVb0FfX1RpVlBrdG9hN1FjYzBlSnE1a20xTzQtaHVSSmt6Vm45NS0zazVOWlNYVVRVVjFjMXBLNUlTQnpkeE9hV2ItZWZTNW5wdEROV05DTkJWcGY0M1MydHdyUUg5eEN3TXFMNE83YS1FRU84OHpiUW1xNUJn?oc=5",
+          "analyzed": false
         },
         "thesis": [
           {
@@ -2899,80 +2899,80 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
             "signal": "TAILWIND",
             "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
           }
         ]
       }
@@ -3014,16 +3014,35 @@ window.FM_DATA = {
             "kicker": "SOUTH EAST ASIA",
             "title": "How the co-living model is adapting to changing lifestyles and demographics in Singapore",
             "insight": "Singapore co-living operators are adapting layouts and services to shifting demographic demand.",
-            "summary": "Reported by The Straits Times on Nov 29, 2026.",
+            "summary": "Reported by The Straits Times on Nov 30, 2026.",
             "bullets": [
               "Singapore co-living operators are adjusting models around evolving lifestyle and tenant profiles.",
               "Higher-turnover shared residential assets require automated access, billing, and resident ops.",
               "ATTENTION: Residential FM software must support flexible, hospitality-style tenant workflows."
             ],
-            "source": "The Straits Times · Nov 29, 2026",
+            "source": "The Straits Times · Nov 30, 2026",
             "publisher": "The Straits Times",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjhyQW02TG05dkt4VUFqOEp5OUxmcnRERHFocFlabmJhSUpmdGktYlZkYjJmVmpvSmEtMXRtdnJLTDlfcWdhbHpaYTZXSHdLYzhFQldFUnRnRnNQS2ZOUkhGM2tFWlFzbzBaU0NlXzJPRVo1VWc1eTlYRnZmODlWR2FOVkc1MHpaclRxSFlWWFNGRDQ4MkVQbmV0ME1Iel9ldzBwNUxNVHlFa2ZXa1pTZTNRVVZLNnBPQ0lDeWU2M3ZveWR1?oc=5",
             "analyzed": true
+          },
+          {
+            "id": "f4b1f0b3fe",
+            "region": "SOUTH EAST ASIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "More Singapore occupiers planning to increase office space; AI impact on demand still unclear: CBRE survey",
+            "insight": "Signal via EdgeProp Singapore — click to inspect source & wire context.",
+            "summary": "Reported by EdgeProp Singapore on Nov 24, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via EdgeProp Singapore (Nov 24, 2026)",
+              "Source excerpt: Reported by EdgeProp Singapore on Nov 24, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "EdgeProp Singapore · Nov 24, 2026",
+            "publisher": "EdgeProp Singapore",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajVfY1VYM3luTGppUS0xS2JrejdadnlsSzBmb0ZNSzk3RHR4ZlVwVGhIS0dSRFBVQ1FQRmI0a2d0anBkV01nRElfYmJnZFhNdnkxNWdtRUNmTnNMRktGSGliMS1CbTBqVDdhYUt3NXBYN2hfcXFOaFFvNGlyTmdTTnRXZnpoa0R6Q3J5RFlxdXBlS2gxM1ZIcHB3ZmJoSUhyRC1haDNNS3JhU1A5MTAzdS1rM09vbndyZW5MOGRnaE5oV1dETE5VbVpieXpXTkJVUnc?oc=5",
+            "analyzed": false
           },
           {
             "id": "4b60bec039",
@@ -3062,46 +3081,27 @@ window.FM_DATA = {
             "publisher": "Singapore Business Review",
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVBMQ25IWUQ4bUU2R3hDTkJteXYybmRQcmtaV2kweHFHQ0lrU2ZEamh5QU8yT1lIVXp0bFUtVTliQk9xVkhUNGNUWGh6azhFQ0Z6c3pkTVRWcUkyLUVJdEVyYjNXS2c2S3FXOEh1b3VEQXNEM3FkaFBlTUFYV2hwMVpQU1FLM1h0MXl0QnI0VndpQQ?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "5a0e5603cf",
-            "region": "SOUTH EAST ASIA",
-            "signal": "ACTION",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Singapore revises data centre financing criteria for water-stressed Asia",
-            "insight": "Singapore's revised data centre financing rules force operators to prove water-efficient design.",
-            "summary": "Reported by ET Datacenters on Nov 14, 2026.",
-            "bullets": [
-              "Singapore updated financing criteria for data centres amid widespread regional water stress.",
-              "FM platforms need auditable water-usage effectiveness metrics to unlock project capital.",
-              "ACTION: Operators must embed water metering and compliance reporting into facility specs."
-            ],
-            "source": "ET Datacenters · Nov 14, 2026",
-            "publisher": "ET Datacenters",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUDBYdTl6bUo0aTZ0YnRBeVZOQjY2R2pxZjcwZzdTNDdfLU9UaGNLNmU5cElDakl6Z0ZyaWtrYnUyN3RBaG1SWGxPQkN6NXhwZGFqOGVfZ080WTVxMjBiYzhzOWlPMm9jaXlfcTJzTFMyQkhlblgyMWJqWXk1Zkhsd2Qwei1Qc2dEUDFVVUZkUXVVb1phamlPeVVrSUdYTzhDdGhmZGxwTWp6cEN0OTFSLWt2X1JPSkx1YVE3bjg1X3FqQUtwOXRtelhtYk10ZnM3Qnh5U1dhUGdQWTl4RGp0VzVITlF5OG1icVNTdFR6cEVydnBnY3FGZlp30gH_AUFVX3lxTFBEeUQ1amowZDZNRUpsdHdRX21vVFZ0ZVpNZ0toRnV3eDRXVGowZUQxdHFCLXdKOTluUVRpdFM2eG01TjZYbUl6RW9iclRGbjVfQlUwcldlUjIzMTV4RHRrTGc2T3c3MHFackUwQXdQcUw4T05SSzJnaERIZm51ZUtwSHhvcXFWOGZQZXNXV0ZENEtabmkzLWlUcHo4UjJ3bGdCTU53LUlGc3lIZ1BRd1diMzc4TXRDWVlyRXlMRHh2MmRwSTNKNVBuZUo2QS01U0tNR3hwSnRYV0hUT3F3VXVMSkNpZ3pDOW1lSklROE51R090WnpPbU9PaWwyM1JOaw?oc=5",
-            "analyzed": true
           }
         ],
         "centerHeader": "LEAD SIGNAL · SOUTH EAST ASIA",
         "lead": {
-          "id": "f3b9adad9b",
+          "id": "04ace3d19d",
           "region": "SOUTH EAST ASIA",
-          "signal": "HEADWIND",
+          "signal": "TAILWIND",
           "access": "open",
           "kicker": "SOUTH EAST ASIA",
-          "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-          "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-          "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
+          "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+          "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+          "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
           "bullets": [
-            "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-            "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-            "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
+            "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+            "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
           ],
-          "source": "EdgeProp Singapore · Dec 1, 2026",
-          "publisher": "EdgeProp Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-          "analyzed": true
+          "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+          "publisher": "Singapore Economic Development Board (EDB)",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+          "analyzed": false
         },
         "centerList": [
           {
@@ -3266,27 +3266,6 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "001c2733f6",
-            "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Cooling Becomes Key Challenge For Malaysia’s Data Centre Boom",
-            "insight": "Thermal cooling is emerging as a primary operational hurdle in Malaysia's data centre buildout.",
-            "summary": "Reported by BusinessToday Malaysia on Sep 28, 2026.",
-            "bullets": [
-              "Cooling capacity and efficiency have become central bottlenecks for Malaysia's data centre boom.",
-              "Tropical humidity and AI rack density create strong pull for liquid cooling and smart BMS.",
-              "HEADWIND: Heat-rejection constraints threaten uptime and operating margins for rapid builds."
-            ],
-            "source": "BusinessToday Malaysia · Sep 28, 2026",
-            "publisher": "BusinessToday Malaysia",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczlQQmFodmc5U1dnVXBUMjFkSENGdmZ2MEpMRVc3Tk9zb1V2WS1SM3ZSenMySlNQcnBjTTVOaVh6NDF6Mk5TUHhQa2FxMDh0emNtY0p0VXF2VzBrVEtsTUdGcV91RjQwNWE4anhZMUhEdkRkSXJCeVNlMWFieU5od0xhczV1LWYzQXNfdGlaOE1XelRhejR0Q0poRFExQVdaODB4bEFVUVE?oc=5",
-            "analyzed": true
-          }
-        ],
-        "col3": [
-          {
             "id": "b269fd431f",
             "region": "SOUTH EAST ASIA",
             "signal": "TAILWIND",
@@ -3304,6 +3283,27 @@ window.FM_DATA = {
             "publisher": "EdgeProp.sg",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcko3ZC1yd3JlNGFzdmFlU1VBWmd5My1LQXZkOTFvcHRIcWdMR0hvN3NUV2RyYS0yRHJYbF9lSXllTF9jaWVUNGIxeXBKRW1MYUdtQXBOenRxUDJDcHRYQURfY3c3dEtLbERqejEwRllydXFZSWg3V1Z4RTlxbm1RRi1ZbzNVVkdtcXNheEVTakZKdzFBUXF1QzlITlZzOWgzWmNvVV9DSlZKbUREaUE?oc=5",
             "analyzed": true
+          }
+        ],
+        "col3": [
+          {
+            "id": "325ed51f12",
+            "region": "SOUTH EAST ASIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore faces hot, humid conditions for more than 85% of the year; it has introduced a liquid-cooling s",
+            "insight": "Signal via The Times of India — click to inspect source & wire context.",
+            "summary": "Reported by The Times of India on Sep 26, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via The Times of India (Sep 26, 2026)",
+              "Source excerpt: Reported by The Times of India on Sep 26, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "The Times of India · Sep 26, 2026",
+            "publisher": "The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSmdXWndNc0NRVTBDVi1JUWwxNUhJOEthbVZDeGY0N3I1WjVzZ2lyWG1NbUJjdFR1Ri04M0lrMUdNcTU5ek4xdWVoaWFRUkFzNkx5WFU5UHpSMjVwSXZrVG5sdEVidGVJT2dQU0hLZkM3MmZSbGc4Vy1JamMyZlFUNHFVSnVyMnVfc3VPeDhyY3Z5czhidGtrRlQ2RXhRa1MzYkl1S09uZUpIalQtYndLUUc5YW5kOGhDN2VpaUxMMEFxOUU3dThySlNJRnlJTVlKUVJwYUU5NGJmS3JWRVludHpTZm5xY0IzQzZrcU11VjlJWDRFSFIxc3JNajc3Y1pJY0FPQWtnY0NHenRpeXlXc1RnQ1ItOTE1R2F3emVTa1d2V2VXSjA3YTRxM2FzMGROblHSAbcCQVVfeXFMTTB4blNyOGlqT2NPQUZLSXJWZWM4SW1QelVRXzB6SDNNMmxrS2E4T3dJZ1MyMFdETlNRR3N1akwtRUUyS0ZxUDJwS2RCNlcxdGIzR2R1VVFfWjFpVTdWU0xGLXlsSU5SMDM0MFpJZ2E3WElPY19PUmVTTnZfNkpkT19BYUVGdlNPTlhjZ0I4dmRjY2pyMXItZ3AyZVhWNGdZOTA1OG54VklhRFhpYVRGZTJZMEZLaDNiS1ZGWjRpQjVFNmpVeFlTaHNDU2lZZWZTZEdZcEtManZGVWcxT0hWYklkUzNIUFZNSmpSOVpUSmhDNlNvVzdrLUI5dHZsNmktT0ZsVlRxQnBtTFk3ZU1Gcm9ka2w5Q0FBbTVGbllvNUp2UHpvaTJwQXlWLTR6bjRnZjF1VkQwQWM?oc=5",
+            "analyzed": false
           },
           {
             "id": "4aa0795a24",
@@ -3346,23 +3346,23 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
-            "id": "c468cb46f2",
+            "id": "ca38b3ecfc",
             "region": "SOUTH EAST ASIA",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "SOUTH EAST ASIA",
-            "title": "How Wesco is Growing its Data Centre Cooling Footprint",
-            "insight": "Wesco is scaling its data centre cooling supply footprint to capture thermal infrastructure spend.",
-            "summary": "Reported by Data Centre Magazine on Jun 11, 2026.",
+            "title": "Singapore semiconductor and data centre sectors cut heavy water usage for cooling operations to ease pressure on limited water resources in SG",
+            "insight": "Signal via The Independent Singapore — click to inspect source & wire context.",
+            "summary": "Reported by The Independent Singapore on Jun 21, 2026.",
             "bullets": [
-              "Distributor Wesco is expanding its capabilities and footprint in data centre cooling.",
-              "Supply-chain intermediaries are positioning around liquid cooling and thermal spares demand.",
-              "MONEY: Capital and inventory are shifting toward specialized mission-critical cooling gear."
+              "Region & Wire: SOUTH EAST ASIA via The Independent Singapore (Jun 21, 2026)",
+              "Source excerpt: Reported by The Independent Singapore on Jun 21, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Data Centre Magazine · Jun 11, 2026",
-            "publisher": "Data Centre Magazine",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3lQU1ZfOFNja1U2S2dxcml1U0d6X09seWktX2U1eHpEamFQUF9ReW4wVEFoVXVxNWVJUHgyckpOZGxxZlVQVUhjSC04Qm9EWlZDWmJ4SDdBWnV1dlpsczlUb1VmbDV5RUg0VE9Wc09NbFNCTXEzd2tfRVFEcDg5WDNoLThaZXd4UEg5V1BVYWpGalVw?oc=5",
-            "analyzed": true
+            "source": "The Independent Singapore · Jun 21, 2026",
+            "publisher": "The Independent Singapore",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORHFMclQ3cm1NS205cEpHQzdsVFp0YUxqM1dBUnJ2bnlOd2RFUG4yTzNSVkxvZm5KMk1kamRnRDFoZTZodEdsQVRDR256NGl3LUVSMDV4a1BDbk82STJaaUtSRkdGMjM1YVQtM0VodFBxR01Fdk1jYVYtMXljVF9ma205M0VqZEQ3QmxvX1hjMHd0WWFnN2ktcTZnbFd4SnhKMUlRQ3lDNDNHcjc0dTBQZVR3QzNNdWdDNWJ6MGJaYU1FSGtPU0xoNndRRHQ0MC03QU1yR1RXY3ZCZ254Z2ZCcVVkZ21DYk4xMjVNd0NYMUZuMnlJWlp6czI1OHE?oc=5",
+            "analyzed": false
           },
           {
             "id": "6ca80e3e2a",
@@ -3631,80 +3631,80 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
             "signal": "TAILWIND",
             "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
           }
         ]
       }
@@ -3719,6 +3719,44 @@ window.FM_DATA = {
       "p1": {
         "leftHeader": "BRIEFINGS · UK & EUROPE",
         "whatsNews": [
+          {
+            "id": "13f15d6c8f",
+            "region": "UK & EUROPE",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "UK & EUROPE",
+            "title": "My Job: Áine Mulcahy on moving facilities management from the plant room to the boardroom",
+            "insight": "Signal via Irish Examiner — click to inspect source & wire context.",
+            "summary": "Reported by Irish Examiner on Dec 8, 2026.",
+            "bullets": [
+              "Region & Wire: UK & EUROPE via Irish Examiner (Dec 8, 2026)",
+              "Source excerpt: Reported by Irish Examiner on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Irish Examiner · Dec 8, 2026",
+            "publisher": "Irish Examiner",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wVGxuMnAwZFZrejZ1bkpzTEdMbjE1Z2hsT3hlWWlmX29BbjhWbXgzVlNmU2o0eWcxMDRLUGxjRXlqWXFCUzQwWnNvWkIwVkc1Y1lfZGdseWN0ODJXaXRMT3JVRFRNcHpweTNTT0MyZEIwWEdKQUE?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "e3cab7214d",
+            "region": "UK & EUROPE",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "UK & EUROPE",
+            "title": "Compass Group UK & Ireland named as a supplier on Government Facilities Management and Security Services Framework",
+            "insight": "Compass UK&I wins spot on public-sector FM and security framework, unlocking UK gov bids.",
+            "summary": "Reported by Compass Group UK&I on Dec 3, 2026.",
+            "bullets": [
+              "Compass Group UK & Ireland secured supplier status on a UK government FM and security framework.",
+              "Framework placement streamlines public-sector procurement and signals bundled soft-FM/security demand.",
+              "Money lens: pre-vetted government framework slots convert into multi-year public contract pipeline."
+            ],
+            "source": "Compass Group UK&I · Dec 3, 2026",
+            "publisher": "Compass Group UK&I",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2FBV2pELWhDVGtsbVctMy1ZVGhxaTY1eV85c1IydkNHTEk0MFh6NUJVbTJOX1hVLXJZa2tzMzktdUx3Sy11SHlFeUt4VjVWeTBBMHNxS25KeFpoMmhaMzB3bFlzVDB4eHJMVzY0WWp5MmliT1p6ZzdSWjFDSURKVzJQT0R1SnJ5V0pXV01BeVRja09QOUhKcFJKOGR3YjlkM3VpQVFBVnNYVndCd2hBOG53ZmJPSktMWGN0TlNhdDdKdGtfNWpQOU1PREwway1Pa0R5VExodXcybm1CR0lfSlA1RHgwZw?oc=5",
+            "analyzed": true
+          },
           {
             "id": "ad46e3cca6",
             "region": "UK & EUROPE",
@@ -3775,6 +3813,47 @@ window.FM_DATA = {
             "publisher": "Facilities Dive",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUlTR2wxX1JHeUlQVFRQb2p1MHkwRjNBMHo4WV9EZWNfRXJkeDZFZWF5bUp5cGpVaF9PRDMwSTBVakdDYl9KLWRKLXJmcWpiSlJtYm1lRFpaMGFvVGJMODloT2JBTVZuUXNOZV9vaWkzY0pnbkEzLWYwWHlNTHVZTUo0Vk14aWJ6cUVSVjJsczc3ZW9Qb092SUlOckN2NmVPN3c?oc=5",
             "analyzed": true
+          }
+        ],
+        "centerHeader": "LEAD SIGNAL · UK & EUROPE",
+        "lead": {
+          "id": "003f51e0ef",
+          "region": "UK & EUROPE",
+          "signal": "ATTENTION",
+          "access": "open",
+          "kicker": "UK & EUROPE",
+          "title": "Peterborough firm recognised as London’s Integrated Security and Facilities Management Provider of the Year",
+          "insight": "Signal via Peterborough Telegraph — click to inspect source & wire context.",
+          "summary": "Reported by Peterborough Telegraph on Dec 8, 2026.",
+          "bullets": [
+            "Region & Wire: UK & EUROPE via Peterborough Telegraph (Dec 8, 2026)",
+            "Source excerpt: Reported by Peterborough Telegraph on Dec 8, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+          ],
+          "source": "Peterborough Telegraph · Dec 8, 2026",
+          "publisher": "Peterborough Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUTllUndNSnhmVFYwQ2RLWVluYzBFUE1XMXVZYXFQOExzOWNrbE9CakJYMW1UY3lMYzJrTzRXSy1hT1dhSjZoNENPaXhkb1hxbV9PcXhDMWd0bkxJU0lhcFM3S3pRY3V5aEI3WkhxMFBheVpsWW1DUVNxOEYwel8zc2hYY2tWT0xrN2lfSms1T3k0UXlJODV2ajRVUnFHbDZnaGU5bkJnR0syYU05XzdxRmRBYjcxSG9zcFdGMkl6YlUzZjFRaWk4cGJyRENYRkVuRG16alZnWXBJWTdIb2JoR01NVEdiU0Y1TzJWS3BKSG1TWVU?oc=5",
+          "analyzed": false
+        },
+        "centerList": [
+          {
+            "id": "84ddb78214",
+            "region": "UK & EUROPE",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "UK & EUROPE",
+            "title": "PropTech Supa raises £21m after acquisition spree",
+            "insight": "Signal via BusinessCloud — click to inspect source & wire context.",
+            "summary": "Reported by BusinessCloud on Nov 5, 2026.",
+            "bullets": [
+              "Region & Wire: UK & EUROPE via BusinessCloud (Nov 5, 2026)",
+              "Source excerpt: Reported by BusinessCloud on Nov 5, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "BusinessCloud · Nov 5, 2026",
+            "publisher": "BusinessCloud",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldpYlp2NGdleGQ1WVIwOE9sc05XeUZwY1VadGFuU01FazJfVEdEcEswNUJBLUpMeU5hYTNNRHBnX0xqREV2ZlUwdXp1TTVmQzI2dnNTT2pDalhKQUJuM2JPcUdyRGJiUl9KRW9aUG9tb09UdVkxVnNnRzVhRmJURmVtVzNaVlNjbHc?oc=5",
+            "analyzed": false
           },
           {
             "id": "79a1006fe1",
@@ -3794,7 +3873,10 @@ window.FM_DATA = {
             "publisher": "The Negotiator",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0tWMkJzaFlmSU1yYUtxRllYeVdMaVBveHRRYzNmZ2JBR3g2ZGtGWTNUenRTa3JmY1FLc1duVTBuTFlfWTlJNEVjMGc4TXZGRUgwemNNSXZESWxjSVpUUHR0eGw4ZnlHUjR3QzdaanNja012U2lGbjdUWU9TVm4wRXItTTFwZ3o2M2lqUjRMcjV5UVlvNjRDRG9IdXRpQTcyNEE?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "rightHeader": "UK & EUROPE · BUILDINGS & OPS",
+        "rightList": [
           {
             "id": "473176d416",
             "region": "UK & EUROPE",
@@ -3813,29 +3895,7 @@ window.FM_DATA = {
             "publisher": "PropTech Connect",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUh2T2R4YnJIQ1BsWk5rTkxBSTRsZHF2LVlheTd6VHc0UWtkaDFzc0pVSXVqSHB6bjkzTm1KU0lfS2ltRGdHSXRRTmo4QjNnVnhHN2Z5LVFJa2pDeFhKSG9mdUtpMXBKalg1WVowTml5d2FZZWVSSm1zUm0tLXg5ZVdYSmdjbGNCWjVhVFhEVDRwZGhZTUJJZXVvZW45U3B2dEg0WkZMNWI?oc=5",
             "analyzed": true
-          }
-        ],
-        "centerHeader": "LEAD SIGNAL · UK & EUROPE",
-        "lead": {
-          "id": "e3cab7214d",
-          "region": "UK & EUROPE",
-          "signal": "MONEY",
-          "access": "open",
-          "kicker": "UK & EUROPE",
-          "title": "Compass Group UK & Ireland named as a supplier on Government Facilities Management and Security Services Framework",
-          "insight": "Compass UK&I wins spot on public-sector FM and security framework, unlocking UK gov bids.",
-          "summary": "Reported by Compass Group UK&I on Dec 3, 2026.",
-          "bullets": [
-            "Compass Group UK & Ireland secured supplier status on a UK government FM and security framework.",
-            "Framework placement streamlines public-sector procurement and signals bundled soft-FM/security demand.",
-            "Money lens: pre-vetted government framework slots convert into multi-year public contract pipeline."
-          ],
-          "source": "Compass Group UK&I · Dec 3, 2026",
-          "publisher": "Compass Group UK&I",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2FBV2pELWhDVGtsbVctMy1ZVGhxaTY1eV85c1IydkNHTEk0MFh6NUJVbTJOX1hVLXJZa2tzMzktdUx3Sy11SHlFeUt4VjVWeTBBMHNxS25KeFpoMmhaMzB3bFlzVDB4eHJMVzY0WWp5MmliT1p6ZzdSWjFDSURKVzJQT0R1SnJ5V0pXV01BeVRja09QOUhKcFJKOGR3YjlkM3VpQVFBVnNYVndCd2hBOG53ZmJPSktMWGN0TlNhdDdKdGtfNWpQOU1PREwway1Pa0R5VExodXcybm1CR0lfSlA1RHgwZw?oc=5",
-          "analyzed": true
-        },
-        "centerList": [
+          },
           {
             "id": "85704d69af",
             "region": "UK & EUROPE",
@@ -3873,10 +3933,7 @@ window.FM_DATA = {
             "publisher": "PEI Private Equity",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGlETWYxTU9jb0JPOVJNLU9QWEltay1QdWN4Q0hrYUhGaFdyT2s2b1ZoWDU3clNpdEI3MHp5NnAxMlNhS09YdUVFdzB0VWxSc1NjaG14bUd1dUIyNDFkeUU0VTFTbzBFOUR2SjBtOC1RNzNOdHAzUC1hb01pcFlzWXR4dlBhdDZJREZPcVNzV3pweVRMd0EwWnRvNFNNMDZjVVpN?oc=5",
             "analyzed": true
-          }
-        ],
-        "rightHeader": "UK & EUROPE · BUILDINGS & OPS",
-        "rightList": [
+          },
           {
             "id": "1a2987924c",
             "region": "UK & EUROPE",
@@ -3895,26 +3952,32 @@ window.FM_DATA = {
             "publisher": "BCIS",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZFVSMDRORlpaeHR1RGk2Y2RDdGVkaFRFTHlpTE8zUzB0eGN0MXJoa2gtTUJlNzZlRndPU2tNdWpIaFQtLTg1XzNLVzhaeE85Z1BCTW5XUlljQzNMeHZHdkd2allNUDBfd0tCSkVETENwSDdaNklRNU1NUFFlVUU?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "fcf1ab83fd",
-            "region": "UK & EUROPE",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "PropTech 50: Vote for the most innovative UK property tech firms",
-            "insight": "UK PropTech 50 showcase spotlights rising software challengers targeting real estate ops.",
-            "summary": "Reported by businesscloud.co.uk on Oct 5, 2026.",
-            "bullets": [
-              "BusinessCloud opened voting for the PropTech 50 ranking the UK's most innovative property tech firms.",
-              "High visibility showcases highlight emerging UK startups vying for landlord and FM mindshare.",
-              "Attention lens: monitor UK PropTech 50 cohorts for point-solution entrants and partnerships."
-            ],
-            "source": "businesscloud.co.uk · Oct 5, 2026",
-            "publisher": "businesscloud.co.uk",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzhhWUVrT3VHZkpzdWR4dTdTQ2VDR09Qd1RXdi1OUklPd1Zyd1R3dmk4ODFGNzlGRGVFN242VmlFTnZ0bGJPeFhXT0htR29jbXVLZjNGMmpXTm1md2JMVzVINnBycTRHRENlNkZ5QlpqRmgyWlBvRFI5TjNOX3FmZWp1TjlqY0tWVVI2LXBnSHJYUnFjM3h1MndDVjFhZDg?oc=5",
-            "analyzed": true
-          },
+          }
+        ]
+      },
+      "p2": {
+        "title": "AI, Capital & Startups",
+        "subtitle": "UK & Europe · where money and technical attention are moving",
+        "lead": {
+          "id": "fcf1ab83fd",
+          "region": "UK & EUROPE",
+          "signal": "ATTENTION",
+          "access": "open",
+          "kicker": "UK & EUROPE",
+          "title": "PropTech 50: Vote for the most innovative UK property tech firms",
+          "insight": "UK PropTech 50 showcase spotlights rising software challengers targeting real estate ops.",
+          "summary": "Reported by businesscloud.co.uk on Oct 5, 2026.",
+          "bullets": [
+            "BusinessCloud opened voting for the PropTech 50 ranking the UK's most innovative property tech firms.",
+            "High visibility showcases highlight emerging UK startups vying for landlord and FM mindshare.",
+            "Attention lens: monitor UK PropTech 50 cohorts for point-solution entrants and partnerships."
+          ],
+          "source": "businesscloud.co.uk · Oct 5, 2026",
+          "publisher": "businesscloud.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzhhWUVrT3VHZkpzdWR4dTdTQ2VDR09Qd1RXdi1OUklPd1Zyd1R3dmk4ODFGNzlGRGVFN242VmlFTnZ0bGJPeFhXT0htR29jbXVLZjNGMmpXTm1md2JMVzVINnBycTRHRENlNkZ5QlpqRmgyWlBvRFI5TjNOX3FmZWp1TjlqY0tWVVI2LXBnSHJYUnFjM3h1MndDVjFhZDg?oc=5",
+          "analyzed": true
+        },
+        "col2": [
           {
             "id": "d000705fcd",
             "region": "UK & EUROPE",
@@ -3953,31 +4016,27 @@ window.FM_DATA = {
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHVaVDdGZFhVTk9LYW9fUnFRZ2Vnajh6OUZfMXlhTFd2elNEM1JUc2kzOExuSzJlR2Z6OUR1Q3JzTmRUbWtmRUNUd05Edzl5TFRHNEpVdXFFcl9xV0RmdlJmR0ZyRHRxNDVwMldjay1CUHdmSXlYdHBlVVIwYVdCdEVYeGpJUE9PME5CZVppYjlaY2M?oc=5",
             "analyzed": true
           }
-        ]
-      },
-      "p2": {
-        "title": "AI, Capital & Startups",
-        "subtitle": "UK & Europe · where money and technical attention are moving",
-        "lead": {
-          "id": "d973bd2c2f",
-          "region": "UK & EUROPE",
-          "signal": "MONEY",
-          "access": "locked",
-          "kicker": "UK & EUROPE",
-          "title": "AI rollup startup Dwelly raises $170m backed by EQT and General Catalyst",
-          "insight": "EQT and General Catalyst back AI property rollup Dwelly with $170M to scale ops via M&A.",
-          "summary": "Reported by Sifted on Jul 28, 2026.",
-          "bullets": [
-            "AI rollup startup Dwelly raised $170M from EQT and General Catalyst.",
-            "PE/VC capital is pairing AI automation with M&A rollups to capture fragmented property management.",
-            "Money lens: AI-enabled rollups raise competitive pressure on legacy regional property operators."
-          ],
-          "source": "Sifted · Jul 28, 2026",
-          "publisher": "Sifted",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUJ6RW4weVhCN1hMU3gtcURrTVhFZDFQUzNWcmtrOGYzeU1Zc0V6RnNGdjdBa1Ruam1FVmNpa2dtdEl0TzV6aURmSlVNeUlIOXN1a3duNzFINVhhOURCeTc4M2VWazBNOU5MQTQ5c3F3S2Vqcl9EWm5VeDRxNTAzUjVBajRtYnZFNWQ5UA?oc=5",
-          "analyzed": true
-        },
-        "col2": [
+        ],
+        "col3": [
+          {
+            "id": "d973bd2c2f",
+            "region": "UK & EUROPE",
+            "signal": "MONEY",
+            "access": "locked",
+            "kicker": "UK & EUROPE",
+            "title": "AI rollup startup Dwelly raises $170m backed by EQT and General Catalyst",
+            "insight": "EQT and General Catalyst back AI property rollup Dwelly with $170M to scale ops via M&A.",
+            "summary": "Reported by Sifted on Jul 28, 2026.",
+            "bullets": [
+              "AI rollup startup Dwelly raised $170M from EQT and General Catalyst.",
+              "PE/VC capital is pairing AI automation with M&A rollups to capture fragmented property management.",
+              "Money lens: AI-enabled rollups raise competitive pressure on legacy regional property operators."
+            ],
+            "source": "Sifted · Jul 28, 2026",
+            "publisher": "Sifted",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUJ6RW4weVhCN1hMU3gtcURrTVhFZDFQUzNWcmtrOGYzeU1Zc0V6RnNGdjdBa1Ruam1FVmNpa2dtdEl0TzV6aURmSlVNeUlIOXN1a3duNzFINVhhOURCeTc4M2VWazBNOU5MQTQ5c3F3S2Vqcl9EWm5VeDRxNTAzUjVBajRtYnZFNWQ5UA?oc=5",
+            "analyzed": true
+          },
           {
             "id": "9b60659cf3",
             "region": "UK & EUROPE",
@@ -3996,28 +4055,9 @@ window.FM_DATA = {
             "publisher": "EU-Startups",
             "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYzdoQmtKMUdkRVM3ZnlkOTVxWnEwZjJPTWs3NHdmUFR0WXMzUzYzaEYtZEpmM2hMTGJaUmRwdEc3UFg1bXFXdFBZYU5XVHlzLVlERU9aYnk0TzJ4ZmhEdUdJQklxdm5BZ0F5eHB3M3pQdjhKRmhwaDFaaTN1eHIxbThXSzBEM0NCTEFIVTZvcW5XOWhOTTlrUXRkQzJ2R3VWampLbFRmNnhLLUFVR01kVjdKRmFZazQxSTROR0FQLXNTd05pdWlrUllGSmQxV254Wk56TEZKTTZvMGc?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "311e4206aa",
-            "region": "UK & EUROPE",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "News - New round of proptech funding aims to speed up planning and housing delivery",
-            "insight": "Fresh UK proptech funding targets faster planning and housing delivery bottlenecks.",
-            "summary": "Reported by Inside Housing on Mar 6, 2026.",
-            "bullets": [
-              "A new round of UK proptech funding aims to accelerate planning approvals and housing delivery.",
-              "Digital planning tools expand upstream building data before properties enter operational FM.",
-              "Tailwind lens: policy-aligned proptech funding grows early-lifecycle digital twin adoption."
-            ],
-            "source": "Inside Housing · Mar 6, 2026",
-            "publisher": "Inside Housing",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHd1SU5EZlpRVG1QUVNiQ1hoSmd4cGMzZXF0Umh5bS02SENxSGVOVFBMSnh4NXdTa3VLd1NLc05oMEZMc0pNSF92c1VDT2hvYTZjZ1QzSktuRXotTGhjSGtkdEdNeU9UQUpCNVFOYTFNUGUzSXl5NVlSVHlEMjJ4OU50R1FVaTN1ZzROTTZ1SlNLS3A0OTk5SV9yMFo5VTJIcU5SNTdoUm9CakxzQVZzRnl2WnByR0JHRGNJ?oc=5",
-            "analyzed": true
           }
         ],
-        "col3": [
+        "ycWatch": [
           {
             "id": "41c42f559a",
             "region": "UK & EUROPE",
@@ -4055,9 +4095,7 @@ window.FM_DATA = {
             "publisher": "Building Better Healthcare",
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWF6VVBJVnEwdEFlMUdLdHB3bUNmekJRR25qWWM5LWxUWFpxVkJUT1N3T2xlbEJGY0lzY0IzZ0JCWXRJS3ZNaGUtSGhrUmNXUjg1bW9nVzBvcXBTNmlXbDczX2liQnpDUjhYNHF2RnlxaHZKUE9zbm9lRmdUNDhKTVNTTnhyZ1dmUHdIMDVwZzB2Zw?oc=5",
             "analyzed": true
-          }
-        ],
-        "ycWatch": [
+          },
           {
             "id": "7b60fbee9f",
             "region": "UK & EUROPE",
@@ -4095,44 +4133,6 @@ window.FM_DATA = {
             "publisher": "GOV.UK",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVBDaW9MMXBIRWExQXJyOS15VmNHNjlEOUNsRTctN1RFdzBURlpvb1lMZVlaSEtjUzVMbC1YTzhiYkk5NDdRb2Q4emZOMktNY05SQ19QeWhRQ1luQV9qMWtYSTgtMzJuYnY0WjlvRnlISzBDTlllVlJTR1dFeXl5M1ZhN0pPQ3dvUDBfeGJ5TUluSzlyNklMcQ?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "4bee17c53f",
-            "region": "UK & EUROPE",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "Top 10: Facilities Management Companies",
-            "insight": "Data centre rankings highlight scale FM vendors competing for mission-critical uptime.",
-            "summary": "Reported by Data Centre Magazine on Jun 17, 2026.",
-            "bullets": [
-              "Data Centre Magazine published a top-10 ranking of leading facilities management companies.",
-              "Hyperscale data center growth makes critical-environment FM a premier competitive battleground.",
-              "Attention lens: mission-critical SLAs reward FM tools built for zero-downtime telemetry."
-            ],
-            "source": "Data Centre Magazine · Jun 17, 2026",
-            "publisher": "Data Centre Magazine",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkNkLUhqMUFkT0k0R0Y4eEdxOXJ1SzAzZmlmSE1YZ2l6U2JGdl9rNzJENTZLc2dmRzZ6SXdESFd0c3JRWU1EV0hqZng5U2R0N0U5d085dzJoZW9mc0hjU0Yta2dRTTJUYzdQT1JsQjhiazBYZFpXNUZrNXNFX3l3UA?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "17ff13b002",
-            "region": "UK & EUROPE",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "UK & EUROPE",
-            "title": "Why Facilities Management Is Now a Strategic Priority for UK HR Leaders",
-            "insight": "UK HR leaders increasingly elevate FM to a strategic lever for workplace retention and experience.",
-            "summary": "Reported by hrnews.co.uk on Mar 31, 2026.",
-            "bullets": [
-              "HR News reports facilities management has become a strategic priority for UK HR leaders.",
-              "Hybrid-work competition ties office environment quality directly to talent retention and culture.",
-              "Tailwind lens: HR-FM alignment unlocks joint budgets for workplace booking and experience tech."
-            ],
-            "source": "hrnews.co.uk · Mar 31, 2026",
-            "publisher": "hrnews.co.uk",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE9CUHo2NkpDTHVGWVBlRzRPZ3pNTGFteGd3T2hrRk14blhJRUExSjFCSzdHTnpxRTF0NkJEQXI3YVB5TldtV25fLWstcmdGQkN4NW1TVEVXU1c3bHdjenRyQVppTzA2Skd1NERFa0lmamNLM1pmdEFJdzk4dldrWmVPQnk1c0RoRGM3SU1NNnQ1SzV6aTdXaQ?oc=5",
-            "analyzed": true
           }
         ]
       },
@@ -4140,22 +4140,22 @@ window.FM_DATA = {
         "title": "Field & Operator Pulse",
         "subtitle": "UK & Europe · tailwinds, headwinds & what operators are doing",
         "lead": {
-          "id": "12c33c5048",
+          "id": "17ff13b002",
           "region": "UK & EUROPE",
-          "signal": "HEADWIND",
+          "signal": "TAILWIND",
           "access": "open",
           "kicker": "UK & EUROPE",
-          "title": "Half of facilities management teams not confident in achieving compliance",
-          "insight": "50% of surveyed FM teams lack confidence in meeting compliance, exposing audit-tech demand.",
-          "summary": "Reported by Planning, Building & Construction Today on Mar 18, 2026.",
+          "title": "Why Facilities Management Is Now a Strategic Priority for UK HR Leaders",
+          "insight": "UK HR leaders increasingly elevate FM to a strategic lever for workplace retention and experience.",
+          "summary": "Reported by hrnews.co.uk on Mar 31, 2026.",
           "bullets": [
-            "A UK survey found half of facilities management teams are not confident in achieving compliance.",
-            "Complex building safety and statutory regs overwhelm manual spreadsheets and fragmented logs.",
-            "Headwind lens: compliance anxiety creates urgent buyer pull for automated audit-trail software."
+            "HR News reports facilities management has become a strategic priority for UK HR leaders.",
+            "Hybrid-work competition ties office environment quality directly to talent retention and culture.",
+            "Tailwind lens: HR-FM alignment unlocks joint budgets for workplace booking and experience tech."
           ],
-          "source": "Planning, Building & Construction Today · Mar 18, 2026",
-          "publisher": "Planning, Building & Construction Today",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnhXM2RoeGZFM0N5WXluTXozYVJnTGVpZmpFUC1YT183ZEduRlBPbXF4eHVxcElnUjdiaVlLMlVXTE5xYVIyQWdQS3ZfVVN0S09xZ3N4SUF2OWRMZUhCS1ludUp4SXFBenZtajZDOUNYTXR3aVV2MnJaSVRLeE45RGp4c2JEWk5JOU9BR2VYREpra2VhOVJsd19la0Exd2lXSGZqRVB2SGtsU3pXX2xKSFJTekpQMXRrSHRSQ1U0QQ?oc=5",
+          "source": "hrnews.co.uk · Mar 31, 2026",
+          "publisher": "hrnews.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdE9CUHo2NkpDTHVGWVBlRzRPZ3pNTGFteGd3T2hrRk14blhJRUExSjFCSzdHTnpxRTF0NkJEQXI3YVB5TldtV25fLWstcmdGQkN4NW1TVEVXU1c3bHdjenRyQVppTzA2Skd1NERFa0lmamNLM1pmdEFJdzk4dldrWmVPQnk1c0RoRGM3SU1NNnQ1SzV6aTdXaQ?oc=5",
           "analyzed": true
         },
         "twoSub": [],
@@ -4166,23 +4166,23 @@ window.FM_DATA = {
         "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
-          "id": "e3cab7214d",
+          "id": "003f51e0ef",
           "region": "UK & EUROPE",
-          "signal": "MONEY",
+          "signal": "ATTENTION",
           "access": "open",
           "kicker": "UK & EUROPE",
-          "title": "Compass Group UK & Ireland named as a supplier on Government Facilities Management and Security Services Framework",
-          "insight": "Compass UK&I wins spot on public-sector FM and security framework, unlocking UK gov bids.",
-          "summary": "Reported by Compass Group UK&I on Dec 3, 2026.",
+          "title": "Peterborough firm recognised as London’s Integrated Security and Facilities Management Provider of the Year",
+          "insight": "Signal via Peterborough Telegraph — click to inspect source & wire context.",
+          "summary": "Reported by Peterborough Telegraph on Dec 8, 2026.",
           "bullets": [
-            "Compass Group UK & Ireland secured supplier status on a UK government FM and security framework.",
-            "Framework placement streamlines public-sector procurement and signals bundled soft-FM/security demand.",
-            "Money lens: pre-vetted government framework slots convert into multi-year public contract pipeline."
+            "Region & Wire: UK & EUROPE via Peterborough Telegraph (Dec 8, 2026)",
+            "Source excerpt: Reported by Peterborough Telegraph on Dec 8, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
           ],
-          "source": "Compass Group UK&I · Dec 3, 2026",
-          "publisher": "Compass Group UK&I",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2FBV2pELWhDVGtsbVctMy1ZVGhxaTY1eV85c1IydkNHTEk0MFh6NUJVbTJOX1hVLXJZa2tzMzktdUx3Sy11SHlFeUt4VjVWeTBBMHNxS25KeFpoMmhaMzB3bFlzVDB4eHJMVzY0WWp5MmliT1p6ZzdSWjFDSURKVzJQT0R1SnJ5V0pXV01BeVRja09QOUhKcFJKOGR3YjlkM3VpQVFBVnNYVndCd2hBOG53ZmJPSktMWGN0TlNhdDdKdGtfNWpQOU1PREwway1Pa0R5VExodXcybm1CR0lfSlA1RHgwZw?oc=5",
-          "analyzed": true
+          "source": "Peterborough Telegraph · Dec 8, 2026",
+          "publisher": "Peterborough Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUTllUndNSnhmVFYwQ2RLWVluYzBFUE1XMXVZYXFQOExzOWNrbE9CakJYMW1UY3lMYzJrTzRXSy1hT1dhSjZoNENPaXhkb1hxbV9PcXhDMWd0bkxJU0lhcFM3S3pRY3V5aEI3WkhxMFBheVpsWW1DUVNxOEYwel8zc2hYY2tWT0xrN2lfSms1T3k0UXlJODV2ajRVUnFHbDZnaGU5bkJnR0syYU05XzdxRmRBYjcxSG9zcFdGMkl6YlUzZjFRaWk4cGJyRENYRkVuRG16alZnWXBJWTdIb2JoR01NVEdiU0Y1TzJWS3BKSG1TWVU?oc=5",
+          "analyzed": false
         },
         "thesis": [
           {
@@ -4208,80 +4208,80 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
             "signal": "TAILWIND",
             "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
           }
         ]
       }
@@ -4296,6 +4296,25 @@ window.FM_DATA = {
       "p1": {
         "leftHeader": "BRIEFINGS · INDIA",
         "whatsNews": [
+          {
+            "id": "383537d275",
+            "region": "INDIA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "INDIA",
+            "title": "ACE Facility Management Appoints Preeti Aggarwal as VP, Operations & Business Performance",
+            "insight": "ACE Facility Management hires Preeti Aggarwal as VP to tighten ops and performance.",
+            "summary": "Reported by Realty Plus Magazine on Nov 12, 2026.",
+            "bullets": [
+              "ACE Facility Management appointed Preeti Aggarwal as VP of Operations & Business Performance.",
+              "Pairing operations with business performance signals pressure on SLA metrics and margin control.",
+              "ACTION: Indian FM operators are adding senior performance leaders to professionalize delivery."
+            ],
+            "source": "Realty Plus Magazine · Nov 12, 2026",
+            "publisher": "Realty Plus Magazine",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ3VZb3I5XzNqS2h2cXFlTEltRGNKQUx4ZEdRMS1ycV8yNlppM21Fc2pDNHdvU01JN3B6WXpGc1dMMEh3X21kaVA3QXlrWUUwMmE4S3RGSWZaWF9vblA5cVpfV0ZMTkNZQkxjTkpuNEpJOVBOODRCdkFhNDZLVkp4dXZuZDZqMS1MZXV2clM2enRiYkJjdzBNWFpDd2lNbjVyS2t1VmQ0SWttS2pPTmsxengwUUtmS3RqLW5xQjJWWl9TNjY3aVpPTkxQOEpkcG56Mmg5Uw?oc=5",
+            "analyzed": true
+          },
           {
             "id": "9c6cfec4d2",
             "region": "INDIA",
@@ -4314,25 +4333,6 @@ window.FM_DATA = {
             "publisher": "Machine Maker",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTZIQlRMSmVsRVIyeFJYQnBRSm9tM1ZNNGpvZk9RZkFWX1FFdzZUZm1HVmxNM21BTlpJNm9TNS1mMnM1YVZqbVF4ZkpQbUFuY184OERyRXlrNWhVVVJhUXppZEhsT0wtUUVmeEdZWWdidi13MlhUODg4Ni1nM1pGMm5pZ3pLUXRHdWc5Sk1aSQ?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "b862dbef86",
-            "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "INDIA",
-            "title": "Sunday PropTech acquires 89-room hotel in Kolkata, enters eastern India",
-            "insight": "Signal via ET TravelWorld — click to inspect source & wire context.",
-            "summary": "Reported by ET TravelWorld on Nov 9, 2026.",
-            "bullets": [
-              "Region & Wire: INDIA via ET TravelWorld (Nov 9, 2026)",
-              "Source excerpt: Reported by ET TravelWorld on Nov 9, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "ET TravelWorld · Nov 9, 2026",
-            "publisher": "ET TravelWorld",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2tFQ0gxWUs2a05GUzN5elg2azRsNU9OT0ZNRFRhUF9zSE4xcTlDYjFsTExNbzMxTXd5OFRuNmdaM25qT2hzVFUwRW9yQkFwUnlhREprYUl1d3IzeHhvTHNUMUttR19GZkVwZ3ZIM2FGZk1ZbUtxUTM3d3AtOHhCR0ZKRTA0Ym41bkxCN25OQmhlcmFweHBpSm4yd3M2V05tTGpUUE80emkwa1dzM1hOS1lqQnp4YnZUNUMxbFd4NGY1eXVmSUZDbjB5UkJReG95c2p2VWlPUnjSAd4BQVVfeXFMT0FEMmFBNERWQmxzRGd1dHBQODdHRHJmVk51Sl9RZmwyVUY1dzdRRnVzVkEtZmlfOENRQ1N6Mm1NdjBhNTE4Sm8ycG1VdFNTNjJKbDgyMzJCeUFycmxYRFhaTUl1d1ppVlhWYW1GQmZxQTRuV0J4cnhGczlHeEZiZnFFUWxiNXZnNjlxZVhlZnRMaWRfd1ExMWhlLS03Y01yVzIwdTBlRmpsaEJxZkhiNk9kQVRIb2otdWtHQUdfQzJ2ck5lM2ZCR19iMHBXa241VjdqQVNfbTVFMzBzbGFB?oc=5",
-            "analyzed": false
           },
           {
             "id": "3d6810bdea",
@@ -4737,25 +4737,6 @@ window.FM_DATA = {
         },
         "twoSub": [
           {
-            "id": "5c85295f24",
-            "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "INDIA",
-            "title": "BW Facility Management Summit brings India’s FM leaders together",
-            "insight": "Signal via Exchange4Media — click to inspect source & wire context.",
-            "summary": "Reported by Exchange4Media on Jun 2, 2026.",
-            "bullets": [
-              "Region & Wire: INDIA via Exchange4Media (Jun 2, 2026)",
-              "Source excerpt: Reported by Exchange4Media on Jun 2, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "Exchange4Media · Jun 2, 2026",
-            "publisher": "Exchange4Media",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQi1zZzZRS19ScTBzUWExbVhqUnZ0RHJ3QjZwdFFMM2hXejRFbkViVHdITl9ITl9kaG9tS1JzWGw5Ym9mcG95akRHdHR3WjNNUFBZMFBhTm53clVMa1h5VDdGMHVSbWFOUEhzX1dKTTFCSDF1d0d1US03T3lwMmFVQ3lFSUtTd1dFUldaZERMRElkX1BhUEloek9qM1UxNUxUVndfWUdHaXl2N2RpTTNfWExTNlp2TGFOUTZsbTd6OXJfQVk?oc=5",
-            "analyzed": false
-          },
-          {
             "id": "8a99d31762",
             "region": "INDIA",
             "signal": "HEADWIND",
@@ -4772,6 +4753,25 @@ window.FM_DATA = {
             "source": "Telangana Today · Jun 11, 2026",
             "publisher": "Telangana Today",
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnQ0bUltd18xVm5nR1QyMjlOcFRzSGotSWFPdVd3T2xzNVhnME9ZNWtxVFdSVUVnODBMaUppTGx2UVVrN2dxNkl2MVRtUzd5M2gwRE90S2xPVTVtcjgyUUk5V2ZQWUVLWVRGajB3NEl5cEpfSEphLWw2cDNHZ2R3UTc5Z0dnX2dwNmJ5SG1kbkcxWGM?oc=5",
+            "analyzed": true
+          },
+          {
+            "id": "503f0632e6",
+            "region": "INDIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "INDIA",
+            "title": "How PropTech and data strategy are redefining India’s real estate advisory in 2026",
+            "insight": "Data-led proptech is shifting Indian CRE advisory from brokerage toward asset intelligence.",
+            "summary": "Reported by ET Realty on Apr 1, 2026.",
+            "bullets": [
+              "Industry commentary shows PropTech and data strategy transforming India's real estate advisory.",
+              "Institutional landlords increasingly expect analytics-backed portfolio and FM benchmarks.",
+              "TAILWIND: Data-literate CRE buyers create pull for connected FM and portfolio telemetry."
+            ],
+            "source": "ET Realty · Apr 1, 2026",
+            "publisher": "ET Realty",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMnRTSk1HZ2xLbTd2b3h4b21RZmJpTUx5X1JOVzBtSHEwTzh0b3djWFRGZDJnalBCTl84Wk5KRnRTMG1kR1NjUzAwdFA0UFJqSlFrVFhFc2tuMk1ONHhtUmdJazc2VEtmUEc0cElMSnJKamtsSHpzNE9URDlTM2Q0Z0t4RlNNdXhzVU56SlVDdzJTX3lKeWwweVpLZndsQTE1SzZNVDY5NWR2Z2ljS0dSSVYxclhiWjJuejU0SThDRzVGTW5FclQ5Y1lhMDVFNkd0VDVjWERRLUNCcF90MjRuZTQ3R3ZQMkpVQ19wRm5Za1RZaHU4UFo0T9IB_gFBVV95cUxPRVg0VC15cWtVMTNoZ0FFVzdnSDhKYlJtLXhnR2hKeFV1QTYtYnBMZGhlVzJfVkJHYjhDc2k2WFQ4aDZDWkd3SFZhTzZjM1o5cy15WjlOcVlGcjNLODhpbXd6QlZ2QTh6cTR5eXM1SzVuYThZSTJCSTNwSnJTNkpHdms3NGt3NHdQbGVNbk5IWDFIT0R0aFJDUDdUTXcydjJabE1XZXEzOGJFUTJPcUZKZzVKUXl3dDBOS3BmdmU2V3hZNGhhaW40aGM2bk1Ka3BMOElfNlExM2tESlhTRjhaZ1haS2xNWlZfUjQ4d2oxaWdwSllPSHBsYUU2cG1sUQ?oc=5",
             "analyzed": true
           }
         ],
@@ -4824,80 +4824,80 @@ window.FM_DATA = {
         ],
         "regions": [
           {
-            "id": "b258dd89ee",
+            "id": "f51d019d04",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "open",
             "kicker": "MIDDLE EAST",
-            "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
-            "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
-            "summary": "Reported by Dealroom on Dec 8, 2026.",
+            "title": "SOFAZ taps UAE infrastructure market for recurring investment income",
+            "insight": "Signal via Today.Az — click to inspect source & wire context.",
+            "summary": "Reported by Today.Az on Dec 8, 2026.",
             "bullets": [
-              "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
-              "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
-              "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+              "Region & Wire: MIDDLE EAST via Today.Az (Dec 8, 2026)",
+              "Source excerpt: Reported by Today.Az on Dec 8, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Dealroom · Dec 8, 2026",
-            "publisher": "Dealroom",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkRDSEVyYmsxZTd5Y3NoLXB4WTlSc3A1OHFadXBnMllJRUxrUnVCTDZCTHNGRE5kbDJyQVlsX1BPYXowaDFlZWVZUFVVUGhLbVM4eGhRN0QwcVVUcnNKMkhHSENIU0Y4WERnc0V6cFduTy1kMHZod1g4UUc2TjZENFJZdlptd1A0aTkxNXNwYTEyc0RMV2M1b1lKeWIxRnd0?oc=5",
-            "analyzed": true
+            "source": "Today.Az · Dec 8, 2026",
+            "publisher": "Today.Az",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcnNhQXlTV1hhTXIxOTFLaW9feEhIbE5hVUtBb1hYY1JIM1RPUHBKNlEtMWJWMzhvWktQdUNDLVNTc3RjSzJJNHpwVFcySUg3el9sQ1BjalpkUQ?oc=5",
+            "analyzed": false
           },
           {
-            "id": "b79181360f",
+            "id": "556d5b8f93",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "New research reveals what Australia’s best-run buildings do differently",
-            "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
-            "summary": "Reported by Build Australia on Dec 3, 2026.",
+            "title": "Role Calls: Appointments at Deputy, MYOB, Settle Easy, Optiscan, Blackbird, Airwallex, Data Zoo, Send Payments, and Felix",
+            "insight": "Signal via Startup Daily — click to inspect source & wire context.",
+            "summary": "Reported by Startup Daily on Dec 4, 2026.",
             "bullets": [
-              "New industry research examines operational traits of Australia's best-run buildings.",
-              "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
-              "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+              "Region & Wire: AUSTRALIA via Startup Daily (Dec 4, 2026)",
+              "Source excerpt: Reported by Startup Daily on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Build Australia · Dec 3, 2026",
-            "publisher": "Build Australia",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZXY0NNRTJkV0JDUEVHQ0drRUtHTGFVTEZPZ1B6VE1SZm5xRjJ3SlRVdkJDX0tjVVI3RER1T0RxaVlmNTYyVC1mblRzbHBRb3hqcWZWSTFBTTB1ZlN0RnFRc1E1S09NVXp2M05pY2JNZ1lDSEd2Q0N4OUdYOWZUTTB6R29UczczZzFYbWRiU1luejBQbEdfTVhmVWFWZ3k1NEpwc3VJQ1o1YzdfTlFKNGFsZlJyS0NKQXc?oc=5",
-            "analyzed": true
+            "source": "Startup Daily · Dec 4, 2026",
+            "publisher": "Startup Daily",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSG9OYVpBSTVqQUtvRGdOc3l3VzZZcVlFekFSWF9MZ2psYXFWNllDSDBGNDNpVFlfTW1lWHRwNXZqTjV4bGJWRkpCRHRfdGhHMjdadXpTUEdmTjdiNXh2TVQzdzk5NVQyUFh1NDkxZ3ZiUG5oTktaQTgxT0ZqU19zSlI5b2I3RFdWM3dmb1lQVVZtUTRVRllvWUVVckQyTGpnNmxuRUZKa2tFQVJYR3hYVlFIaDNrUjFxWVlCdy0xQTVBRkFqQ21XUTdjMjFIZUFxZmNpcXQyVWpMX0p4Zm8tbFMwRkpUQnlicUI0?oc=5",
+            "analyzed": false
           },
           {
-            "id": "f3b9adad9b",
+            "id": "04ace3d19d",
             "region": "SOUTH EAST ASIA",
-            "signal": "HEADWIND",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Asia Pacific hotel operators expect rate-led revenue growth in 2027, but profit confidence trails: JLL",
-            "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
-            "summary": "Reported by EdgeProp Singapore on Dec 1, 2026.",
-            "bullets": [
-              "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
-              "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
-              "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
-            ],
-            "source": "EdgeProp Singapore · Dec 1, 2026",
-            "publisher": "EdgeProp Singapore",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTWpQQjRBSEdReUFLWWJfNUc4b0ZHRG5XRDkxR1AxNDNnanJqWjFsQkhOZ2o0VUhhYXd1RkhqOUpKZ0xrelRlWkwwUTFkc3p1a2FsN0sxSWNuZHpGeTE3VGc4SjNaQm9PZzc2VzZCV2lXMjBYbllnbUwwcTNfdmlNVVdUSG1kYU0tUG4xMjAwQ3dtSm5BdHZsX283TDhnRmpPWTlzQ0NfWlFBNDdGeV94LUhEQkp6TGRkeWx6a3B4d1RMUndGN1k3OXgzVQ?oc=5",
-            "analyzed": true
-          },
-          {
-            "id": "a9f8895645",
-            "region": "NORTH AMERICA",
             "signal": "TAILWIND",
             "access": "open",
-            "kicker": "NORTH AMERICA",
-            "title": "CBRE projects the growth of AI as a net positive for the U.S. office market",
-            "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
-            "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Singapore to expand data centre capacity by at least one-third, pushes for green energy use",
+            "insight": "Signal via Singapore Economic Development Board (EDB) — click to inspect source & wire context.",
+            "summary": "Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
             "bullets": [
-              "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
-              "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
-              "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+              "Region & Wire: SOUTH EAST ASIA via Singapore Economic Development Board (EDB) (Dec 3, 2026)",
+              "Source excerpt: Reported by Singapore Economic Development Board (EDB) on Dec 3, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "FMLink · Dec 7, 2026",
-            "publisher": "FMLink",
-            "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/",
-            "analyzed": true
+            "source": "Singapore Economic Development Board (EDB) · Dec 3, 2026",
+            "publisher": "Singapore Economic Development Board (EDB)",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa1Zrc2pEbUUzZC0teXNQQ2diaGp5NU9KbU5wYmwxRHVZTWFramlrbjBxUmY1S2xQLUtnSmFXRWo5OWZDa1Z6c0RwSTd2OHpNLV95bWFqTWFwTS1pUlNwWGRlS1dMMDJ1Y3FXTS02UTF1LVI0VEFNd0dzalFxbzhmU3E0NWhGYU84Y0pONTZxSEdWa0pXcDNuMGcxMGR6cDRrY1A4c1NzWEt4cTBnWFRpSHA5c19ReGdrcEpJTXpwYlRDT3VUbHRyVlhsYw?oc=5",
+            "analyzed": false
+          },
+          {
+            "id": "bcd8dde74d",
+            "region": "NORTH AMERICA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "NORTH AMERICA",
+            "title": "40+ organizations partner with IWBI to improve IAQ testing",
+            "insight": "The International WELL Building Institute says the technology integration partnership will help…",
+            "summary": "The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+            "bullets": [
+              "Region & Wire: NORTH AMERICA via Facilities Dive (Dec 8, 2026)",
+              "Source excerpt: The International WELL Building Institute says the technology integration partnership will help organizations better understand indoor conditions and the full economic value of healthy building investments.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Facilities Dive · Dec 8, 2026",
+            "publisher": "Facilities Dive",
+            "url": "https://www.facilitiesdive.com/news/40-organizations-partner-with-iwbi-to-improve-iaq-testing/876703/",
+            "analyzed": false
           }
         ]
       }
