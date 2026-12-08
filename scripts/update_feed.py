@@ -301,12 +301,11 @@ def build_edition(label: str, pool: list[dict], by_region: dict[str, list[dict]]
                 "url": it["url"],
             })
     p4 = {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": to_card(hero_item, f"{hero_item['region']} · SPOTLIGHT"),
         "thesis": editorial["thesis"],
         "regions": reg_cards,
-        "drafts": editorial["drafts"],
     }
 
     return {"p1": p1, "p2": p2, "p3": p3, "p4": p4}

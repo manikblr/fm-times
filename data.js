@@ -290,7 +290,7 @@ window.FM_DATA = {
         ]
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "MIDDLE EAST · SPOTLIGHT",
@@ -349,18 +349,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -613,7 +601,7 @@ window.FM_DATA = {
         ]
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "NORTH AMERICA · SPOTLIGHT",
@@ -672,18 +660,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -936,7 +912,7 @@ window.FM_DATA = {
         ]
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "MIDDLE EAST · SPOTLIGHT",
@@ -995,18 +971,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -1259,7 +1223,7 @@ window.FM_DATA = {
         ]
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "AUSTRALIA · SPOTLIGHT",
@@ -1318,18 +1282,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -1582,7 +1534,7 @@ window.FM_DATA = {
         ]
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "SOUTH EAST ASIA · SPOTLIGHT",
@@ -1641,18 +1593,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -1846,7 +1786,7 @@ window.FM_DATA = {
         "grid3": []
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "UK & EUROPE · SPOTLIGHT",
@@ -1905,18 +1845,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }
@@ -2125,7 +2053,7 @@ window.FM_DATA = {
         "grid3": []
       },
       "p4": {
-        "title": "Regional Desks, Thesis & Brand",
+        "title": "Regional Desks & Thesis",
         "subtitle": "North America · Middle East (GCC) · Australia · South East Asia · UK & Europe · India",
         "hero": {
           "kicker": "INDIA · SPOTLIGHT",
@@ -2184,18 +2112,6 @@ window.FM_DATA = {
             "summary": "December 4, 2026 – The growth of artificial intelligence (AI) stands to change the mix of U.S. jobs, not necessarily eliminate a significant amount of them, according to a new...",
             "meta": "FMLink · Dec 7, 2026",
             "url": "https://www.fmlink.com/cbre-projects-the-growth-of-ai-as-a-net-positive-for-the-u-s-office-market/"
-          }
-        ],
-        "drafts": [
-          {
-            "channel": "LINKEDIN",
-            "angle": "Operator Take (Verified Wire Signals)",
-            "body": "Three real headlines from the global facilities wire this week tell the whole story of where FM is headed:\n\n1. Starbucks is remodeling 2,000 stores in FY27—multi-site physical ops scale is accelerating, not shrinking.\n2. AI cooling is actively reshaping data center construction economics, turning mechanical & HVAC reliability into boardroom strategy.\n3. Meanwhile, PropTech VC capital is clustering around ops automation and AI rollups—not prettier dashboards.\n\nThe pattern is clear: facilities maintenance is moving from back-office cost center to strategic physical infrastructure.\n\nFor operators running multi-site portfolios: which workflow is actually getting automated in your estate—and which ones are still stuck on phone calls and spreadsheets?"
-          },
-          {
-            "channel": "X / TWITTER",
-            "angle": "Vertical-AI Thesis (Verified Wire Signals)",
-            "body": "Look at where real capital is flowing in built-world AI right now:\n\n- EliseAI in talks at a $3.7B valuation\n- AI property rollup Dwelly raised $170M (EQT + General Catalyst)\n- PTC handing field-service work orders to AI while techs keep the wrench\n- GlobalFoundries launching an Advanced Facilities Control Centre in Singapore\n\nQuietly, physical-world operations is becoming one of the biggest vertical-AI categories on earth."
           }
         ]
       }

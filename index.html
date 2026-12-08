@@ -878,35 +878,10 @@
               `).join('')}
             </div>
           </div>
-
-          <div class="sec">
-            <h5>Personal Brand Desk — Ready-to-Post Drafts</h5>
-            <div class="desk">
-              ${p4.drafts.map((dr, idx) => `
-                <div class="draft">
-                  <div class="draft-head">
-                    <div class="k">${esc(dr.channel)} · ${esc(dr.angle)}</div>
-                    <button class="copy-btn" type="button" data-copy="${idx}">Copy</button>
-                  </div>
-                  <pre id="draft-${idx}">${esc(dr.body)}</pre>
-                </div>
-              `).join('')}
-            </div>
-          </div>
         </section>
       `;
 
       document.getElementById('app').innerHTML = html;
-
-      document.querySelectorAll('.copy-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const text = document.getElementById('draft-' + btn.dataset.copy).textContent;
-          navigator.clipboard.writeText(text).then(() => {
-            btn.textContent = 'Copied';
-            setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
-          });
-        });
-      });
     }
 
     function loadData(isRefresh) {
