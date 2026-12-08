@@ -27,7 +27,12 @@
     }
 
     a { color: inherit; text-decoration: none; }
-    a.t:hover { text-decoration: underline; color: #000; }
+    .story-link {
+      cursor: pointer;
+      color: inherit;
+      text-decoration: none;
+    }
+    .story-link:hover { text-decoration: underline; color: #000; }
 
     .wrap {
       max-width: 1260px;
@@ -78,7 +83,7 @@
       letter-spacing: 0.01em;
     }
 
-    /* Sticky Nav + Region Filter Strip */
+    /* Sticky Nav + Region Filter + Open-Only Toggle */
     .sticky-head {
       position: sticky;
       top: 0;
@@ -100,9 +105,7 @@
       border-bottom: 2px solid transparent;
       transition: border-color .15s;
     }
-    .nav a:hover, .nav a.active {
-      border-bottom-color: var(--accent);
-    }
+    .nav a:hover { border-bottom-color: var(--accent); }
 
     .filters {
       display: flex;
@@ -143,37 +146,133 @@
       opacity: 0.65;
       margin-left: 4px;
     }
+    .fsep {
+      width: 1px;
+      height: 16px;
+      background: var(--rule);
+      margin: 0 4px;
+    }
+    .open-toggle {
+      appearance: none;
+      background: transparent;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+      border-radius: 2px;
+      padding: 4px 10px;
+      font: 600 11.5px/1.1 'IBM Plex Sans', sans-serif;
+      cursor: pointer;
+    }
+    .open-toggle.active {
+      background: #166534;
+      color: #fff;
+      border-color: #166534;
+    }
 
-    .page {
-      margin-top: 24px;
-      scroll-margin-top: 94px;
+    /* Executive Pulse Strip (Money / Tailwinds / Headwinds / Action) */
+    .pulse {
+      margin-top: 18px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #f8f8f4;
+      font-family: 'IBM Plex Sans', sans-serif;
     }
-    .pnum {
-      font: 600 11px/1 'IBM Plex Mono', monospace;
-      letter-spacing: 0.16em;
+    .pulse .cell {
+      padding: 12px 16px;
+    }
+    .pulse .cell + .cell {
+      border-left: 1px solid var(--rule);
+    }
+    .pulse .plbl {
+      font: 700 10.5px/1.1 'IBM Plex Mono', monospace;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--muted);
+      margin-bottom: 5px;
     }
-    .meta {
-      margin-top: 6px;
-      font: 400 12px/1.4 'IBM Plex Sans', sans-serif;
-      color: var(--muted);
+    .pulse .plbl.money { color: #0d7680; }
+    .pulse .plbl.tailwind { color: #166534; }
+    .pulse .plbl.headwind { color: #a3182b; }
+    .pulse .plbl.action { color: #9a5200; }
+    .pulse p {
+      margin: 0;
+      font: 500 13px/1.42 'IBM Plex Sans', sans-serif;
+      color: #242421;
     }
-    .k {
-      font: 700 11px/1.2 'IBM Plex Sans', sans-serif;
+
+    /* Signal & Access Badges */
+    .tags {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    .sig {
+      display: inline-block;
+      font: 600 10px/1.2 'IBM Plex Mono', monospace;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 2px 5px;
+      border: 1px solid currentColor;
+    }
+    .sig-MONEY { color: #0d7680; }
+    .sig-TAILWIND { color: #166534; }
+    .sig-HEADWIND { color: #a3182b; }
+    .sig-ACTION { color: #9a5200; }
+    .sig-ATTENTION { color: #4b5563; }
+
+    .reg-tag {
+      font: 600 10.5px/1.2 'IBM Plex Sans', sans-serif;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 6px;
+    }
+    .acc {
+      display: inline-block;
+      margin-left: 6px;
+      font: 600 9.5px/1.1 'IBM Plex Mono', monospace;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 1px 5px;
+      vertical-align: middle;
+    }
+    .acc-open {
+      color: #166534;
+      background: #ecfdf5;
+      border: 1px solid #bbf7d0;
+    }
+    .acc-locked {
+      color: #991b1b;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
     }
 
+    .insight {
+      margin: 0;
+      font: 400 14.5px/1.42 'IBM Plex Sans', sans-serif;
+      color: #2d2d29;
+    }
+
+    .page {
+      margin-top: 24px;
+      scroll-margin-top: 96px;
+    }
+    .meta {
+      margin-top: 6px;
+      font: 400 11.5px/1.4 'IBM Plex Sans', sans-serif;
+      color: var(--muted);
+    }
+    .is-hidden { display: none !important; }
+
     /* ============================================================
-       PAGE ONE: WSJ BROADSHEET FRONT PAGE (.wsj.fp)
+       SECTION 1: WSJ BROADSHEET FRONT PAGE (.wsj.fp)
        ============================================================ */
     .wsj { font-family: 'Old Standard TT', Georgia, serif; }
     .fp .cols {
       display: grid;
-      grid-template-columns: .82fr 1.5fr 1.08fr;
+      grid-template-columns: .86fr 1.48fr 1.06fr;
       align-items: start;
     }
     .fp .col { padding: 0 22px; }
@@ -185,76 +284,54 @@
       margin: 0 0 8px;
       font: 700 15px/1.2 'Old Standard TT', serif;
     }
-    .wsj .sec {
+    .wsj .sec, .wsj .sec2 {
       font: 700 11px/1.2 'IBM Plex Sans', sans-serif;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
       border-bottom: 1px solid var(--ink);
       padding-bottom: 4px;
-      margin: 0 0 10px;
-    }
-    .wsj .sec2 {
-      font: 700 11px/1.2 'IBM Plex Sans', sans-serif;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      border-bottom: 1px solid var(--ink);
-      padding-bottom: 4px;
-      margin: 0 0 14px;
+      margin: 0 0 12px;
     }
     .wsj .wn .it {
       padding: 10px 0;
       border-bottom: 1px solid var(--rule);
-      font: 400 14.5px/1.45 'Source Serif 4', Georgia, serif;
-      color: #43433e;
     }
     .wsj .wn .it:last-child { border-bottom: 0; }
-    .wsj .wn .it b { color: var(--ink); font-weight: 700; }
+    .wsj .wn h4 {
+      margin: 0 0 4px;
+      font: 700 15.5px/1.24 'Old Standard TT', serif;
+    }
+    .wsj .wn .insight { font-size: 13.5px; }
 
-    .wsj .lead .k { text-align: center; color: var(--accent); margin-top: 4px; }
+    .wsj .lead .tags { justify-content: center; margin-top: 2px; }
     .wsj .lead h3 {
-      margin: 4px 0 14px;
+      margin: 6px 0 12px;
       text-align: center;
-      font: 700 clamp(28px, 3vw, 38px)/1.12 'Old Standard TT', serif;
+      font: 700 clamp(26px, 2.9vw, 37px)/1.12 'Old Standard TT', serif;
     }
-    .wsj .lead .statbar {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border-top: 1px solid var(--ink);
-      border-bottom: 1px solid var(--ink);
-      padding: 10px 0;
-      margin: 0 0 16px;
-      text-align: center;
-      font-family: 'IBM Plex Sans', sans-serif;
-    }
-    .wsj .lead .statbar div + div { border-left: 1px solid var(--rule); }
-    .wsj .lead .statbar .num { font: 700 19px/1.15 'IBM Plex Sans', sans-serif; color: var(--ink); }
-    .wsj .lead .statbar .lbl { font: 500 10.5px/1.3 'IBM Plex Sans', sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
-    .wsj .lead > p {
+    .wsj .lead .lead-ins {
       margin: 0 0 10px;
-      font: 400 17px/1.55 'Source Serif 4', Georgia, serif;
-      color: #33332f;
+      text-align: center;
+      font: 500 16px/1.45 'IBM Plex Sans', sans-serif;
+      color: #1f1f1c;
     }
+    .wsj .lead .meta { text-align: center; }
     .wsj .mlist {
       margin-top: 18px;
       border-top: 1px solid var(--rule);
     }
     .wsj .mlist .it, .wsj .rt .it {
-      padding: 14px 0;
+      padding: 13px 0;
       border-bottom: 1px solid var(--rule);
     }
     .wsj .mlist .it:last-child, .wsj .rt .it:last-child { border-bottom: 0; }
     .wsj .mlist h4, .wsj .rt h4 {
-      margin: 0 0 6px;
+      margin: 0 0 5px;
       font: 700 18px/1.22 'Old Standard TT', serif;
-    }
-    .wsj .mlist p, .wsj .rt p {
-      margin: 0;
-      font: 400 14.5px/1.48 'Source Serif 4', Georgia, serif;
-      color: #43433e;
     }
 
     /* ============================================================
-       PAGE TWO: FINANCIAL TIMES STYLE (.ft)
+       SECTION 2: FINANCIAL TIMES STYLE (.ft)
        ============================================================ */
     .ft { font-family: 'Source Serif 4', Georgia, serif; }
     .ft .hd {
@@ -264,18 +341,11 @@
       border-top: 3px solid var(--ink);
       border-bottom: 1px solid var(--ink);
       padding: 10px 0;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       flex-wrap: wrap;
     }
-    .ft .hd h2 {
-      margin: 0;
-      font: 700 30px/1.1 'Source Serif 4', serif;
-    }
-    .ft .hd .sub {
-      margin-left: auto;
-      font: 400 13px/1.3 'IBM Plex Sans', sans-serif;
-      color: var(--muted);
-    }
+    .ft .hd h2 { margin: 0; font: 700 28px/1.1 'Source Serif 4', serif; }
+    .ft .hd .sub { margin-left: auto; font: 400 13px/1.3 'IBM Plex Sans', sans-serif; color: var(--muted); }
     .ft .cols {
       display: grid;
       grid-template-columns: 1.45fr 1fr 1fr;
@@ -285,46 +355,25 @@
     .ft .col:first-child { padding-left: 0; }
     .ft .col:last-child { padding-right: 0; }
     .ft .col + .col { border-left: 1px solid var(--rule); }
-    .ft .k {
-      color: #0d7680;
-      text-transform: none;
-      letter-spacing: 0.01em;
-      font: 600 12px/1.2 'IBM Plex Sans', sans-serif;
-      margin-bottom: 6px;
-    }
-    .ft h3 {
-      margin: 0 0 10px;
-      font: 700 clamp(26px, 2.8vw, 36px)/1.12 'Source Serif 4', serif;
-    }
-    .ft h4 {
-      margin: 0 0 6px;
-      font: 700 19px/1.25 'Source Serif 4', serif;
-    }
-    .ft p {
-      margin: 0;
-      font: 400 15.5px/1.5 'Source Serif 4', serif;
-      color: #43433e;
-    }
-    .ft .it {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--rule);
-    }
+    .ft h3 { margin: 0 0 8px; font: 700 clamp(25px, 2.7vw, 34px)/1.14 'Source Serif 4', serif; }
+    .ft h4 { margin: 0 0 5px; font: 700 18px/1.25 'Source Serif 4', serif; }
+    .ft .it { padding: 12px 0; border-bottom: 1px solid var(--rule); }
     .ft .it:first-child { padding-top: 0; }
     .ft .it:last-child { border-bottom: 0; }
     .ft .rowg {
-      margin-top: 22px;
-      padding-top: 18px;
+      margin-top: 20px;
+      padding-top: 16px;
       border-top: 1px solid var(--rule);
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 20px;
     }
     .ft .rowg .card { border-top: 2px solid #0d7680; padding-top: 10px; }
-    .ft .rowg h4 { font-size: 16.5px; }
-    .ft .rowg p { font-size: 14px; }
+    .ft .rowg h4 { font-size: 16px; }
+    .ft .rowg .insight { font-size: 13.5px; }
 
     /* ============================================================
-       PAGE THREE: CNN BREAKING / CHATTER STYLE (.cnn)
+       SECTION 3: CNN STYLE (.cnn)
        ============================================================ */
     .cnn { font-family: 'IBM Plex Sans', sans-serif; }
     .cnn .band {
@@ -335,96 +384,23 @@
       align-items: baseline;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
-    .cnn .band .pnum { color: #ffd0d0; }
-    .cnn .band h2 {
-      margin: 0;
-      font: 800 25px/1.05 'IBM Plex Sans', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: -0.01em;
-    }
-    .cnn .band .s {
-      margin-left: auto;
-      font: 400 13px/1.2 'IBM Plex Sans', sans-serif;
-      color: #ffd0d0;
-    }
-    .cnn .cols {
-      display: grid;
-      grid-template-columns: 1.7fr 1fr;
-      gap: 28px;
-      align-items: start;
-    }
-    .cnn .k { color: #cc0000; }
-    .cnn .lead h3 {
-      margin: 0 0 10px;
-      font: 800 clamp(28px, 3.3vw, 44px)/1.06 'IBM Plex Sans', sans-serif;
-      letter-spacing: -0.02em;
-    }
-    .cnn .lead > p {
-      margin: 0;
-      font: 400 16px/1.5 'IBM Plex Sans', sans-serif;
-      color: #3b3b38;
-    }
-    .cnn .twosub {
-      margin-top: 20px;
-      padding-top: 18px;
-      border-top: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-    }
-    .cnn .twosub h4 {
-      margin: 0 0 6px;
-      font: 700 17px/1.25 'IBM Plex Sans', sans-serif;
-    }
-    .cnn .twosub p {
-      margin: 0;
-      font: 400 14px/1.45 'IBM Plex Sans', sans-serif;
-      color: #3b3b38;
-    }
-    .cnn .side h5 {
-      margin: 0 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 3px solid #cc0000;
-      font: 800 13px/1.2 'IBM Plex Sans', sans-serif;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-    .cnn .side .it {
-      padding: 11px 0;
-      border-bottom: 1px solid var(--rule);
-    }
+    .cnn .band h2 { margin: 0; font: 800 24px/1.05 'IBM Plex Sans', sans-serif; text-transform: uppercase; letter-spacing: -0.01em; }
+    .cnn .band .s { margin-left: auto; font: 400 13px/1.2 'IBM Plex Sans', sans-serif; color: #ffd0d0; }
+    .cnn .cols { display: grid; grid-template-columns: 1.7fr 1fr; gap: 28px; align-items: start; }
+    .cnn .lead h3 { margin: 0 0 8px; font: 800 clamp(26px, 3vw, 40px)/1.08 'IBM Plex Sans', sans-serif; letter-spacing: -0.02em; }
+    .cnn .twosub { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .cnn .twosub h4 { margin: 0 0 5px; font: 700 16.5px/1.25 'IBM Plex Sans', sans-serif; }
+    .cnn .side h5 { margin: 0 0 10px; padding-bottom: 6px; border-bottom: 3px solid #cc0000; font: 800 12.5px/1.2 'IBM Plex Sans', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; }
+    .cnn .side .it { padding: 10px 0; border-bottom: 1px solid var(--rule); }
     .cnn .side .it:last-child { border-bottom: 0; }
-    .cnn .side h4 {
-      margin: 0 0 4px;
-      font: 700 15.5px/1.28 'IBM Plex Sans', sans-serif;
-    }
-    .cnn .side p {
-      margin: 0;
-      font: 400 13.5px/1.42 'IBM Plex Sans', sans-serif;
-      color: #3b3b38;
-    }
-    .cnn .grid3 {
-      margin-top: 24px;
-      padding-top: 18px;
-      border-top: 4px solid #cc0000;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-    .cnn .grid3 h4 {
-      margin: 0 0 6px;
-      font: 700 16px/1.25 'IBM Plex Sans', sans-serif;
-    }
-    .cnn .grid3 p {
-      margin: 0;
-      font: 400 14px/1.45 'IBM Plex Sans', sans-serif;
-      color: #3b3b38;
-    }
+    .cnn .side h4 { margin: 0 0 4px; font: 700 15px/1.26 'IBM Plex Sans', sans-serif; }
+    .cnn .grid3 { margin-top: 22px; padding-top: 16px; border-top: 4px solid #cc0000; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .cnn .grid3 h4 { margin: 0 0 5px; font: 700 15.5px/1.25 'IBM Plex Sans', sans-serif; }
 
     /* ============================================================
-       PAGE FOUR: AL JAZEERA FEATURE & THESIS STYLE (.aj)
+       SECTION 4: AL JAZEERA STYLE (.aj)
        ============================================================ */
     .aj { font-family: 'IBM Plex Sans', sans-serif; }
     .aj .band {
@@ -436,162 +412,155 @@
       align-items: baseline;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
-    .aj .band .pnum { color: #fa9000; }
-    .aj .band h2 {
-      margin: 0;
-      font: 700 25px/1.1 'IBM Plex Sans', sans-serif;
-    }
-    .aj .band .s {
-      margin-left: auto;
-      font: 400 13px/1.2 'IBM Plex Sans', sans-serif;
-      color: #b9c4d2;
-    }
-    .aj .top2 {
-      display: grid;
-      grid-template-columns: 1.9fr 1fr;
-      gap: 28px;
-      align-items: stretch;
-    }
+    .aj .band h2 { margin: 0; font: 700 24px/1.1 'IBM Plex Sans', sans-serif; }
+    .aj .band .s { margin-left: auto; font: 400 13px/1.2 'IBM Plex Sans', sans-serif; color: #b9c4d2; }
+    .aj .top2 { display: grid; grid-template-columns: 1.85fr 1fr; gap: 28px; align-items: stretch; }
     .aj .hero {
       background: #0f1d2e;
       color: #fff;
-      padding: 28px 34px 30px;
+      padding: 26px 32px;
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
-    .aj .hero .k { color: #fa9000; }
-    .aj .hero h3 {
-      margin: 0 0 12px;
-      font: 700 clamp(28px, 3.4vw, 44px)/1.12 'IBM Plex Sans', sans-serif;
-    }
-    .aj .hero a.t:hover { color: #fa9000; text-decoration: none; }
-    .aj .hero p {
-      margin: 0;
-      max-width: 640px;
-      font: 400 16px/1.52 'IBM Plex Sans', sans-serif;
-      color: #d6dde6;
-    }
-    .aj .hero .meta { color: #9fb0c4; margin-top: 14px; }
-
-    .aj .tn h5 {
-      margin: 0 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 3px solid #fa9000;
-      font: 700 14px/1.2 'IBM Plex Sans', sans-serif;
-    }
-    .aj .tn .it {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--rule);
-    }
+    .aj .hero .sig { color: #fa9000; border-color: #fa9000; }
+    .aj .hero .reg-tag { color: #b9c4d2; }
+    .aj .hero h3 { margin: 4px 0 10px; font: 700 clamp(26px, 3.2vw, 40px)/1.12 'IBM Plex Sans', sans-serif; }
+    .aj .hero .story-link:hover { color: #fa9000; text-decoration: none; }
+    .aj .hero .insight { color: #e2e8f0; font-size: 16px; max-width: 640px; }
+    .aj .hero .meta { color: #9fb0c4; margin-top: 12px; }
+    .aj .tn h5 { margin: 0 0 10px; padding-bottom: 6px; border-bottom: 3px solid #fa9000; font: 700 14px/1.2 'IBM Plex Sans', sans-serif; }
+    .aj .tn .it { padding: 10px 0; border-bottom: 1px solid var(--rule); }
     .aj .tn .it:last-child { border-bottom: 0; }
-    .aj .tn .k { color: #c26a00; margin-bottom: 3px; font-size: 10.5px; }
-    .aj .tn h4 {
-      margin: 0 0 3px;
-      font: 700 15px/1.28 'IBM Plex Sans', sans-serif;
-    }
-    .aj .tn p {
-      margin: 0;
-      font: 400 13.5px/1.4 'IBM Plex Sans', sans-serif;
-      color: #3b3f45;
-    }
+    .aj .tn .k { color: #c26a00; font: 700 10.5px/1.2 'IBM Plex Mono', monospace; margin-bottom: 3px; }
+    .aj .tn h4 { margin: 0 0 3px; font: 700 14.5px/1.28 'IBM Plex Sans', sans-serif; }
+    .aj .tn p { margin: 0; font: 400 13.5px/1.4 'IBM Plex Sans', sans-serif; color: #3b3f45; }
+    .aj .sec { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--ink); }
+    .aj .sec h5 { margin: 0 0 14px; display: flex; align-items: center; gap: 10px; font: 700 17px/1.2 'IBM Plex Sans', sans-serif; }
+    .aj .sec h5::before { content: ""; display: inline-block; width: 6px; height: 18px; background: #fa9000; }
+    .aj .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .aj .g4 .card { border-top: 3px solid #0f1d2e; padding-top: 10px; }
+    .aj .g4 h4 { margin: 0 0 5px; font: 700 15.5px/1.25 'IBM Plex Sans', sans-serif; }
 
-    .aj .sec {
-      margin-top: 30px;
-      padding-top: 14px;
-      border-top: 1px solid var(--ink);
+    /* Insight Reader Drawer (Slide-Over on Headline Click) */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(20, 20, 20, 0.48);
+      display: none;
+      justify-content: flex-end;
     }
-    .aj .sec h5 {
-      margin: 0 0 16px;
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: min(560px, 100vw);
+      height: 100vh;
+      overflow-y: auto;
+      background: var(--paper);
+      border-left: 2px solid var(--ink);
+      padding: 26px 30px 40px;
+      font-family: 'IBM Plex Sans', sans-serif;
       display: flex;
-      align-items: center;
-      gap: 10px;
-      font: 700 18px/1.2 'IBM Plex Sans', sans-serif;
+      flex-direction: column;
+      gap: 16px;
     }
-    .aj .sec h5::before {
-      content: "";
-      display: inline-block;
-      width: 6px;
-      height: 20px;
-      background: #fa9000;
-    }
-    .aj .g4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-    .aj .g4 .card {
-      border-top: 3px solid #0f1d2e;
-      padding-top: 12px;
-    }
-    .aj .g4 .k { color: #c26a00; }
-    .aj .g4 h4 {
-      margin: 0 0 6px;
-      font: 700 16px/1.25 'IBM Plex Sans', sans-serif;
-    }
-    .aj .g4 p {
-      margin: 0;
-      font: 400 14px/1.45 'IBM Plex Sans', sans-serif;
-      color: #3b3f45;
-    }
-
-    .aj .desk {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-    }
-    .aj .draft {
-      border-top: 3px solid #0f1d2e;
-      padding-top: 12px;
-    }
-    .aj .draft-head {
+    .drawer-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 10px;
     }
-    .aj .draft-head .k { color: #c26a00; margin: 0; }
-    .copy-btn {
+    .drawer-close {
       appearance: none;
       background: transparent;
       border: 1px solid var(--ink);
-      border-radius: 3px;
-      padding: 2px 9px;
-      font: 600 11px/1.3 'IBM Plex Sans', sans-serif;
+      border-radius: 2px;
+      padding: 3px 10px;
+      font: 600 12px/1.2 'IBM Plex Sans', sans-serif;
       cursor: pointer;
     }
-    .copy-btn:hover { background: #0f1d2e; color: #fff; border-color: #0f1d2e; }
-    .aj .draft pre {
+    .drawer-close:hover { background: var(--ink); color: #fff; }
+    .drawer h3 {
       margin: 0;
-      white-space: pre-wrap;
-      font: 400 14px/1.55 'IBM Plex Sans', sans-serif;
-      color: #24292f;
-      background: #f6f6f2;
-      border-left: 3px solid #fa9000;
+      font: 700 24px/1.2 'Source Serif 4', Georgia, serif;
+      color: var(--ink);
+    }
+    .drawer-insight-box {
+      background: #f5f5ef;
+      border-left: 4px solid var(--ink);
       padding: 14px 16px;
+    }
+    .drawer-insight-box .dlbl {
+      font: 700 10.5px/1 'IBM Plex Mono', monospace;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .drawer-insight-box p {
+      margin: 0;
+      font: 600 16px/1.45 'IBM Plex Sans', sans-serif;
+      color: var(--ink);
+    }
+    .drawer-bullets h4 {
+      margin: 0 0 8px;
+      font: 700 11.5px/1 'IBM Plex Mono', monospace;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .drawer-bullets ul {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .drawer-bullets li {
+      font: 400 14.5px/1.5 'IBM Plex Sans', sans-serif;
+      color: #2b2b27;
+    }
+    .drawer-cta {
+      margin-top: 6px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .read-btn {
+      display: inline-block;
+      text-align: center;
+      background: var(--ink);
+      color: #fff;
+      padding: 11px 16px;
+      font: 700 13.5px/1.2 'IBM Plex Sans', sans-serif;
+      border-radius: 2px;
+    }
+    .read-btn:hover { background: #000; }
+    .drawer-note {
+      font: 400 12px/1.4 'IBM Plex Sans', sans-serif;
+      color: var(--muted);
     }
 
     footer {
-      margin-top: 64px;
+      margin-top: 56px;
       border-top: 2px solid var(--ink);
       padding-top: 12px;
       font: 400 12px/1.5 'IBM Plex Sans', sans-serif;
       color: var(--muted);
     }
 
-    /* Responsive Breakpoints */
     @media (max-width: 960px) {
       .wrap { padding: 0 18px 56px; }
-      .fp .cols, .ft .cols, .cnn .cols, .aj .top2, .aj .desk {
-        grid-template-columns: 1fr;
-      }
-      .fp .col, .ft .col {
-        padding: 16px 0;
-        border-left: 0 !important;
-        border-top: 1px solid var(--rule);
-      }
+      .pulse { grid-template-columns: 1fr 1fr; }
+      .pulse .cell:nth-child(3) { border-left: 0; }
+      .pulse .cell:nth-child(3), .pulse .cell:nth-child(4) { border-top: 1px solid var(--rule); }
+      .fp .cols, .ft .cols, .cnn .cols, .aj .top2 { grid-template-columns: 1fr; }
+      .fp .col, .ft .col { padding: 14px 0; border-left: 0 !important; border-top: 1px solid var(--rule); }
       .fp .col:first-child, .ft .col:first-child { border-top: 0; padding-top: 0; }
       .wsj .lead { order: -1; border-top: 0 !important; padding-top: 0 !important; }
       .cnn .twosub { grid-template-columns: 1fr; }
@@ -599,12 +568,12 @@
     }
     @media (max-width: 560px) {
       .top .loc { display: none; }
+      .pulse { grid-template-columns: 1fr; }
+      .pulse .cell + .cell { border-left: 0; border-top: 1px solid var(--rule); }
       .nav { flex-wrap: nowrap; justify-content: space-between; gap: 6px; font-size: 12.5px; }
       .filters .flbl { display: none; }
       .cnn .grid3, .aj .g4, .ft .rowg { grid-template-columns: 1fr; }
-      .wsj .lead .statbar { grid-template-columns: 1fr; gap: 10px; }
-      .wsj .lead .statbar div + div { border-left: 0; border-top: 1px solid var(--rule); padding-top: 8px; }
-      .aj .hero { padding: 22px 20px; }
+      .aj .hero { padding: 20px; }
     }
   </style>
 </head>
@@ -623,9 +592,9 @@
     <div class="sticky-head">
       <nav class="nav" aria-label="Sections">
         <a href="#p1">Front Page</a>
-        <a href="#p2">AI &amp; Startups</a>
+        <a href="#p2">AI &amp; Capital</a>
         <a href="#p3">Field Pulse</a>
-        <a href="#p4">Global &amp; Thesis</a>
+        <a href="#p4">Regions &amp; Thesis</a>
       </nav>
       <div class="filters" id="filters" role="tablist" aria-label="Region Filter"></div>
     </div>
@@ -635,8 +604,34 @@
     <footer id="foot"></footer>
   </div>
 
+  <!-- Executive Insight Reader Drawer -->
+  <div class="drawer-backdrop" id="drawer-bg" aria-hidden="true">
+    <aside class="drawer" role="dialog" aria-modal="true" aria-label="Executive Insight">
+      <div class="drawer-top">
+        <div class="tags" id="dr-tags" style="margin:0"></div>
+        <button class="drawer-close" id="dr-close" type="button">Close (Esc)</button>
+      </div>
+      <h3 id="dr-title"></h3>
+      <div class="meta" id="dr-meta" style="margin-top:-8px"></div>
+      <div class="drawer-insight-box">
+        <div class="dlbl">Executive Insight</div>
+        <p id="dr-insight"></p>
+      </div>
+      <div class="drawer-bullets">
+        <h4>Why It Matters</h4>
+        <ul id="dr-bullets"></ul>
+      </div>
+      <div class="drawer-cta">
+        <a class="read-btn" id="dr-link" href="#" target="_blank" rel="noopener noreferrer">Read Original Article ↗</a>
+        <div class="drawer-note" id="dr-note"></div>
+      </div>
+    </aside>
+  </div>
+
   <script>
     let activeRegion = localStorage.getItem('fm_times_region') || 'all';
+    let openOnly = localStorage.getItem('fm_times_open_only') === '1';
+    let storyRegistry = {};
 
     function esc(s) {
       return String(s || '')
@@ -646,10 +641,67 @@
         .replace(/"/g, '&quot;');
     }
 
-    function link(title, url) {
-      if (!url) return esc(title);
-      return `<a class="t" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`;
+    function regStory(it) {
+      const id = it.id || ('s_' + Math.random().toString(36).slice(2, 9));
+      storyRegistry[id] = it;
+      return id;
     }
+
+    function accessBadge(acc) {
+      const isLocked = acc === 'locked';
+      return `<span class="acc ${isLocked ? 'acc-locked' : 'acc-open'}">${isLocked ? 'LOCKED' : 'OPEN'}</span>`;
+    }
+
+    function tagsRow(it, showRegion = true) {
+      const sig = it.signal || 'ATTENTION';
+      return `<div class="tags"><span class="sig sig-${esc(sig)}">${esc(sig)}</span>${showRegion ? `<span class="reg-tag">${esc(it.region || it.kicker || '')}</span>` : ''}</div>`;
+    }
+
+    function storyAnchor(it) {
+      const id = regStory(it);
+      return `<a class="story-link" href="#story-${esc(id)}" data-story="${esc(id)}">${esc(it.title)}</a>`;
+    }
+
+    function hideCls(it) {
+      return (openOnly && it.access === 'locked') ? ' is-hidden' : '';
+    }
+
+    function openDrawer(id) {
+      const it = storyRegistry[id];
+      if (!it) return;
+      const isLocked = it.access === 'locked';
+      document.getElementById('dr-tags').innerHTML =
+        `<span class="sig sig-${esc(it.signal || 'ATTENTION')}">${esc(it.signal || 'ATTENTION')}</span>` +
+        `<span class="reg-tag">${esc(it.region || '')}</span>` +
+        accessBadge(it.access);
+      document.getElementById('dr-title').textContent = it.title || '';
+      document.getElementById('dr-meta').textContent = it.source || '';
+      document.getElementById('dr-insight').textContent = it.insight || it.summary || '';
+      document.getElementById('dr-bullets').innerHTML = (it.bullets || []).map(b => `<li>${esc(b)}</li>`).join('');
+      const a = document.getElementById('dr-link');
+      a.href = it.url || '#';
+      a.textContent = isLocked ? 'Open Source (Paywall / Registration) ↗' : 'Read Full Article (Open Access) ↗';
+      document.getElementById('dr-note').textContent = isLocked
+        ? 'This publisher typically requires a login or subscription. You already have the core takeaway above.'
+        : 'Verified direct link to the original publisher.';
+      const bg = document.getElementById('drawer-bg');
+      bg.classList.add('open');
+      bg.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeDrawer() {
+      const bg = document.getElementById('drawer-bg');
+      bg.classList.remove('open');
+      bg.setAttribute('aria-hidden', 'true');
+    }
+
+    document.getElementById('dr-close').addEventListener('click', closeDrawer);
+    document.getElementById('drawer-bg').addEventListener('click', (e) => {
+      if (e.target.id === 'drawer-bg') closeDrawer();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeDrawer();
+    });
 
     function renderFilters(D) {
       const bar = document.getElementById('filters');
@@ -657,11 +709,15 @@
       if (!list.length) { bar.innerHTML = ''; return; }
       if (!D.editions || !D.editions[activeRegion]) activeRegion = 'all';
 
-      bar.innerHTML = `<span class="flbl">Region:</span>` + list.map(f => `
-        <button type="button" class="fbtn ${f.id === activeRegion ? 'active' : ''}" data-region="${esc(f.id)}">
-          ${esc(f.label)}<span class="cnt">${esc(f.count)}</span>
-        </button>
-      `).join('');
+      bar.innerHTML =
+        `<span class="flbl">Region:</span>` +
+        list.map(f => `
+          <button type="button" class="fbtn ${f.id === activeRegion ? 'active' : ''}" data-region="${esc(f.id)}">
+            ${esc(f.label)}<span class="cnt">${esc(openOnly ? (f.openCount ?? f.count) : f.count)}</span>
+          </button>
+        `).join('') +
+        `<span class="fsep"></span>` +
+        `<button type="button" class="open-toggle ${openOnly ? 'active' : ''}" id="open-only-btn">${openOnly ? 'Open Only ✓' : 'Hide Locked'}</button>`;
 
       bar.querySelectorAll('.fbtn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -670,9 +726,16 @@
           render(D);
         });
       });
+
+      document.getElementById('open-only-btn').addEventListener('click', () => {
+        openOnly = !openOnly;
+        localStorage.setItem('fm_times_open_only', openOnly ? '1' : '0');
+        render(D);
+      });
     }
 
     function render(D) {
+      storyRegistry = {};
       document.title = D.masthead || 'The FM Times';
       document.getElementById('mast').textContent = D.masthead || 'The FM Times';
       document.getElementById('day').textContent = D.day || '';
@@ -683,49 +746,64 @@
       renderFilters(D);
 
       const ed = (D.editions && D.editions[activeRegion]) ? D.editions[activeRegion] : D;
+      const pulse = ed.pulse || {};
       const p1 = ed.p1;
       const p2 = ed.p2;
       const p3 = ed.p3;
       const p4 = ed.p4;
 
       const html = `
-        <!-- PAGE ONE: WSJ STYLE (No redundant PAGE ONE / Front Page header) -->
+        <!-- EXECUTIVE PULSE STRIP -->
+        <section class="pulse" aria-label="Executive Pulse">
+          <div class="cell">
+            <div class="plbl money">Where Money Is Going</div>
+            <p>${esc(pulse.money)}</p>
+          </div>
+          <div class="cell">
+            <div class="plbl tailwind">Tailwinds</div>
+            <p>${esc(pulse.tailwinds)}</p>
+          </div>
+          <div class="cell">
+            <div class="plbl headwind">Headwinds</div>
+            <p>${esc(pulse.headwinds)}</p>
+          </div>
+          <div class="cell">
+            <div class="plbl action">What People Are Doing</div>
+            <p>${esc(pulse.action)}</p>
+          </div>
+        </section>
+
+        <!-- FRONT PAGE (WSJ STYLE) -->
         <section id="p1" class="page wsj fp">
           <div class="cols">
             <div class="col wn">
-              <h5>What’s News</h5>
+              <h5>What’s Moving</h5>
               <div class="sec">${esc(p1.leftHeader)}</div>
               ${p1.whatsNews.map(it => `
-                <div class="it">
-                  <b>${link(it.title, it.url)}.</b> ${esc(it.summary)}
-                  <div class="meta">${esc(it.source)}</div>
+                <div class="it${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
 
             <div class="col lead">
               <div class="sec2">${esc(p1.centerHeader)}</div>
-              <div class="k">${esc(p1.lead.kicker)}</div>
-              <h3>${link(p1.lead.title, p1.lead.url)}</h3>
-              ${p1.lead.stats ? `
-                <div class="statbar">
-                  ${p1.lead.stats.map(st => `
-                    <div>
-                      <div class="num">${esc(st.value)}</div>
-                      <div class="lbl">${esc(st.label)}</div>
-                    </div>
-                  `).join('')}
-                </div>
-              ` : ''}
-              <p>${esc(p1.lead.summary)}</p>
-              <div class="meta">${esc(p1.lead.source)}</div>
+              <div class="${hideCls(p1.lead).trim()}">
+                ${tagsRow(p1.lead)}
+                <h3>${storyAnchor(p1.lead)}</h3>
+                <p class="lead-ins">${esc(p1.lead.insight)}</p>
+                <div class="meta">${esc(p1.lead.source)}${accessBadge(p1.lead.access)}</div>
+              </div>
               <div class="mlist">
                 ${p1.centerList.map(it => `
-                  <div class="it">
-                    <div class="k">${esc(it.kicker)}</div>
-                    <h4>${link(it.title, it.url)}</h4>
-                    <p>${esc(it.summary)}</p>
-                    <div class="meta">${esc(it.source)}</div>
+                  <div class="it${hideCls(it)}">
+                    ${tagsRow(it)}
+                    <h4>${storyAnchor(it)}</h4>
+                    <p class="insight">${esc(it.insight)}</p>
+                    <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                   </div>
                 `).join('')}
               </div>
@@ -734,63 +812,64 @@
             <div class="col rt">
               <div class="sec2">${esc(p1.rightHeader)}</div>
               ${p1.rightList.map(it => `
-                <div class="it">
-                  <div class="k">${esc(it.kicker)}</div>
-                  <h4>${link(it.title, it.url)}</h4>
-                  <p>${esc(it.summary)}</p>
-                  <div class="meta">${esc(it.source)}</div>
+                <div class="it${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
           </div>
         </section>
 
-        <!-- PAGE TWO: FINANCIAL TIMES STYLE -->
+        <!-- AI, CAPITAL & STARTUPS (FT STYLE) -->
         <section id="p2" class="page ft">
           <div class="hd">
             <h2>${esc(p2.title)}</h2>
             <span class="sub">${esc(p2.subtitle)}</span>
           </div>
           <div class="cols">
-            <div class="col">
-              <div class="k">${esc(p2.lead.kicker)}</div>
-              <h3>${link(p2.lead.title, p2.lead.url)}</h3>
-              <p>${esc(p2.lead.summary)}</p>
-              <div class="meta">${esc(p2.lead.source)}</div>
+            <div class="col${hideCls(p2.lead)}">
+              ${tagsRow(p2.lead)}
+              <h3>${storyAnchor(p2.lead)}</h3>
+              <p class="insight">${esc(p2.lead.insight)}</p>
+              <div class="meta">${esc(p2.lead.source)}${accessBadge(p2.lead.access)}</div>
             </div>
             <div class="col">
               ${p2.col2.map(it => `
-                <div class="it">
-                  <div class="k">${esc(it.kicker)}</div>
-                  <h4>${link(it.title, it.url)}</h4>
-                  <p>${esc(it.summary)}</p>
-                  <div class="meta">${esc(it.source)}</div>
+                <div class="it${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
             <div class="col">
               ${p2.col3.map(it => `
-                <div class="it">
-                  <div class="k">${esc(it.kicker)}</div>
-                  <h4>${link(it.title, it.url)}</h4>
-                  <p>${esc(it.summary)}</p>
-                  <div class="meta">${esc(it.source)}</div>
+                <div class="it${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
           </div>
           <div class="rowg">
-            ${p2.ycWatch.map(st => `
-              <div class="card">
-                <div class="k">${esc(st.batch)}</div>
-                <h4>${link(st.name, st.url)}</h4>
-                <p>${esc(st.summary)}</p>
+            ${p2.ycWatch.map(it => `
+              <div class="card${hideCls(it)}">
+                ${tagsRow(it)}
+                <h4>${storyAnchor(it)}</h4>
+                <p class="insight">${esc(it.insight)}</p>
+                <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
               </div>
             `).join('')}
           </div>
         </section>
 
-        <!-- PAGE THREE: CNN STYLE -->
+        <!-- FIELD & OPERATOR PULSE (CNN STYLE) -->
         <section id="p3" class="page cnn">
           <div class="band">
             <h2>${esc(p3.title)}</h2>
@@ -798,57 +877,59 @@
           </div>
           <div class="cols">
             <div class="lead">
-              <div class="k">${esc(p3.lead.kicker)}</div>
-              <h3>${link(p3.lead.title, p3.lead.url)}</h3>
-              <p>${esc(p3.lead.summary)}</p>
-              <div class="meta">${esc(p3.lead.source)}</div>
+              <div class="${hideCls(p3.lead).trim()}">
+                ${tagsRow(p3.lead)}
+                <h3>${storyAnchor(p3.lead)}</h3>
+                <p class="insight">${esc(p3.lead.insight)}</p>
+                <div class="meta">${esc(p3.lead.source)}${accessBadge(p3.lead.access)}</div>
+              </div>
               <div class="twosub">
                 ${p3.twoSub.map(it => `
-                  <div>
-                    <div class="k">${esc(it.kicker)}</div>
-                    <h4>${link(it.title, it.url)}</h4>
-                    <p>${esc(it.summary)}</p>
-                    <div class="meta">${esc(it.source)}</div>
+                  <div class="${hideCls(it).trim()}">
+                    ${tagsRow(it)}
+                    <h4>${storyAnchor(it)}</h4>
+                    <p class="insight">${esc(it.insight)}</p>
+                    <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                   </div>
                 `).join('')}
               </div>
             </div>
             <div class="side">
-              <h5>Latest Wire</h5>
+              <h5>Latest Signals</h5>
               ${p3.side.map(it => `
-                <div class="it">
-                  <div class="k">${esc(it.kicker)}</div>
-                  <h4>${link(it.title, it.url)}</h4>
-                  <p>${esc(it.summary)}</p>
-                  <div class="meta">${esc(it.source)}</div>
+                <div class="it${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
           </div>
           <div class="grid3">
             ${p3.grid3.map(it => `
-              <div>
-                <div class="k">${esc(it.kicker)}</div>
-                <h4>${link(it.title, it.url)}</h4>
-                <p>${esc(it.summary)}</p>
-                <div class="meta">${esc(it.source)}</div>
+              <div class="${hideCls(it).trim()}">
+                ${tagsRow(it)}
+                <h4>${storyAnchor(it)}</h4>
+                <p class="insight">${esc(it.insight)}</p>
+                <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
               </div>
             `).join('')}
           </div>
         </section>
 
-        <!-- PAGE FOUR: AL JAZEERA STYLE -->
+        <!-- REGIONAL DESKS & THESIS (AL JAZEERA STYLE) -->
         <section id="p4" class="page aj">
           <div class="band">
             <h2>${esc(p4.title)}</h2>
             <span class="s">${esc(p4.subtitle)}</span>
           </div>
           <div class="top2">
-            <div class="hero">
-              <div class="k">${esc(p4.hero.kicker)}</div>
-              <h3>${link(p4.hero.title, p4.hero.url)}</h3>
-              <p>${esc(p4.hero.summary)}</p>
-              <div class="meta">${esc(p4.hero.source)}</div>
+            <div class="hero${hideCls(p4.hero)}">
+              ${tagsRow(p4.hero)}
+              <h3>${storyAnchor(p4.hero)}</h3>
+              <p class="insight">${esc(p4.hero.insight)}</p>
+              <div class="meta">${esc(p4.hero.source)}${accessBadge(p4.hero.access)}</div>
             </div>
             <div class="tn">
               <h5>Living Research Thesis</h5>
@@ -865,12 +946,12 @@
           <div class="sec">
             <h5>Regional Desks · Middle East, Australia, SEA &amp; North America</h5>
             <div class="g4">
-              ${p4.regions.map(r => `
-                <div class="card">
-                  <div class="k">${esc(r.kicker)}</div>
-                  <h4>${link(r.title, r.url)}</h4>
-                  <p>${esc(r.summary)}</p>
-                  <div class="meta">${esc(r.meta)}</div>
+              ${p4.regions.map(it => `
+                <div class="card${hideCls(it)}">
+                  ${tagsRow(it)}
+                  <h4>${storyAnchor(it)}</h4>
+                  <p class="insight">${esc(it.insight)}</p>
+                  <div class="meta">${esc(it.source)}${accessBadge(it.access)}</div>
                 </div>
               `).join('')}
             </div>
@@ -878,7 +959,15 @@
         </section>
       `;
 
-      document.getElementById('app').innerHTML = html;
+      const app = document.getElementById('app');
+      app.innerHTML = html;
+
+      app.querySelectorAll('.story-link').forEach(el => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          openDrawer(el.dataset.story);
+        });
+      });
     }
 
     function loadData(isRefresh) {

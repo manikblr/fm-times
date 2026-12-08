@@ -1,0 +1,1578 @@
+{
+  "pulses": {
+    "na": {
+      "money": "PE buys commercial HVAC (Thermal Concepts), Simpro opens Montréal AI hub; JFK $19B & Starbucks 2k-store CapEx.",
+      "tailwinds": "Agentic & mobile AI shipping via TK Elevator, Zuper, Carrier, Salesforce; CBRE sees AI net-positive for offices.",
+      "headwinds": "Iran-linked hackers target water/energy OT; deferred maintenance hits college enrollment; poor handover risks.",
+      "action": "Decommission web-exposed PLCs, diagnose breaker patterns over resets, and enforce winter/holiday checklists."
+    },
+    "eu": {
+      "money": "Mega-consolidation & proptech capital: OCS £3.1B Mitie bid, CD&R move, Dwelly $170M, Hg/Street €234M, Supa £21M.",
+      "tailwinds": "UK HR elevates FM strategically; ISS sees U.S. upside; ex-CRE leaders and PE back hard-FM & proptech platforms.",
+      "headwinds": "Half of FM teams lack compliance confidence while £500K UK sanctions fines tighten vendor governance scrutiny.",
+      "action": "Audit compliance tooling gaps and stress-test vendor concentration amid rapid UK Tier-1 FM consolidation."
+    },
+    "me": {
+      "money": "Sovereign funds, PE, and DFDF back GCC district cooling M&A, Saudi workforce housing tech, and IFM roll-ups.",
+      "tailwinds": "$50B+ Saudi FM, $11.15B Qatar growth, and UAE PropTech doubling fuel shift from reactive fixes to uptime SLAs.",
+      "headwinds": "Hormuz escalation and surging oil threaten Gulf spares supply chains, squeezing fixed-price FM contract margins.",
+      "action": "Adopt Arabic-native Jais 3 agents, build KSA consultancy ties, and pitch unified IFM/predictive uptime platforms."
+    },
+    "au": {
+      "money": "Record A$183M proptech C, EQT-PropertyMe, SCEE's $112M MEP buy, plus Coles (10-yr) & Stockland (5-yr) FM deals.",
+      "tailwinds": "Data centre cooling/power, NZ campus AI, Daikin WA HVAC hubs, healthcare assets, and industrial inflows.",
+      "headwinds": "Proptech rollout friction and budget tax/SMSF curbs squeezing multi-property and small-commercial capital.",
+      "action": "Target 10-yr retail/REIT portals, existing-building HVAC retrofits, and mobile ops for remote/council sites."
+    },
+    "sea": {
+      "money": "M&A and capex target cooling (Samsung-Modine, Daikin, Wesco), S$70M SG land, and PH FM JVs (Aboitiz-Acciona).",
+      "tailwinds": "SG sets tropical liquid cooling standard; CBD office & cold storage rents rise; AI firms and JVs expand FM.",
+      "headwinds": "63% of Asian DCs face water stress; SG build costs rise 2.3-3.3%; MY tightens credit; hotel profits trail.",
+      "action": "Embed water compliance, partner on AI robotics (SoftBank-SJ) & testbeds (JCI/Synopsys), track SG FM shifts."
+    },
+    "in": {
+      "money": "Aurum spends ₹458 Cr in shares on Housing.com/Locon; Samsung funds Pune AI DC cooling; Sunday buys hotel.",
+      "tailwinds": "India leads LG AC volume; Pune becomes AI HVAC hub; Aurum grows 57%; data-led CRE advisory rises.",
+      "headwinds": "Opendoor shuts India ops cutting 250 jobs, signaling offshore caution among US-tied proptech teams.",
+      "action": "Compete with Hitachi BuilMirai & KONE AI hubs, leverage 6,500-unit Pune HVAC supply, align with IFM leaders."
+    },
+    "all": {
+      "money": "Capital flowing into AI ops automation, PE take-privates (UK/EU), ANZ PropTech rounds & GCC/SEA data-center builds.",
+      "tailwinds": "AI data-center cooling, multi-site retail remodels, mandatory ESG/Local Law 97 retrofits & smart-city mega-projects.",
+      "headwinds": "Skilled trade shortages, deferred maintenance backlogs, legacy handover gaps & rising energy/compliance penalties.",
+      "action": "Operators moving from passive CMMS to AI work-order dispatch, digital twins & centralized regional control centers."
+    }
+  },
+  "stories": {
+    "e3cab7214d": {
+      "signal": "MONEY",
+      "insight": "Compass UK&I wins spot on public-sector FM and security framework, unlocking UK gov bids.",
+      "bullets": [
+        "Compass Group UK & Ireland secured supplier status on a UK government FM and security framework.",
+        "Framework placement streamlines public-sector procurement and signals bundled soft-FM/security demand.",
+        "Money lens: pre-vetted government framework slots convert into multi-year public contract pipeline."
+      ]
+    },
+    "a9f8895645": {
+      "signal": "TAILWIND",
+      "insight": "CBRE expects AI to shift U.S. office job mixes rather than gut headcount, supporting space demand.",
+      "bullets": [
+        "CBRE projects AI will alter U.S. job composition rather than trigger mass office job elimination.",
+        "Stable white-collar headcount preserves commercial office occupancy and core workplace FM budgets.",
+        "Tailwind lens: sustains enterprise appetite for workplace experience and utilization software."
+      ]
+    },
+    "ad46e3cca6": {
+      "signal": "ATTENTION",
+      "insight": "UK FM operators are separating practical AI ROI from hype across maintenance and operations.",
+      "bullets": [
+        "UK industry analysis examines where artificial intelligence delivers measurable value inside FM workflows.",
+        "Buyers increasingly demand concrete operational use cases over generic AI pitches from software vendors.",
+        "Attention lens: product teams must anchor AI roadmaps in triage, dispatch, and asset uptime."
+      ]
+    },
+    "42ec93c099": {
+      "signal": "TAILWIND",
+      "insight": "FM teams are picking up the pace on AI adoption across daily operations and maintenance.",
+      "bullets": [
+        "Cleaning & Maintenance Management highlights accelerating AI adoption across North American FM teams.",
+        "Faster frontline uptake lowers buyer friction for automated scheduling, inspection, and work-order tools.",
+        "Tailwind lens: AI-native features are shifting from experimental add-ons to expected FM table stakes."
+      ]
+    },
+    "79a1006fe1": {
+      "signal": "MONEY",
+      "insight": "A UK block-management proptech raised £21M to automate an administration-heavy segment.",
+      "bullets": [
+        "A UK residential block-management proptech secured £21M to modernize an inefficient legacy sector.",
+        "Heavy admin and compliance burdens in multi-tenant buildings make block ops prime for workflow AI.",
+        "Money lens: institutional capital is funding vertical software targeting underserved property ops."
+      ]
+    },
+    "473176d416": {
+      "signal": "MONEY",
+      "insight": "Supa lands £21M seed round to modernize UK residential block operations and service workflows.",
+      "bullets": [
+        "Supa raised £21M in seed funding to overhaul UK residential block management.",
+        "Large seed checks enable full-stack platforms combining resident comms, maintenance, and compliance.",
+        "Money lens: confirms strong investor conviction in automating fragmented UK residential FM."
+      ]
+    },
+    "5dc9e7c0a7": {
+      "signal": "ATTENTION",
+      "insight": "Enterprise brands still hire FM leaders despite a surprise November U.S. jobs drop.",
+      "bullets": [
+        "ReWorld, Cumming, Wells Fargo, and Topgolf listed FM leadership roles despite weak Nov BLS job data.",
+        "Large multi-site operators continue investing in senior facilities talent even as macro hiring cools.",
+        "Attention lens: leadership hiring signals organizational maturation and tech-buying continuity."
+      ]
+    },
+    "4130b83fff": {
+      "signal": "ATTENTION",
+      "insight": "JLL's advisory analysis cleared a two-year Kennedy Center shutdown for major renovations.",
+      "bullets": [
+        "A U.S. court lifted an injunction after JLL and consultants backed a two-year Kennedy Center closure.",
+        "Data-backed capital planning increasingly dictates full-closure vs. phased-renovation decisions.",
+        "Attention lens: showcases CRE/FM firms winning high-stakes advisory influence over asset lifecycles."
+      ]
+    },
+    "073d2d9314": {
+      "signal": "TAILWIND",
+      "insight": "Expanding biotechs drive life-science demand, keeping leasing concentrated in core hubs.",
+      "bullets": [
+        "JLL reports expanding biotechs lead life-science demand, exploring cheaper markets but leasing in top hubs.",
+        "High-spec lab facilities require specialized MEP, cleanroom compliance, and zero-downtime FM.",
+        "Tailwind lens: sustained biotech expansion supports premium technical FM and calibration tooling."
+      ]
+    },
+    "0123a917eb": {
+      "signal": "HEADWIND",
+      "insight": "State-linked cyber threats target water and energy OT, urging removal of web-exposed PLCs.",
+      "bullets": [
+        "Palo Alto Networks warns Iran-linked hackers are renewing attacks on water and energy OT systems.",
+        "Internet-connected PLCs in building and utility infrastructure face escalating operational risk.",
+        "Headwind lens: FM and OT vendors must harden remote access and eliminate exposed controllers."
+      ]
+    },
+    "4eb6301f41": {
+      "signal": "MONEY",
+      "insight": "Energy-as-a-Service lets operators fund resilience upgrades without upfront CapEx strain.",
+      "bullets": [
+        "Energy-as-a-Service (EaaS) models are positioned to address resilience needs without straining budgets.",
+        "Shifting upgrades to OpEx lets capital-constrained FM teams modernize aging HVAC and power assets.",
+        "Money lens: third-party financing unlocks energy retrofits that traditional CapEx cycles stall."
+      ]
+    },
+    "b4f2903a1a": {
+      "signal": "ACTION",
+      "insight": "Pre-storm playbooks protect occupants, speed roof-damage claims, and cut downtime.",
+      "bullets": [
+        "Guidance outlines pre-forecast storm prep covering life safety, roof documentation, and recovery.",
+        "Timestamped pre-loss asset photos and digital checklists accelerate insurance claims and vendor dispatch.",
+        "Action lens: embed pre-weather inspection triggers and mobile photo capture into CMMS workflows."
+      ]
+    },
+    "0237c3e32d": {
+      "signal": "MONEY",
+      "insight": "JFK's $19B redevelopment hits Terminal 6 Phase 1, expanding high-spec transit FM footprints.",
+      "bullets": [
+        "Port Authority completed Phase 1 of JFK Terminal 6 inside a $19B airport redevelopment program.",
+        "Modernized gates, ground transit, and sustainability systems add complex 24/7 operational assets.",
+        "Money lens: mega-infrastructure spend creates long-tail demand for airport MEP and asset platforms."
+      ]
+    },
+    "9a45f5d78c": {
+      "signal": "ACTION",
+      "insight": "Data center envelopes require specialized louver specs to shield cooling and critical compute.",
+      "bullets": [
+        "Technical guide details how architectural louvers protect data center airflow and critical equipment.",
+        "Thermal and weather resilience at the building envelope directly governs uptime and PUE efficiency.",
+        "Action lens: integrate envelope and airflow component specs into mission-critical PM schedules."
+      ]
+    },
+    "aab22c9ce4": {
+      "signal": "HEADWIND",
+      "insight": "Deferred maintenance directly hurts college enrollment for two-thirds of prospective students.",
+      "bullets": [
+        "Accruent survey finds two-thirds of consumers say visible deferred maintenance impacts college choice.",
+        "Campus upkeep is no longer a back-office cost; visible facility decay directly erodes tuition revenue.",
+        "Headwind lens: aging campus backlogs create urgent pressure to prioritize visible capital repairs."
+      ]
+    },
+    "c71893b61f": {
+      "signal": "ACTION",
+      "insight": "Unmonitored holiday vacancies turn minor mechanical and water faults into major failures.",
+      "bullets": [
+        "FMLink flags extended holiday shutdowns as peak risk windows for undetected HVAC and water leaks.",
+        "Empty buildings lack human eyes, amplifying value of remote sensors and automated shutoff checks.",
+        "Action lens: automate pre-break shutdown checklists and alert thresholds before holiday periods."
+      ]
+    },
+    "2c500ce2be": {
+      "signal": "MONEY",
+      "insight": "Starbucks will remodel 2,000 U.S. stores in FY27 after prior refreshes lifted store sales.",
+      "bullets": [
+        "Starbucks plans to remodel 2,000 stores in fiscal 2027 after earlier renovations boosted sales.",
+        "High-velocity retail rollouts stress multi-site project tracking, contractor SLAs, and asset handovers.",
+        "Money lens: proven ROI from store refreshes drives major multi-site vendor and CapEx software spend."
+      ]
+    },
+    "d91e5a8380": {
+      "signal": "TAILWIND",
+      "insight": "Salesforce highlights mobile AI workflows reshaping how field technicians execute jobs.",
+      "bullets": [
+        "Salesforce details how embedded AI is transforming daily technician workflows in mobile field apps.",
+        "Voice notes, automated summaries, and guided fixes cut wrench-time admin and repeat truck rolls.",
+        "Tailwind lens: enterprise FSM leaders are setting mobile AI expectations across FM software."
+      ]
+    },
+    "adac9ddddf": {
+      "signal": "TAILWIND",
+      "insight": "Field service software vendor Zuper ships four task-specific AI agents for ops teams.",
+      "bullets": [
+        "Zuper launched four specialized AI agents aimed at automating workflows for field service teams.",
+        "Task-focused agents signal a shift from generic chatbots to autonomous dispatch and coordination.",
+        "Tailwind lens: mid-market FSM platforms are rapidly productizing multi-agent workflows."
+      ]
+    },
+    "148e3d6116": {
+      "signal": "TAILWIND",
+      "insight": "Carrier reports strong early pilot gains from AI building controls in complex healthcare sites.",
+      "bullets": [
+        "A Carrier exec shared strong pilot results using AI-enabled building controls in healthcare sites.",
+        "Hospital success proves autonomous HVAC controls can handle strict clinical comfort and compliance.",
+        "Tailwind lens: OEM-led AI controls raise competitive pressure on standalone BMS analytics tools."
+      ]
+    },
+    "a681d82419": {
+      "signal": "MONEY",
+      "insight": "Field service software maker Simpro invests in a new Montréal AI R&D hub for innovation.",
+      "bullets": [
+        "Simpro Group expanded into Canada by opening a dedicated AI R&D center in Montréal.",
+        "Trade-contractor software vendors are committing R&D capital to build proprietary AI capabilities.",
+        "Money lens: direct AI talent investment accelerates feature velocity in commercial field service."
+      ]
+    },
+    "aeacb8e9f8": {
+      "signal": "ACTION",
+      "insight": "AI predictive maintenance fails without clean data integration, staff training, and user trust.",
+      "bullets": [
+        "Facilitiesnet stresses predictive AI success hinges on data integration, training, and team trust.",
+        "Algorithms fail in production when CMMS/BMS data is siloed or technicians distrust black-box alerts.",
+        "Action lens: pair model rollouts with clean asset taxonomy, explainable alerts, and tech enablement."
+      ]
+    },
+    "17974cebcd": {
+      "signal": "ATTENTION",
+      "insight": "Buyer review guides are actively shaping 2026 FM software shortlists and feature expectations.",
+      "bullets": [
+        "G2 Learn Hub published a 2026 roundup of top recommended facility management software platforms.",
+        "Peer-review roundups heavily influence mid-market CMMS discovery and buyer feature checklists.",
+        "Attention lens: track review-site positioning and ensure UX/AI claims match buyer evaluations."
+      ]
+    },
+    "58194832c4": {
+      "signal": "TAILWIND",
+      "insight": "Industry commentary underscores AI shifting FM from reactive upkeep to tech-led workflows.",
+      "bullets": [
+        "Facilitiesnet examines how the broader AI wave is reshaping core facilities management practices.",
+        "Growing trade-press education primes conservative FM buyers to budget for AI-assisted operations.",
+        "Tailwind lens: market awareness supports faster adoption of automated triage and analytics."
+      ]
+    },
+    "29abbb91b4": {
+      "signal": "TAILWIND",
+      "insight": "TK Elevator deploys agentic AI on Microsoft Azure to modernize global elevator field service.",
+      "bullets": [
+        "TK Elevator is rolling out agentic AI built on Microsoft Azure across global field service teams.",
+        "Vertical conveyance OEMs are using cloud agents to speed diagnostics and technician dispatch.",
+        "Tailwind lens: enterprise OEM adoption validates agentic AI architectures in complex equipment FM."
+      ]
+    },
+    "ab2e3475b2": {
+      "signal": "ACTION",
+      "insight": "Breaker trip patterns diagnose load, moisture, or wiring faults—stop blind resets.",
+      "bullets": [
+        "Facilities Dive notes hot-afternoon, rainy, or random breaker trips signal distinct root causes.",
+        "Repeated manual resets mask electrical hazards and risk equipment damage or fire incidents.",
+        "Action lens: capture trip time and weather context in work orders to route root-cause repairs."
+      ]
+    },
+    "4c79b8dacd": {
+      "signal": "TAILWIND",
+      "insight": "Lego's 115k sqm plant targets 80% solar-plus-storage power and onsite rainwater reuse.",
+      "bullets": [
+        "Lego will power 80% of a 115,000 sqm plant via solar and battery storage plus treated rainwater.",
+        "Large industrial facilities increasingly embed microgrids and closed-loop water systems on site.",
+        "Tailwind lens: industrial sustainability mandates expand FM scope into DER and water-ops software."
+      ]
+    },
+    "3cfecec4a7": {
+      "signal": "HEADWIND",
+      "insight": "Poor construction-to-operations closeout creates Day 1 asset, warranty, and startup risks.",
+      "bullets": [
+        "ABM highlights four construction-to-operations handover risks that disrupt Day 1 building launch.",
+        "Missing asset registries, commissioning gaps, and unorganized closeout docs plague FM teams.",
+        "Headwind lens: broken capital-to-ops handoffs drive reactive costs unless digitized at closeout."
+      ]
+    },
+    "2dd8cbe657": {
+      "signal": "ACTION",
+      "insight": "Fast-ship modular boilers let facilities skip prolonged temporary rental costs on failures.",
+      "bullets": [
+        "Miura America's Quick Ship Xpress offers rapid delivery of permanent modular steam boilers.",
+        "Shortening equipment lead times avoids expensive multi-month rental boilers during emergency swaps.",
+        "Action lens: pre-qualify fast-ship modular vendors in contingency plans for critical steam assets."
+      ]
+    },
+    "672e510202": {
+      "signal": "ATTENTION",
+      "insight": "PwC and ULI's 2027 outlook flags shifting workplace norms and capital allocation priorities.",
+      "bullets": [
+        "ULI and PwC released 2027 real estate trends detailing shifts in work patterns and investment.",
+        "Owner capital priorities govern which asset classes expand OpEx and FM technology budgets next year.",
+        "Attention lens: align FM product positioning with sectors drawing 2027 institutional capital."
+      ]
+    },
+    "238ca1a595": {
+      "signal": "HEADWIND",
+      "insight": "Chasing flashy tech like drones risks neglecting basic corrosion and core asset upkeep.",
+      "bullets": [
+        "Opinion piece warns FM leaders risk ignoring basic rust and structural decay while chasing drones.",
+        "Shiny tech pilots fail to deliver ROI if foundational preventive maintenance discipline is absent.",
+        "Headwind lens: buyers push back on novelty tools that don't solve core asset degradation."
+      ]
+    },
+    "7736cb6a0e": {
+      "signal": "ACTION",
+      "insight": "New BIFMA M7.1-2026 standards give workplace teams clear specs for low-VOC furniture buying.",
+      "bullets": [
+        "BIFMA published M7.1-2026 standards establishing manufacturing criteria and tests for low-VOC gear.",
+        "Standardized emissions testing simplifies indoor air quality compliance across office fit-outs.",
+        "Action lens: update workplace procurement templates and ESG reporting to reference M7.1-2026."
+      ]
+    },
+    "e35f3a552b": {
+      "signal": "ACTION",
+      "insight": "Cold-weather drops drive rodent and insect intrusion; tighten perimeter exclusion early.",
+      "bullets": [
+        "FMLink warns falling temperatures push rodents and cockroaches indoors seeking warmth and water.",
+        "Reactive pest treatments cost more and risk health/brand violations in food and occupied sites.",
+        "Action lens: schedule pre-winter door-sweep, seal, and exterior baiting PMs across portfolios."
+      ]
+    },
+    "a5aee39643": {
+      "signal": "MONEY",
+      "insight": "PE-backed Thermal Concepts buys Hunter Mechanical, consolidating commercial HVAC & kitchen service.",
+      "bullets": [
+        "PE-backed Thermal Concepts acquired commercial HVAC and foodservice equipment firm Hunter Mechanical.",
+        "Private equity continues rolling up regional mechanical and kitchen trades into multi-state platforms.",
+        "Money lens: consolidated trade rollups become larger, centralized buyers of field ops software."
+      ]
+    },
+    "f08af10575": {
+      "signal": "TAILWIND",
+      "insight": "Regional contractor 822 Heat and Air adds commercial HVAC repair capacity across DFW.",
+      "bullets": [
+        "822 Heat and Air expanded commercial HVAC and AC repair capacity in Dallas-Fort Worth.",
+        "Growing Sunbelt commercial footprints are pulling regional contractors to add service capacity.",
+        "Tailwind lens: expanding local vendor networks need streamlined dispatch and work-order portals."
+      ]
+    },
+    "08281692c1": {
+      "signal": "MONEY",
+      "insight": "ISS secures an integrated FM contract extension across seven NCG higher-ed campuses.",
+      "bullets": [
+        "ISS extended its integrated facilities management contract with NCG covering seven colleges.",
+        "Multi-campus IFM renewals show higher-education buyers sticking with bundled single-vendor models.",
+        "Money lens: multi-year IFM extensions lock in incumbent operational software stacks."
+      ]
+    },
+    "350dcf8c9f": {
+      "signal": "TAILWIND",
+      "insight": "Global FM giant ISS forecasts stronger U.S. facilities management growth in the coming year.",
+      "bullets": [
+        "ISS projects an acceleration in U.S. facilities management demand over the next year.",
+        "Positive growth guidance from a global Tier-1 provider signals healthy outsourcing pipelines.",
+        "Tailwind lens: expanding global IFM revenue supports enterprise workforce and CAFM expansion."
+      ]
+    },
+    "85704d69af": {
+      "signal": "ATTENTION",
+      "insight": "Bidvest Noonan's UK FM Awards win highlights rising service benchmarks among Tier-1 providers.",
+      "bullets": [
+        "Bidvest Noonan won the top award at the 2026 UK Facilities Management Awards.",
+        "Industry awards reinforce competitive differentiation around service quality and workplace delivery.",
+        "Attention lens: Tier-1 UK providers use operational excellence wins to defend enterprise bids."
+      ]
+    },
+    "f838ae2682": {
+      "signal": "MONEY",
+      "insight": "CD&R-backed OCG pursues a take-private bid for UK FM major Mitie amid active PE dealmaking.",
+      "bullets": [
+        "CD&R-backed OCG entered a take-private move for Mitie alongside broader UK corporate deal activity.",
+        "Private equity sees undervalued recurring cash flows in large listed UK facilities providers.",
+        "Money lens: PE take-privates typically trigger aggressive margin and tech-modernization drives."
+      ]
+    },
+    "1a2987924c": {
+      "signal": "ATTENTION",
+      "insight": "BCIS's UK FM cost forecast signals ongoing cost-benchmarking scrutiny for service budgets.",
+      "bullets": [
+        "BCIS published its UK facilities management cost and market forecast.",
+        "Operators rely on BCIS benchmarks to defend inflation adjustments in multi-year FM contracts.",
+        "Attention lens: rising cost transparency pushes FM platforms toward granular SLA cost tracking."
+      ]
+    },
+    "fcf1ab83fd": {
+      "signal": "ATTENTION",
+      "insight": "UK PropTech 50 showcase spotlights rising software challengers targeting real estate ops.",
+      "bullets": [
+        "BusinessCloud opened voting for the PropTech 50 ranking the UK's most innovative property tech firms.",
+        "High visibility showcases highlight emerging UK startups vying for landlord and FM mindshare.",
+        "Attention lens: monitor UK PropTech 50 cohorts for point-solution entrants and partnerships."
+      ]
+    },
+    "d000705fcd": {
+      "signal": "ATTENTION",
+      "insight": "Hiizzy debuts a UK residential transaction platform, adding software competition in home sales.",
+      "bullets": [
+        "Hiizzy launched a transaction-ready UK proptech platform aimed at home selling workflows.",
+        "Consumer residential transaction tools sit adjacent to property management, not core commercial FM.",
+        "Attention lens: watch only for potential crossover in digital building-file and compliance data."
+      ]
+    },
+    "7c5a0d3318": {
+      "signal": "TAILWIND",
+      "insight": "Ex-CBRE UK leadership moving into proptech advisory signals tighter CRE-software alignment.",
+      "bullets": [
+        "A former CBRE UK chief joined a proptech company as an adviser.",
+        "Senior CRE executives lending credibility helps startups navigate enterprise FM procurement.",
+        "Tailwind lens: veteran industry talent bridging legacy brokerages accelerates tech adoption."
+      ]
+    },
+    "d973bd2c2f": {
+      "signal": "MONEY",
+      "insight": "EQT and General Catalyst back AI property rollup Dwelly with $170M to scale ops via M&A.",
+      "bullets": [
+        "AI rollup startup Dwelly raised $170M from EQT and General Catalyst.",
+        "PE/VC capital is pairing AI automation with M&A rollups to capture fragmented property management.",
+        "Money lens: AI-enabled rollups raise competitive pressure on legacy regional property operators."
+      ]
+    },
+    "9b60659cf3": {
+      "signal": "MONEY",
+      "insight": "PE firm Hg values UK proptech Street Group above €233.8M, validating vertical software scale.",
+      "bullets": [
+        "Manchester-based Street Group secured investment from Hg at a valuation topping €233.8M.",
+        "Top-tier software PE backing confirms strong unit economics in UK property workflow platforms.",
+        "Money lens: high valuations reward vertical systems of record that own daily agency workflows."
+      ]
+    },
+    "311e4206aa": {
+      "signal": "TAILWIND",
+      "insight": "Fresh UK proptech funding targets faster planning and housing delivery bottlenecks.",
+      "bullets": [
+        "A new round of UK proptech funding aims to accelerate planning approvals and housing delivery.",
+        "Digital planning tools expand upstream building data before properties enter operational FM.",
+        "Tailwind lens: policy-aligned proptech funding grows early-lifecycle digital twin adoption."
+      ]
+    },
+    "41c42f559a": {
+      "signal": "MONEY",
+      "insight": "Alpine launches Eight Group to roll up UK hard FM as PE targets fragmented technical trades.",
+      "bullets": [
+        "Alpine Investors launched Eight Group to back the UK hard facilities management market.",
+        "Private equity views recurring MEP and compliance maintenance as resilient platform territory.",
+        "Money lens: new PE-backed hard-FM rollups create demand for standardized multi-branch field tech."
+      ]
+    },
+    "acb8b333d8": {
+      "signal": "MONEY",
+      "insight": "OCS's £3.1B deal for Mitie signals massive UK IFM consolidation and vendor scale-up.",
+      "bullets": [
+        "OCS agreed to acquire Mitie in a landmark £3.1B UK facilities management transaction.",
+        "Combining two UK giants reshapes vendor leverage, procurement pricing, and internal tech stacks.",
+        "Money lens: mega-consolidation drives post-merger platform rationalization across enterprise accounts."
+      ]
+    },
+    "7b60fbee9f": {
+      "signal": "MONEY",
+      "insight": "A £3.1B OCS-Mitie tie-up reshapes competitive tiering across UK hospitality and core FM.",
+      "bullets": [
+        "Hospitality and trade press report OCS acquiring Mitie in a £3.1B facilities management deal.",
+        "Multi-sector buyers in hospitality and healthcare face fewer Tier-1 UK FM alternatives.",
+        "Money lens: concentrated scale raises stakes for software vendors selling into Tier-1 UK integrators."
+      ]
+    },
+    "27061cdc8a": {
+      "signal": "HEADWIND",
+      "insight": "£500K UK sanctions penalty underscores strict compliance and supplier-vetting risk in energy.",
+      "bullets": [
+        "GOV.UK named an energy firm following a £500,000 Russia sanctions enforcement settlement.",
+        "Utility and energy-supply vendors face public naming and steep fines for compliance failures.",
+        "Headwind lens: facility procurement teams need tighter automated sanctions and vendor vetting."
+      ]
+    },
+    "4bee17c53f": {
+      "signal": "ATTENTION",
+      "insight": "Data centre rankings highlight scale FM vendors competing for mission-critical uptime.",
+      "bullets": [
+        "Data Centre Magazine published a top-10 ranking of leading facilities management companies.",
+        "Hyperscale data center growth makes critical-environment FM a premier competitive battleground.",
+        "Attention lens: mission-critical SLAs reward FM tools built for zero-downtime telemetry."
+      ]
+    },
+    "17ff13b002": {
+      "signal": "TAILWIND",
+      "insight": "UK HR leaders increasingly elevate FM to a strategic lever for workplace retention and experience.",
+      "bullets": [
+        "HR News reports facilities management has become a strategic priority for UK HR leaders.",
+        "Hybrid-work competition ties office environment quality directly to talent retention and culture.",
+        "Tailwind lens: HR-FM alignment unlocks joint budgets for workplace booking and experience tech."
+      ]
+    },
+    "12c33c5048": {
+      "signal": "HEADWIND",
+      "insight": "50% of surveyed FM teams lack confidence in meeting compliance, exposing audit-tech demand.",
+      "bullets": [
+        "A UK survey found half of facilities management teams are not confident in achieving compliance.",
+        "Complex building safety and statutory regs overwhelm manual spreadsheets and fragmented logs.",
+        "Headwind lens: compliance anxiety creates urgent buyer pull for automated audit-trail software."
+      ]
+    },
+    "b258dd89ee": {
+      "signal": "MONEY",
+      "insight": "Sovereign capital targets UAE district cooling for steady, contracted dividend yields.",
+      "bullets": [
+        "SOFAZ invested $30M into UAE district cooling operator PAL, focusing on dividend income.",
+        "Cooling-as-a-service attracts institutional capital, raising uptime and metering demands.",
+        "Money: Sovereign funds are buying GCC cooling assets for predictable cash flows."
+      ]
+    },
+    "a409ee64ff": {
+      "signal": "TAILWIND",
+      "insight": "Qatar's $11.15B FM pipeline expands long-term demand for integrated asset ops.",
+      "bullets": [
+        "Qatar's facilities management sector is projected to reach an $11.15B expansion wave.",
+        "Large-scale portfolio growth creates demand for multi-site CAFM and vendor automation.",
+        "Tailwind: Sustained Gulf capex fuels multi-year FM contract volume and tech adoption."
+      ]
+    },
+    "1da798c2b5": {
+      "signal": "TAILWIND",
+      "insight": "Expanding KSA building stock accelerates shift from ad-hoc labor to managed FM.",
+      "bullets": [
+        "Saudi Arabia's facility management market is forecast for strong near-term expansion.",
+        "Rapid asset additions require scalable digital workflows rather than manual oversight.",
+        "Tailwind: Kingdom-wide development continues pulling enterprise FM platforms into KSA."
+      ]
+    },
+    "ff0e7b86f3": {
+      "signal": "ACTION",
+      "insight": "Arabic-native agentic AI unlocks localized voice work orders and field copilots.",
+      "bullets": [
+        "UAE released Jais 3, an Arabic-native AI model supporting speech, text, and agents.",
+        "Bilingual field teams can adopt voice-first dispatch, intake, and inspection agents.",
+        "Action: Evaluate Arabic-native voice and agent workflows for GCC technician tooling."
+      ]
+    },
+    "3f4f926e2f": {
+      "signal": "MONEY",
+      "insight": "Capital flows into Saudi workforce housing tech, digitizing high-churn ops.",
+      "bullets": [
+        "Saudi proptech Rela raised strategic funding to scale workforce housing operations.",
+        "High-density staff housing demands automated maintenance, turnarounds, and compliance.",
+        "Money: Investors are backing verticalized Saudi proptech tied to mega-project labor."
+      ]
+    },
+    "1fe43371ed": {
+      "signal": "ATTENTION",
+      "insight": "Riyadh's ministry-backed FM expo signals state push to formalize sector standards.",
+      "bullets": [
+        "Saudi Ministry of Municipalities & Housing hosts the 3rd international FM conference.",
+        "Direct ministry sponsorship elevates compliance, SLA standardization, and procurement.",
+        "Attention: Watch Riyadh policy announcements and public-sector FM tender shifts."
+      ]
+    },
+    "98b04908da": {
+      "signal": "ACTION",
+      "insight": "BIM-to-FM software vendors are actively targeting Saudi owners via SFMA EXPO.",
+      "bullets": [
+        "Nemetschek Arabia demoed connected smart FM software at SFMA EXPO 2026 in KSA.",
+        "Major AEC-to-FM suites are pushing digital twin handovers into Saudi asset operations.",
+        "Action: Position open-API FM workflows against bundled BIM-to-operations suites."
+      ]
+    },
+    "657fbdf379": {
+      "signal": "TAILWIND",
+      "insight": "UAE PropTech doubling to $1.62B shows rising buyer willingness to pay for ops software.",
+      "bullets": [
+        "UAE's PropTech market is forecast to more than double to $1.62B by 2032.",
+        "Expanding software budgets create headroom for AI-driven FM and energy optimization.",
+        "Tailwind: Long-term UAE tech spend supports higher ACV digital operations products."
+      ]
+    },
+    "22a6c58029": {
+      "signal": "ACTION",
+      "insight": "Local Saudi conglomerates are spinning up captive FM arms focused on asset efficiency.",
+      "bullets": [
+        "AJi Group launched AJi FM in Saudi Arabia to drive asset operational efficiency.",
+        "New local FM entrants need turnkey CAFM and mobile field tech to win SLAs fast.",
+        "Action: Target newly formed Saudi FM operators before legacy systems lock them in."
+      ]
+    },
+    "07bc96b45d": {
+      "signal": "TAILWIND",
+      "insight": "Official $50B+ Saudi FM valuation underscores massive TAM for enterprise platforms.",
+      "bullets": [
+        "A Saudi minister sized the Kingdom's facilities management market at over $50B.",
+        "Ministerial recognition reinforces FM's role in Vision 2030 asset lifecycle goals.",
+        "Tailwind: $50B+ regional scale justifies dedicated KSA product localization and GTM."
+      ]
+    },
+    "66f987b84e": {
+      "signal": "ATTENTION",
+      "insight": "Non-FM headline on Saudi fashion academia; reflects broader KSA sector diversification.",
+      "bullets": [
+        "Al Yamamah University signed a fashion management partnership with IFM in KSA.",
+        "Adjacent luxury retail expansion eventually adds specialized mall and store FM needs.",
+        "Attention: Low direct FM impact; monitor only as an indicator of retail buildout."
+      ]
+    },
+    "6d0e60d37a": {
+      "signal": "TAILWIND",
+      "insight": "Stricter Saudi workplace hygiene and safety norms force auditable SLA tracking.",
+      "bullets": [
+        "Saudi workplaces are raising standards across cleanliness, safety, and FM execution.",
+        "Higher quality bars require digital checklists, photo proof, and inspection trails.",
+        "Tailwind: Rising SLA expectations push operators off paper toward mobile FM tools."
+      ]
+    },
+    "16f9c79616": {
+      "signal": "ATTENTION",
+      "insight": "Dubai contractors are partnering with PropTech hubs to bridge build-to-operate gaps.",
+      "bullets": [
+        "Innovo Group partnered with Dubai PropTech Hub to accelerate construction tech.",
+        "Upstream construction digitization improves as-built data handed to FM teams.",
+        "Attention: Track Dubai PropTech Hub pilots for handover-to-FM integration hooks."
+      ]
+    },
+    "2b0fe5291b": {
+      "signal": "MONEY",
+      "insight": "Global infra PE joins Saudi Tabreed to acquire flagship KAFD cooling assets.",
+      "bullets": [
+        "I Squared Capital teamed with Saudi Tabreed to bid on KAFD district cooling assets.",
+        "PE-backed cooling concessions demand rigorous energy efficiency and SLA telemetry.",
+        "Money: Global infrastructure funds are competing for prime Saudi utility assets."
+      ]
+    },
+    "5988bd3476": {
+      "signal": "MONEY",
+      "insight": "Dubai Future District Fund backs MetaProp, channeling fresh VC into regional PropTech.",
+      "bullets": [
+        "PropTech VC MetaProp secured backing from DFDF to expand regional investments.",
+        "Sovereign-backed VC liquidity will fund AI-native building and FM startups in Dubai.",
+        "Money: Fresh DFDF capital strengthens the UAE PropTech venture ecosystem."
+      ]
+    },
+    "1984974753": {
+      "signal": "ATTENTION",
+      "insight": "District cooling is framed as core urban infra, elevating centralized HVAC analytics.",
+      "bullets": [
+        "ENGIE highlighted how district cooling networks reshape urban thermal management.",
+        "Centralized cooling shifts FM focus from standalone chillers to network telemetry.",
+        "Attention: Ensure HVAC/BMS integrations support district cooling plant interfaces."
+      ]
+    },
+    "a79212f1e6": {
+      "signal": "ACTION",
+      "insight": "Design-PM giant KEO allies with Nemetschek to lock in GCC digital FM pipelines.",
+      "bullets": [
+        "Nemetschek Arabia and KEO Group partnered to advance digital FM across the GCC.",
+        "Pairing major engineering consultancies with BIM software creates strong GTM bundling.",
+        "Action: Build consultancy partnerships or risk losing greenfield GCC FM tenders."
+      ]
+    },
+    "f9fac50218": {
+      "signal": "MONEY",
+      "insight": "Saudi and Qatar monetize cooling plants, creating an active Gulf M&A pipeline.",
+      "bullets": [
+        "Saudi Arabia and Qatar added district cooling assets to the Gulf deals pipeline.",
+        "Asset privatization pushes new private owners to optimize plant ops and margins.",
+        "Money: Gulf cooling M&A drives demand for lifecycle asset performance software."
+      ]
+    },
+    "24b34f2658": {
+      "signal": "TAILWIND",
+      "insight": "New Qatari cooling rules standardize licensing and accelerate regulated buildout.",
+      "bullets": [
+        "Qatar issued new regulations designed to accelerate district cooling sector growth.",
+        "Regulatory clarity de-risks private investment and mandates compliance reporting.",
+        "Tailwind: Policy support in Qatar boosts long-term cooling plant FM demand."
+      ]
+    },
+    "98593efc63": {
+      "signal": "ATTENTION",
+      "insight": "Riyadh's Global Proptech Summit convenes real estate buyers to vet digital ops tech.",
+      "bullets": [
+        "Global real estate leaders gathered in Riyadh for the Global Proptech Summit.",
+        "High-level summits shape enterprise procurement priorities across Saudi mega-projects.",
+        "Attention: Track enterprise buyer themes emerging from Riyadh's proptech circuit."
+      ]
+    },
+    "11e271aaec": {
+      "signal": "ACTION",
+      "insight": "Nemetschek's SFMA MoU aims to shape Saudi smart and sustainable FM standards.",
+      "bullets": [
+        "Nemetschek signed a strategic MoU with SFMA on smart, sustainable FM in Saudi Arabia.",
+        "Early alignment with industry associations influences local training and tool adoption.",
+        "Action: Engage SFMA working groups to shape or align with emerging KSA FM standards."
+      ]
+    },
+    "fd4934ce80": {
+      "signal": "TAILWIND",
+      "insight": "Dubai asset owners are shifting budgets from reactive repairs to guaranteed uptime.",
+      "bullets": [
+        "Dubai FM is pivoting from reactive break-fix maintenance toward building uptime.",
+        "Uptime-linked contracts require predictive maintenance, IoT alerts, and PM automation.",
+        "Tailwind: Outcome-based FM in Dubai favors predictive AI over basic ticketing tools."
+      ]
+    },
+    "540f3b1806": {
+      "signal": "ATTENTION",
+      "insight": "Global pension capital news outside GCC FM; signals broader infra appetite only.",
+      "bullets": [
+        "Global asset manager backed by Australian pensions joined Carney investment summit.",
+        "Indirect signal of institutional appetite for long-duration infrastructure assets.",
+        "Attention: Non-GCC macro headline with minimal direct impact on regional FM ops."
+      ]
+    },
+    "86206274fa": {
+      "signal": "ACTION",
+      "insight": "Saudi FM player Seder Group JV with ProFun targets entertainment venue operations.",
+      "bullets": [
+        "Saudi FM firm Seder Group and ProFun launched SPOC for venue/attraction operations.",
+        "Giga-project entertainment venues require specialized crowd, safety, and ride FM.",
+        "Action: Extend FM modules to cover specialized leisure and hospitality compliance."
+      ]
+    },
+    "62e4e75307": {
+      "signal": "HEADWIND",
+      "insight": "Strait of Hormuz escalation threatens Gulf supply chains, parts lead times, and risk.",
+      "bullets": [
+        "US and Iran traded missile and drone fire, reigniting a Strait of Hormuz crisis.",
+        "Shipping disruption raises HVAC/spare-parts lead times, freight costs, and security ops.",
+        "Headwind: Geopolitical flashpoints force GCC FM teams to buffer critical spares."
+      ]
+    },
+    "39dd9195e5": {
+      "signal": "HEADWIND",
+      "insight": "Oil surges and regional escalation raise energy, logistics, and insurance costs.",
+      "bullets": [
+        "Middle East military tensions sparked an oil price surge across regional markets.",
+        "Energy and freight inflation squeezes fixed-price FM contracts and fuel budgets.",
+        "Headwind: Margin pressure increases urgency for energy-saving BMS/AI controls."
+      ]
+    },
+    "ebb3a7505f": {
+      "signal": "ACTION",
+      "insight": "Gulf operators consolidate vendors into IFM models to bolster operational resilience.",
+      "bullets": [
+        "Integrated facilities management is emerging as a core resilience strategy in the Gulf.",
+        "Consolidated IFM requires unified platforms spanning hard, soft, and risk workflows.",
+        "Action: Pitch single-pane IFM orchestration to resilience-focused Gulf enterprises."
+      ]
+    },
+    "f02c839a8d": {
+      "signal": "MONEY",
+      "insight": "Renaissance acquires Socat, consolidating GCC camp, catering, and remote-site FM.",
+      "bullets": [
+        "Renaissance Services acquired Socat to execute its regional growth strategy.",
+        "M&A consolidation creates larger multi-service portfolios needing unified ERP/CAFM.",
+        "Money: Regional IFM roll-ups accelerate as operators chase scale and wallet share."
+      ]
+    },
+    "6d50f18c1a": {
+      "signal": "TAILWIND",
+      "insight": "Saudi mega-project buildout and efficiency mandates drive structural HVAC growth.",
+      "bullets": [
+        "Saudi HVAC demand is expanding on infrastructure growth and energy efficiency goals.",
+        "Expanding installed HVAC base amplifies need for preventive maintenance and FDD tools.",
+        "Tailwind: High-efficiency HVAC rollouts pair naturally with AI fault-detection SaaS."
+      ]
+    },
+    "60f5b08709": {
+      "signal": "ATTENTION",
+      "insight": "UAE AC supplier competition highlights focus on efficiency and vendor reliability.",
+      "bullets": [
+        "Optimus General touted its positioning as a leading AC supplier in the UAE market.",
+        "Hardware vendors compete on reliability and efficiency in extreme cooling climates.",
+        "Attention: Promotional supplier release; signals active UAE cooling equipment demand."
+      ]
+    },
+    "b43db8eed6": {
+      "signal": "ATTENTION",
+      "insight": "Healthcare institute ('IFM') whitepaper on Dubai clinics; not Facilities Management.",
+      "bullets": [
+        "An institute abbreviated IFM released a whitepaper on Dubai primary care reform.",
+        "Acronym overlap with Integrated Facilities Management creates keyword noise in feeds.",
+        "Attention: Filter out healthcare 'IFM' acronym collisions in FM intel pipelines."
+      ]
+    },
+    "b79181360f": {
+      "signal": "ATTENTION",
+      "insight": "Top Australian building benchmarks reveal operational habits separating leaders from laggards.",
+      "bullets": [
+        "New industry research examines operational traits of Australia's best-run buildings.",
+        "Gives FM product teams clear benchmarks to align workflows with top-performing operators.",
+        "Attention signal: benchmark winners reveal which building capabilities earn budget priority."
+      ]
+    },
+    "a19301926c": {
+      "signal": "MONEY",
+      "insight": "Late-stage capital is flowing into ANZ proptech, led by a record A$183M Series C round.",
+      "bullets": [
+        "A New Zealand proptech raised a record A$183M Series C round.",
+        "Signals strong institutional appetite for scaled ANZ property software platforms.",
+        "Money lens: mega-rounds arm regional rivals to expand product scope and M&A."
+      ]
+    },
+    "968fbb8469": {
+      "signal": "ATTENTION",
+      "insight": "NZ proptech vendors are aggressively crossing the Tasman to capture Australian new-build share.",
+      "bullets": [
+        "An NZ-founded proptech is targeting market leadership in Australia's new-home sector.",
+        "Cross-Tasman expansion raises competitive pressure on incumbent Australian property platforms.",
+        "Attention signal: residential new-build workflows are becoming a regional battleground."
+      ]
+    },
+    "37ed37b58c": {
+      "signal": "MONEY",
+      "insight": "Global PE giant EQT is backing PropertyMe, validating cloud property management economics.",
+      "bullets": [
+        "Private equity firm EQT agreed to invest in cloud-based proptech PropertyMe.",
+        "PE backing accelerates cloud platform consolidation across ANZ property operations.",
+        "Money lens: global buyout funds see durable recurring revenue in ANZ cloud workflows."
+      ]
+    },
+    "9a9c0de20b": {
+      "signal": "TAILWIND",
+      "insight": "WA is assessing offsite prefab capacity to scale housing delivery, shifting downstream asset needs.",
+      "bullets": [
+        "prefabAUS convened industry leaders to assess Western Australia's scalable housing capacity.",
+        "Standardized prefab stock creates uniform asset profiles suited to templated FM onboarding.",
+        "Tailwind lens: industrializing construction pushes digital asset handover earlier in lifecycles."
+      ]
+    },
+    "23984728a9": {
+      "signal": "TAILWIND",
+      "insight": "Daikin is localizing WA HVAC stock in Perth, tightening equipment and parts supply chains.",
+      "bullets": [
+        "Daikin opened a Perth HVAC warehouse to back its Australian manufacturing operations.",
+        "Faster regional parts access reduces HVAC repair turnaround times for WA facility teams.",
+        "Tailwind lens: OEM supply localization boosts uptime and preventive maintenance execution."
+      ]
+    },
+    "8b55437e1a": {
+      "signal": "TAILWIND",
+      "insight": "Daikin's largest Perth HVAC hub signals rising mechanical equipment demand across WA.",
+      "bullets": [
+        "Daikin expanded WA operations by opening Perth's largest HVAC warehouse.",
+        "Larger regional inventory shortens lead times for commercial HVAC replacements and spares.",
+        "Tailwind lens: OEM logistics expansion points to sustained mechanical CapEx in WA."
+      ]
+    },
+    "beaa09cd69": {
+      "signal": "TAILWIND",
+      "insight": "Major Perth HVAC warehousing investment improves mechanical equipment availability in WA.",
+      "bullets": [
+        "Coverage highlights the opening of Perth's largest HVAC warehouse facility.",
+        "Broader local stock helps FM contractors curb costly HVAC outage delays in Western Australia.",
+        "Tailwind lens: regional HVAC supply depth lowers operational friction for site operators."
+      ]
+    },
+    "fe0bb33bd6": {
+      "signal": "MONEY",
+      "insight": "Auckland Airport is raising NZ$250M via bonds, funding capital-heavy aviation infrastructure.",
+      "bullets": [
+        "Auckland Airport launched NZ$250M in bond offers to raise debt capital.",
+        "Fresh capital sustains major airport facility, terminal, and asset maintenance pipelines.",
+        "Money lens: institutional debt access keeps large-campus infrastructure spend flowing."
+      ]
+    },
+    "d38aa36f16": {
+      "signal": "MONEY",
+      "insight": "Decade-long outsourced FM contracts are locking in multi-year vendor stability and tech budgets.",
+      "bullets": [
+        "FM City secured a 10-year facilities management contract.",
+        "Long-duration deals justify deeper CMMS, IoT, and compliance automation investments.",
+        "Money lens: 10-year contract horizons shift FM buyers from short-term fixes to platform ROI."
+      ]
+    },
+    "c136e01133": {
+      "signal": "ACTION",
+      "insight": "Federal portfolios are raising the bar on remote and regional property execution across Australia.",
+      "bullets": [
+        "JLL highlighted how Commonwealth property management drives impact in remote and regional areas.",
+        "Dispersed regional sites require mobile-first vendor dispatch, offline tools, and strict SLAs.",
+        "Action lens: public-sector portfolios reward FM platforms built for low-density coverage."
+      ]
+    },
+    "23c7c4c5a1": {
+      "signal": "MONEY",
+      "insight": "Coles locked in City FM for 10 years nationally, cementing enterprise multi-site consolidation.",
+      "bullets": [
+        "City Facilities Management signed a 10-year national maintenance deal with Coles Group.",
+        "National retail deals demand unified work-order, refrigeration, and compliance telemetry.",
+        "Money lens: mega-retailers are consolidating spend into single long-term FM partnerships."
+      ]
+    },
+    "8ab9f4f064": {
+      "signal": "ATTENTION",
+      "insight": "Decision-support proptech KRAYN is automating early property-fit screening before acquisition.",
+      "bullets": [
+        "New proptech KRAYN launched to help buyers assess whether a property matches their plans.",
+        "Pre-acquisition fit tools signal growing buyer demand for structured property data upfront.",
+        "Attention lens: early-stage diligence software is shaping how assets enter portfolios."
+      ]
+    },
+    "490b91cd3e": {
+      "signal": "TAILWIND",
+      "insight": "Australian data centre builds put power, cooling, and uptime risk at the center of FM demand.",
+      "bullets": [
+        "Industry coverage focuses on managing power, cooling, and risk in Australian data centres.",
+        "Critical-facility builds require precision thermal monitoring, redundancy, and risk workflows.",
+        "Tailwind lens: data centre growth drives high-margin critical-environment FM adoption."
+      ]
+    },
+    "17ae4ae8eb": {
+      "signal": "HEADWIND",
+      "insight": "Proptech adoption stalls on change management and rollout friction, not missing features.",
+      "bullets": [
+        "Commentary argues proptech struggles stem from implementation rollouts rather than software.",
+        "Field-heavy FM teams reject tools lacking simple onboarding, migration, and workflow fit.",
+        "Headwind lens: deployment friction remains the top threat to software retention and expansion."
+      ]
+    },
+    "65149b9da2": {
+      "signal": "MONEY",
+      "insight": "Industry body REIQ is backing proptech ventures, turning associations into distribution channels.",
+      "bullets": [
+        "The Real Estate Institute of Queensland (REIQ) signed a proptech venture deal.",
+        "Association-backed ventures accelerate trust and member distribution for regional software.",
+        "Money lens: trade bodies are deploying capital and reach to pick winning workflow tools."
+      ]
+    },
+    "b12d9e4987": {
+      "signal": "ATTENTION",
+      "insight": "Veteran commercial brokers are clustering around Western Sydney as a distinct growth corridor.",
+      "bullets": [
+        "Four commercial property veterans launched a new agency focused on Western Sydney.",
+        "Corridor specialization points to rising commercial leasing and asset servicing volume there.",
+        "Attention lens: Western Sydney's commercial expansion warrants local FM vendor coverage."
+      ]
+    },
+    "63874b0d37": {
+      "signal": "TAILWIND",
+      "insight": "NZ tertiary campuses showcase how AI-driven FM optimizes space and building operations.",
+      "bullets": [
+        "Microsoft profiled how AI is transforming tertiary education facilities management in NZ.",
+        "Campus environments are prime proving grounds for predictive maintenance and space AI.",
+        "Tailwind lens: higher-ed operators are early adopters validating AI ROI in complex estates."
+      ]
+    },
+    "2864dff0c4": {
+      "signal": "MONEY",
+      "insight": "SCEE's up-to-$112M Entire buy shows M&A roll-up momentum in fire and HVAC MEP services.",
+      "bullets": [
+        "SCEE raised earnings guidance after acquiring Melbourne fire and HVAC firm Entire for up to $112M.",
+        "MEP contractor consolidation creates larger, multi-trade service partners with bigger IT budgets.",
+        "Money lens: public engineering groups are paying up for recurring fire and HVAC cash flows."
+      ]
+    },
+    "b8d2f5bc17": {
+      "signal": "TAILWIND",
+      "insight": "Tax policy shifts are pushing retail investors into industrial assets, expanding third-party FM.",
+      "bullets": [
+        "Negative gearing changes are steering smaller investors toward Australian industrial property.",
+        "Fragmented individual owners rely heavily on outsourced property and facility management tools.",
+        "Tailwind lens: tax-driven capital rotation into industrial broadens the SMB commercial buyer base."
+      ]
+    },
+    "8fdc49a97b": {
+      "signal": "ATTENTION",
+      "insight": "Mainstream wealth media is nudging residential investors to consider commercial assets.",
+      "bullets": [
+        "Forbes Australia examined whether residential investors should shift into commercial property.",
+        "New commercial entrants lack in-house ops teams and need turnkey compliance and maintenance.",
+        "Attention lens: investor migration from resi to commercial swells demand for managed services."
+      ]
+    },
+    "b672649ec3": {
+      "signal": "ATTENTION",
+      "insight": "Australian commercial capital is rotating unevenly across states and asset classes in 2025/26.",
+      "bullets": [
+        "Ray White Commercial tracked shifting investment across Australian states and sectors in 2025/26.",
+        "Regional and sector divergence means FM demand is surging in pockets rather than uniformly.",
+        "Attention lens: GTM and product teams must target winning states and sectors over averages."
+      ]
+    },
+    "5502b004b2": {
+      "signal": "TAILWIND",
+      "insight": "Resilient ANZ property fundamentals are protecting operating budgets and asset tech spend.",
+      "bullets": [
+        "Coverage reports that Australia and New Zealand property markets remain resilient.",
+        "Steady occupancy and valuations reduce the risk of sudden commercial maintenance cuts.",
+        "Tailwind lens: macro resilience in ANZ supports steady SaaS renewal and expansion cycles."
+      ]
+    },
+    "6bbb92e7af": {
+      "signal": "HEADWIND",
+      "insight": "Budget tax tweaks and SMSF curbs are altering commercial deal math and buyer appetite.",
+      "bullets": [
+        "Budget tax changes and SMSF curbs are reshaping investor interest in commercial property.",
+        "Regulatory tax shifts can slow transaction velocity and delay owner CapEx approvals.",
+        "Headwind lens: SMSF and tax tightening adds friction to small-commercial capital flows."
+      ]
+    },
+    "e3e264146e": {
+      "signal": "HEADWIND",
+      "insight": "Post-budget headwinds are squeezing multi-property owners, threatening fragmented resi portfolios.",
+      "bullets": [
+        "Post-budget analysis warns the era of holding multiple residential properties is fading.",
+        "Fewer multi-property landlords could trim small-portfolio property management seat growth.",
+        "Headwind lens: policy pressure on small landlords favors commercial and institutional focus."
+      ]
+    },
+    "1687f231b5": {
+      "signal": "MONEY",
+      "insight": "Downer won a 5-year Stockland FM mandate, reinforcing major REIT outsourcing to tier-1s.",
+      "bullets": [
+        "Downer EDI signed a five-year facilities management contract with property group Stockland.",
+        "Tier-1 REIT contracts require integrated vendor portals, ESG tracking, and asset telemetry.",
+        "Money lens: institutional landlords continue locking in multi-year FM partners at scale."
+      ]
+    },
+    "46cf3fb998": {
+      "signal": "TAILWIND",
+      "insight": "Capital is flowing into Australian healthcare real estate, a high-compliance FM vertical.",
+      "bullets": [
+        "Investors are increasingly targeting Australian healthcare real estate assets.",
+        "Healthcare buildings demand strict air-quality, sterilization, and compliance audit trails.",
+        "Tailwind lens: healthcare asset growth pulls demand toward compliance-grade FM software."
+      ]
+    },
+    "c9cfb66039": {
+      "signal": "ACTION",
+      "insight": "HVAC and FM peak bodies are uniting around retrofitting existing buildings for performance.",
+      "bullets": [
+        "AIRAH and FMA partnered to announce the Reshaping Existing Buildings Conference.",
+        "Joint HVAC-FM agendas spotlight retrofit workflows, energy efficiency, and commissioning.",
+        "Action lens: align product messaging with existing-building retrofit and decarbonization."
+      ]
+    },
+    "2c9f05534c": {
+      "signal": "ACTION",
+      "insight": "Councils are outsourcing specialized aquatic venues to compliance-focused operators.",
+      "bullets": [
+        "LeisureSafe won the Aquatic Facilities Management contract with Wattle Range Council.",
+        "Municipal aquatic sites require strict water-safety, plant, and public-liability workflows.",
+        "Action lens: specialist council venues value safety-first compliance tracking out of the box."
+      ]
+    },
+    "57012c8b8e": {
+      "signal": "ATTENTION",
+      "insight": "Retail investor interest in commercial property timing reflects shifting yield expectations.",
+      "bullets": [
+        "Money magazine examined timing considerations for entering commercial property investing.",
+        "New commercial buyers often prioritize predictable opex and preventive maintenance visibility.",
+        "Attention lens: yield-seeking buyers heighten scrutiny on building operating costs."
+      ]
+    },
+    "f13280d8d6": {
+      "signal": "MONEY",
+      "insight": "Secondary PPP stake sales show active infrastructure capital turnover in Australian social assets.",
+      "bullets": [
+        "White & Case advised on the divestment of three Australian social infrastructure PPP projects.",
+        "PPP handovers depend on clean lifecycle asset registers and long-term maintenance compliance.",
+        "Money lens: active secondary PPP trading rewards auditable, investor-grade asset data."
+      ]
+    },
+    "f3b9adad9b": {
+      "signal": "HEADWIND",
+      "insight": "APAC hotels see 2027 rate growth, but trailing profit confidence flags cost and opex pressure.",
+      "bullets": [
+        "JLL survey shows APAC hotel operators expect rate-led 2027 revenue gains, yet profit outlook lags.",
+        "Squeezed hospitality margins push operators toward energy, HVAC, and labor efficiency tech.",
+        "HEADWIND: Rising operating expenses threaten net profitability even as top-line room rates hold."
+      ]
+    },
+    "7847879559": {
+      "signal": "ACTION",
+      "insight": "Samsung wins Pune NCCS HVAC deal and signals broader India commercial cooling push.",
+      "bullets": [
+        "Samsung supplied HVAC systems to Pune's National Centre for Cell Science and plans expansion.",
+        "Precision life-sciences HVAC wins validate local manufacturing for specialized India verticals.",
+        "ACTION: FM buyers in labs and healthcare face fiercer OEM competition on connected HVAC."
+      ]
+    },
+    "59a4ab73aa": {
+      "signal": "ACTION",
+      "insight": "YYForce taps veteran COO Dr. Robin Leow to scale enterprise software and regional IFM contracts.",
+      "bullets": [
+        "YYForce named Dr. Robin Leow Group COO to lead enterprise software scaling and IFM growth.",
+        "Signals regional IFM players bundling workforce software directly into multi-country service bids.",
+        "ACTION: Track software-led IFM challengers pairing SaaS scaling with regional contract expansion."
+      ]
+    },
+    "383537d275": {
+      "signal": "ACTION",
+      "insight": "ACE Facility Management hires Preeti Aggarwal as VP to tighten ops and performance.",
+      "bullets": [
+        "ACE Facility Management appointed Preeti Aggarwal as VP of Operations & Business Performance.",
+        "Pairing operations with business performance signals pressure on SLA metrics and margin control.",
+        "ACTION: Indian FM operators are adding senior performance leaders to professionalize delivery."
+      ]
+    },
+    "4107e87bf3": {
+      "signal": "MONEY",
+      "insight": "Samsung eyes Modine acquisition to capture high-margin data centre thermal management demand.",
+      "bullets": [
+        "Bloomberg reports Samsung is in talks to acquire data centre cooling specialist Modine.",
+        "Major HVAC OEMs are buying specialized thermal tech as AI workloads strain facility cooling.",
+        "MONEY: M&A capital is flowing into mission-critical data centre cooling capabilities."
+      ]
+    },
+    "faeb78c196": {
+      "signal": "TAILWIND",
+      "insight": "Synopsys joins NUS tropical cooling consortium, bringing chip-level thermal simulation to FM.",
+      "bullets": [
+        "Synopsys entered the NUS-led tropical data centre cooling research consortium in Singapore.",
+        "Connects semiconductor and digital-twin modeling directly to tropical facility cooling design.",
+        "TAILWIND: R&D partnerships accelerate standardized high-efficiency cooling for hot climates."
+      ]
+    },
+    "3d6810bdea": {
+      "signal": "MONEY",
+      "insight": "Sunday PropTech expands into eastern India by acquiring an 89-room Kolkata hotel.",
+      "bullets": [
+        "Sunday PropTech acquired an 89-room hotel in Kolkata to enter eastern India's market.",
+        "PropTech-backed hospitality rollups bring centralized software to mid-market hotel ops.",
+        "MONEY: PropTech capital is acquiring physical hospitality assets in Tier-1 regional hubs."
+      ]
+    },
+    "5b7f756c3a": {
+      "signal": "TAILWIND",
+      "insight": "Aurum PropTech grew Q2 revenues 57% while integrating REA India's consumer platforms.",
+      "bullets": [
+        "Aurum PropTech posted 57% revenue growth in Q2 FY27 alongside ongoing REA India integration.",
+        "Demonstrates public-market appetite and scale economics for consolidated Indian proptech.",
+        "TAILWIND: Strong top-line momentum validates platform consolidation across India proptech."
+      ]
+    },
+    "a94ab06663": {
+      "signal": "ATTENTION",
+      "insight": "Singapore co-living operators are adapting layouts and services to shifting demographic demand.",
+      "bullets": [
+        "Singapore co-living operators are adjusting models around evolving lifestyle and tenant profiles.",
+        "Higher-turnover shared residential assets require automated access, billing, and resident ops.",
+        "ATTENTION: Residential FM software must support flexible, hospitality-style tenant workflows."
+      ]
+    },
+    "4b60bec039": {
+      "signal": "HEADWIND",
+      "insight": "63% of Asia data centres face water stress, prompting Singapore to tighten financing rules.",
+      "bullets": [
+        "Report flags 63% of Asian data centres under water stress as Singapore updates funding criteria.",
+        "Water-efficiency telemetry and non-evaporative cooling shift from ESG bonus to financing gate.",
+        "HEADWIND: Water scarcity and stricter green-finance hurdles raise capex for tropical operators."
+      ]
+    },
+    "02232ef9ea": {
+      "signal": "TAILWIND",
+      "insight": "Cold storage rents are forecast up 2%-4% annually to 2029, backing thermal asset upgrades.",
+      "bullets": [
+        "Market forecast sees cold storage rents growing 2% to 4% per year through 2029.",
+        "Sustained rent growth supports ROI for predictive refrigeration monitoring and energy controls.",
+        "TAILWIND: Strong industrial cold-chain economics give operators budget for uptime automation."
+      ]
+    },
+    "5a0e5603cf": {
+      "signal": "ACTION",
+      "insight": "Singapore's revised data centre financing rules force operators to prove water-efficient design.",
+      "bullets": [
+        "Singapore updated financing criteria for data centres amid widespread regional water stress.",
+        "FM platforms need auditable water-usage effectiveness metrics to unlock project capital.",
+        "ACTION: Operators must embed water metering and compliance reporting into facility specs."
+      ]
+    },
+    "7805b90dc9": {
+      "signal": "HEADWIND",
+      "insight": "JLL warns Singapore build costs may rise another 2.3%-3.3% in 2027, stretching capex budgets.",
+      "bullets": [
+        "JLL projects Singapore construction costs staying elevated and climbing 2.3% to 3.3% in 2027.",
+        "Higher new-build costs push asset owners to extend building lifecycles via predictive maintenance.",
+        "HEADWIND: Persistent capex inflation pressures retrofit ROI and FM vendor pricing."
+      ]
+    },
+    "7f5cd79d71": {
+      "signal": "TAILWIND",
+      "insight": "Synopsys enters Singapore's tropical data centre testbed to validate high-temp cooling tech.",
+      "bullets": [
+        "Chip-design software firm Synopsys joined Singapore's tropical data centre testbed program.",
+        "Adds physics-based simulation to live testbeds optimizing airflow and liquid cooling in humidity.",
+        "TAILWIND: Ecosystem testing de-risks next-gen thermal management before commercial rollout."
+      ]
+    },
+    "06ae9b1b69": {
+      "signal": "HEADWIND",
+      "insight": "JLL Malaysia flags tighter credit and higher borrowing costs as 2027 property headwinds.",
+      "bullets": [
+        "JLL Malaysia warns tighter loan approvals and higher debt costs will weigh on property in 2027.",
+        "Credit-constrained landlords defer discretionary capex and demand fast-payback opex software.",
+        "HEADWIND: Financing friction slows new commercial starts and tightens FM budget scrutiny."
+      ]
+    },
+    "06888862bf": {
+      "signal": "ATTENTION",
+      "insight": "Malaysia's data centre surge is straining local power and water infrastructure, per JLL.",
+      "bullets": [
+        "JLL Malaysia highlights resource strain from rapid data centre expansion across the market.",
+        "Power and water bottlenecks elevate the value of load-balancing BMS and efficiency software.",
+        "ATTENTION: Resource limits may pace hyperscale buildouts unless facility efficiency improves."
+      ]
+    },
+    "14f698ede5": {
+      "signal": "ACTION",
+      "insight": "SoftBank Robotics and SJ Group team up to deploy AI-driven robotics across FM workflows.",
+      "bullets": [
+        "SoftBank Robotics and SJ Group formed a partnership focused on AI facilities management.",
+        "Combines autonomous robotics with infrastructure consultancy to address labor shortages.",
+        "ACTION: FM software must orchestrate mixed fleets of robots, sensors, and human technicians."
+      ]
+    },
+    "aae7552f7c": {
+      "signal": "ACTION",
+      "insight": "Johnson Controls joins Singapore's tropical testbed to slash data centre cooling energy.",
+      "bullets": [
+        "Johnson Controls entered Singapore's tropical data centre testbed targeting lower cooling energy.",
+        "Incumbent BMS giant is validating tropical-climate controls to defend hyperscale market share.",
+        "ACTION: Expect commercial BMS updates tuned for higher operating temperatures and lower PUE."
+      ]
+    },
+    "001c2733f6": {
+      "signal": "HEADWIND",
+      "insight": "Thermal cooling is emerging as a primary operational hurdle in Malaysia's data centre buildout.",
+      "bullets": [
+        "Cooling capacity and efficiency have become central bottlenecks for Malaysia's data centre boom.",
+        "Tropical humidity and AI rack density create strong pull for liquid cooling and smart BMS.",
+        "HEADWIND: Heat-rejection constraints threaten uptime and operating margins for rapid builds."
+      ]
+    },
+    "b269fd431f": {
+      "signal": "TAILWIND",
+      "insight": "AI firms expanding in Singapore pushed prime office rents higher in Q3 2026.",
+      "bullets": [
+        "Singapore prime office rents rose in 3Q2026, driven by AI companies growing local footprints.",
+        "Tech tenants demand smart workplace experience, high-density power, and ESG telemetry.",
+        "TAILWIND: Rising prime occupancy restores landlord budgets for Grade-A building tech."
+      ]
+    },
+    "4aa0795a24": {
+      "signal": "TAILWIND",
+      "insight": "Singapore sets the first tropical liquid cooling standard, giving FM buyers clear specs.",
+      "bullets": [
+        "Singapore introduced the world's first liquid cooling standard tailored to tropical data centres.",
+        "Standardized benchmarks remove procurement friction for liquid-to-chip and warm-water loops.",
+        "TAILWIND: Regulatory clarity accelerates liquid cooling adoption across ASEAN facilities."
+      ]
+    },
+    "c468cb46f2": {
+      "signal": "MONEY",
+      "insight": "Wesco is scaling its data centre cooling supply footprint to capture thermal infrastructure spend.",
+      "bullets": [
+        "Distributor Wesco is expanding its capabilities and footprint in data centre cooling.",
+        "Supply-chain intermediaries are positioning around liquid cooling and thermal spares demand.",
+        "MONEY: Capital and inventory are shifting toward specialized mission-critical cooling gear."
+      ]
+    },
+    "6ca80e3e2a": {
+      "signal": "MONEY",
+      "insight": "Daikin strikes a strategic deal to expand its data centre cooling technology portfolio.",
+      "bullets": [
+        "HVAC major Daikin inked a deal aimed at advancing its data centre cooling offerings.",
+        "Global chiller OEMs are locking up thermal IP as commercial office HVAC growth slows.",
+        "MONEY: Dealmaking confirms data centres as the premier growth vertical for HVAC vendors."
+      ]
+    },
+    "53f3580f2b": {
+      "signal": "ATTENTION",
+      "insight": "Singapore energy platforms are re-architecting grid and facility power for sustainable AI loads.",
+      "bullets": [
+        "A Singapore platform is rethinking sustainable energy delivery for AI-era data centres.",
+        "Highlights tighter integration between grid renewables, storage, and facility load software.",
+        "ATTENTION: Energy orchestration is becoming core to mission-critical facility management."
+      ]
+    },
+    "70e9336298": {
+      "signal": "ATTENTION",
+      "insight": "Savills Singapore hires C&W Services veteran Christopher Loh to lead its FM business.",
+      "bullets": [
+        "Christopher Loh moved from C&W Services Singapore to head FM at Savills Singapore.",
+        "Senior leadership moves among Tier-1 CRE firms signal fierce competition for large IFM accounts.",
+        "ATTENTION: Watch Savills Singapore for refreshed FM delivery and tech vendor reviews."
+      ]
+    },
+    "7501665423": {
+      "signal": "ATTENTION",
+      "insight": "Singapore CRE brokerages shuffle leadership, with Savills appointing a new FM head.",
+      "bullets": [
+        "Knight Frank expanded Nicholas Keong's role while Savills tapped Christopher Loh to lead FM.",
+        "Executive transitions at major property consultancies often precede contract and tool refreshes.",
+        "ATTENTION: Account relationships in Singapore CRE-managed portfolios are actively shifting."
+      ]
+    },
+    "5566b4c649": {
+      "signal": "ATTENTION",
+      "insight": "JLL's 3Q2026 JTC industrial review signals steady institutional demand for Singapore space.",
+      "bullets": [
+        "JLL issued commentary analyzing Singapore's JTC 3Q2026 industrial property market report.",
+        "Industrial and business-park occupancy trends steer preventive maintenance and energy budgets.",
+        "ATTENTION: Monitor JTC industrial absorption as a leading indicator for SEA FM contracts."
+      ]
+    },
+    "8c86f91e17": {
+      "signal": "MONEY",
+      "insight": "Aboitiz Construction and Acciona form a joint venture to scale FM in the Philippines.",
+      "bullets": [
+        "Aboitiz Construction and Acciona launched a facilities management venture in the Philippines.",
+        "Pairs local construction access with global engineering O&M, raising the bar for Philippine FM.",
+        "MONEY: Cross-border JV capital is formalizing integrated FM across emerging ASEAN markets."
+      ]
+    },
+    "fb453ee31e": {
+      "signal": "ACTION",
+      "insight": "Aboitiz and ACCIONA formalize a dedicated FM JV to win institutional O&M contracts.",
+      "bullets": [
+        "Aboitiz and ACCIONA established a joint venture dedicated to facilities management services.",
+        "Construction-to-FM JVs create greenfield pipelines for CMMS and asset lifecycle software.",
+        "ACTION: Engage build-operate JVs early to embed FM software during asset handover."
+      ]
+    },
+    "997e017386": {
+      "signal": "TAILWIND",
+      "insight": "ACCIONA and Aboitiz's Philippine JV accelerates institutionalization of ASEAN FM.",
+      "bullets": [
+        "ACCIONA and Aboitiz Construction formally launched their Philippine FM joint venture.",
+        "Pairs Acciona's FM expertise with Aboitiz Construction's local Philippine project footprint.",
+        "TAILWIND: Emerging SEA markets are shifting from ad-hoc contractors to structured IFM."
+      ]
+    },
+    "6066e159f9": {
+      "signal": "TAILWIND",
+      "insight": "Singapore's FM industry charts its future roadmap around digital skills and service quality.",
+      "bullets": [
+        "Industry leaders gathered in Singapore to recognize top performers and map FM's future.",
+        "Sector alignment reinforces productivity, smart-FM adoption, and workforce upskilling.",
+        "TAILWIND: Coordinated industry roadmaps support enterprise budgets for FM modernization."
+      ]
+    },
+    "14b468caee": {
+      "signal": "ATTENTION",
+      "insight": "JLL Indonesia's Great Place to Work badge underscores talent retention focus in CRE/FM.",
+      "bullets": [
+        "JLL Indonesia received Great Place to Work certification for its local workplace culture.",
+        "Employer branding helps global FM operators attract scarce technical and site talent.",
+        "ATTENTION: Talent retention remains a differentiator as Indonesia's CRE market matures."
+      ]
+    },
+    "f201f75906": {
+      "signal": "MONEY",
+      "insight": "A S$70M Singapore freehold site launch highlights active capital deployment in prime land.",
+      "bullets": [
+        "A freehold hilltop site near Singapore's Greater Southern Waterfront launched for S$70 million.",
+        "Redevelopment of prime freehold parcels feeds medium-term demand for smart building specs.",
+        "MONEY: Selective S$70M+ land transactions show steady investor appetite in Singapore."
+      ]
+    },
+    "bc90bed557": {
+      "signal": "TAILWIND",
+      "insight": "Singapore CRE landlords are pivoting FM from reactive maintenance to tenant experience.",
+      "bullets": [
+        "Commercial real estate leaders in Singapore are reframing FM around occupant experience.",
+        "Shifts buyer priorities from cost-only work orders to workplace apps, IAQ, and service SLAs.",
+        "TAILWIND: Experience-led FM expands software spend beyond basic ticketing into UX tools."
+      ]
+    },
+    "92cfd5cd07": {
+      "signal": "TAILWIND",
+      "insight": "Singapore CBD office rents hit six straight growth years as vacancy nears nine-quarter low.",
+      "bullets": [
+        "JLL reports Singapore CBD office rents marked a sixth year of growth with tight vacancy.",
+        "High occupancy and rising rents sustain Grade-A landlord budgets for smart FM and ESG retrofits.",
+        "TAILWIND: Tight prime office fundamentals support strong CRE service and tech spending."
+      ]
+    },
+    "9c6cfec4d2": {
+      "signal": "ATTENTION",
+      "insight": "TCFM's Dharmvir Singh highlights the shift toward integrated facility management in India.",
+      "bullets": [
+        "TCFM leader Dharmvir Singh shared perspectives on India's integrated facility management market.",
+        "Highlights how Indian enterprises increasingly bundle hard and soft FM under single SLAs.",
+        "ATTENTION: Single-vendor IFM demand favors platforms uniting maintenance, soft services, and QA."
+      ]
+    },
+    "7c2f7900ae": {
+      "signal": "ACTION",
+      "insight": "KONE opens its first India Digital Experience Centre in Pune to sell AI building tech.",
+      "bullets": [
+        "KONE launched its first Digital Experience Centre in Pune featuring AI smart building tools.",
+        "Vertical transport OEMs are using experiential hubs to upsell predictive analytics and APIs.",
+        "ACTION: Expect faster enterprise adoption of AI elevator diagnostics in Indian commercial towers."
+      ]
+    },
+    "f5ec4ece5b": {
+      "signal": "ATTENTION",
+      "insight": "Carrier India leans on engineering credentials to defend commercial HVAC share.",
+      "bullets": [
+        "Carrier India is emphasizing engineering excellence in its local commercial brand positioning.",
+        "As Samsung and rivals expand Pune capacity, incumbents lean on reliability and service depth.",
+        "ATTENTION: Intensifying OEM rivalry in India HVAC gives FM buyers more leverage on SLAs."
+      ]
+    },
+    "a3cde48ec0": {
+      "signal": "MONEY",
+      "insight": "Aurum PropTech issues ₹458.06 Cr in shares to REA India to close Locon Solutions buyout.",
+      "bullets": [
+        "Aurum PropTech allotted ₹458.06 crore in equity to REA India for the Locon Solutions acquisition.",
+        "All-equity M&A preserves cash while concentrating India's digital real estate traffic.",
+        "MONEY: ₹458 Cr equity deal cements consolidation in Indian real estate technology."
+      ]
+    },
+    "bf010b3735": {
+      "signal": "MONEY",
+      "insight": "Samsung begins Pune production of AI data centre cooling gear to serve local hyperscalers.",
+      "bullets": [
+        "Samsung commenced manufacturing AI data centre cooling equipment at its Pune facility.",
+        "Localized production cuts import lead times for India's surging AI server infrastructure.",
+        "MONEY: Capex deployed into local manufacturing locks in domestic data centre cooling supply."
+      ]
+    },
+    "acffb27fa2": {
+      "signal": "ACTION",
+      "insight": "Samsung adds a FläktGroup HVAC plant in Pune, pairing European air tech with India scale.",
+      "bullets": [
+        "Samsung opened a new FläktGroup HVAC manufacturing facility in Pune to expand India output.",
+        "Combines FläktGroup's precision air-handling IP with Samsung's regional commercial footprint.",
+        "ACTION: FM specifiers gain localized access to enterprise-grade air and thermal equipment."
+      ]
+    },
+    "b5c7521009": {
+      "signal": "TAILWIND",
+      "insight": "Surging AI data centre builds in India are pulling global HVAC manufacturing onshore.",
+      "bullets": [
+        "Samsung expanded Indian HVAC manufacturing specifically to meet AI data centre demand.",
+        "AI rack heat densities require specialized cooling hardware built close to deployment hubs.",
+        "TAILWIND: India's data centre boom is creating a domestic ecosystem for critical-facilities FM."
+      ]
+    },
+    "5e5cf1f737": {
+      "signal": "ACTION",
+      "insight": "Samsung commissions a dedicated India HVAC line to capture domestic AI data centre orders.",
+      "bullets": [
+        "Samsung opened a new HVAC production line in India aimed at AI data centre customers.",
+        "Shorter domestic supply chains speed commissioning for Indian AI data centre campuses.",
+        "ACTION: Critical-facility operators should evaluate localized OEM service and spares SLAs."
+      ]
+    },
+    "a5739b5d02": {
+      "signal": "MONEY",
+      "insight": "Samsung doubles down on AI cooling capex with a dedicated Pune HVAC manufacturing plant.",
+      "bullets": [
+        "Samsung deepened its AI data centre cooling investment by launching an Indian HVAC plant.",
+        "Signals long-term OEM conviction in India's multi-gigawatt data centre capacity pipeline.",
+        "MONEY: Hardware giants are committing plant capex to India's thermal management boom."
+      ]
+    },
+    "ed3eb716fa": {
+      "signal": "TAILWIND",
+      "insight": "Pune's emergence as an AI cooling hub boosts domestic supply for Indian data centre FM.",
+      "bullets": [
+        "Samsung highlighted its new Pune FläktGroup plant as central to its AI cooling strategy.",
+        "Local FläktGroup engineering strengthens preventive maintenance and retrofit parts availability.",
+        "TAILWIND: Onshore HVAC production lowers lifecycle risk for India's mission-critical assets."
+      ]
+    },
+    "7b330a6f9e": {
+      "signal": "ACTION",
+      "insight": "Hitachi launches an AI-powered BuilMirai hub in India to localize smart building software.",
+      "bullets": [
+        "Hitachi opened an India hub for BuilMirai, its AI-powered smart building management platform.",
+        "Brings cloud BMS analytics, energy optimization, and elevator integration to Indian estates.",
+        "ACTION: FM software teams face direct competition from Hitachi's integrated AI building hub."
+      ]
+    },
+    "c6866f50f1": {
+      "signal": "MONEY",
+      "insight": "Aurum PropTech's Q1 net profit surged to ₹45 Cr, proving Indian proptech unit profitability.",
+      "bullets": [
+        "Aurum PropTech reported Q1 net profit jumping to Rs 45 crore alongside higher revenue.",
+        "Profitable growth gives Indian proptech consolidators currency for further SaaS acquisitions.",
+        "MONEY: Earnings proof strengthens capital backing for scaled India real estate software."
+      ]
+    },
+    "ea9aa9b2b5": {
+      "signal": "MONEY",
+      "insight": "Aurum PropTech moves to acquire Housing.com, consolidating India's digital property stack.",
+      "bullets": [
+        "Aurum PropTech announced plans to acquire major property portal Housing.com.",
+        "Unifies residential demand, brokerage workflows, and property services on one balance sheet.",
+        "MONEY: Domestic M&A is concentrating India's proptech distribution under Aurum."
+      ]
+    },
+    "22f84c545e": {
+      "signal": "MONEY",
+      "insight": "Aurum follows PropTiger with Housing.com buyout from REA, building a proptech rollup.",
+      "bullets": [
+        "Following its PropTiger deal, Aurum PropTech moved to buy Housing.com from REA Group.",
+        "Rollup strategy pairs transaction portals with downstream property and asset management tools.",
+        "MONEY: Multi-asset M&A reshapes competitive distribution across Indian proptech."
+      ]
+    },
+    "739908172e": {
+      "signal": "ACTION",
+      "insight": "Aurum uses an all-equity deal for Housing.com to scale reach without draining cash.",
+      "bullets": [
+        "Aurum PropTech acquired Housing.com via an all-equity transaction to expand its footprint.",
+        "Equity-funded consolidation lets domestic platforms add scale while preserving operating cash.",
+        "ACTION: PropTech vendors in India should assess partnership paths with the enlarged Aurum group."
+      ]
+    },
+    "e5fc990b51": {
+      "signal": "MONEY",
+      "insight": "Aurum's Rs 458 Cr share-swap for Housing.com's parent values scale in India proptech.",
+      "bullets": [
+        "Aurum PropTech agreed to acquire Housing.com's parent in a Rs 458 crore share-swap deal.",
+        "Sets a clear valuation marker for consolidated digital real estate ecosystems in India.",
+        "MONEY: Rs 458 Cr share-swap signals active domestic consolidation over foreign exits."
+      ]
+    },
+    "ddaa4f5b9b": {
+      "signal": "TAILWIND",
+      "insight": "LG expects India to remain #1 globally in AC volume as structural cooling demand surges.",
+      "bullets": [
+        "LG forecasts India will keep the top global spot in AC sales volume amid rising cooling demand.",
+        "Massive installed HVAC base creates recurring demand for servicing, energy tech, and PM contracts.",
+        "TAILWIND: Secular cooling growth underpins multi-year HVAC maintenance volume in India."
+      ]
+    },
+    "ebfd1bcb6a": {
+      "signal": "ACTION",
+      "insight": "Samsung completes a 6,500-unit Pune HVAC line, boosting commercial cooling supply in India.",
+      "bullets": [
+        "Samsung finished its Pune HVAC production line with an annual capacity of 6,500 units.",
+        "Dedicated local HVAC output shortens equipment delivery cycles for Indian facilities.",
+        "ACTION: Operators can tap faster local lead times for commercial HVAC replacements."
+      ]
+    },
+    "8a99d31762": {
+      "signal": "HEADWIND",
+      "insight": "Opendoor shutters its India hub and cuts 250 roles, contrasting with local proptech M&A.",
+      "bullets": [
+        "US-based Opendoor closed its India operations and laid off 250 employees.",
+        "US residential proptech retrenchment frees engineering talent while tightening offshore budgets.",
+        "HEADWIND: Foreign proptech pullbacks underscore macro caution in US-exposed tech centers."
+      ]
+    },
+    "503f0632e6": {
+      "signal": "TAILWIND",
+      "insight": "Data-led proptech is shifting Indian CRE advisory from brokerage toward asset intelligence.",
+      "bullets": [
+        "Industry commentary shows PropTech and data strategy transforming India's real estate advisory.",
+        "Institutional landlords increasingly expect analytics-backed portfolio and FM benchmarks.",
+        "TAILWIND: Data-literate CRE buyers create pull for connected FM and portfolio telemetry."
+      ]
+    }
+  }
+}
