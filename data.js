@@ -1,8 +1,8 @@
 window.FM_DATA = {
   "masthead": "The FM Times",
-  "day": "Thu, Dec 31, 2026",
+  "day": "Fri, Jan 1, 2027",
   "edition": "Global English Edition",
-  "updated": "Dec 31, 23:21 UTC",
+  "updated": "Jan 1, 06:13 UTC",
   "colophon": "The FM Times · Global English-speaking facilities management broadsheet covering US, Canada, UK & Ireland, English-business Europe, UAE/GCC, India, Australia & New Zealand, Singapore, and South Africa (excluding China & Japan). All news links come directly from live publisher RSS feeds and auto-refresh every 6 hours via GitHub Actions.",
   "filters": [
     {
@@ -1882,23 +1882,23 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "f9fac50218",
+            "id": "5f9553166d",
             "region": "MIDDLE EAST",
-            "signal": "MONEY",
+            "signal": "ATTENTION",
             "access": "locked",
             "kicker": "MIDDLE EAST",
-            "title": "Saudi, Qatar Add District Cooling Assets to Gulf Deals Pipeline",
-            "insight": "Saudi and Qatar monetize cooling plants, creating an active Gulf M&A pipeline.",
-            "summary": "Reported by Bloomberg.com on Jun 18, 2026.",
+            "title": "LG Multi V Offers Reliable Cooling for Fitness Facilities in Saudi Arabia",
+            "insight": "Signal via LG — click to inspect source & wire context.",
+            "summary": "Reported by LG on Mar 10, 2026.",
             "bullets": [
-              "Saudi Arabia and Qatar added district cooling assets to the Gulf deals pipeline.",
-              "Asset privatization pushes new private owners to optimize plant ops and margins.",
-              "Money: Gulf cooling M&A drives demand for lifecycle asset performance software."
+              "Region & Wire: MIDDLE EAST via LG (Mar 10, 2026)",
+              "Source excerpt: Reported by LG on Mar 10, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Bloomberg.com · Jun 18, 2026",
-            "publisher": "Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZU5pOS1LMjdVVDZ4aGZyUjhuUk5RQkFrLWxlWnlPbUVoUkc4OFpBN1JfRnBYaGdaZURfc1RjMFp1NzRfaHhXYW03OVJycm5LTTZhalpraEw0c0U0TGhFd0hNV2xGYnZrUTVUcUlIS29GTmlsRmRSNHdVYmVSV2h0aXJ2bXRNWG1kYlZySm9fYjNpNEgzZS1sckFrTXdtXzNITkZ1RFFkZTRULWRROGdfRWNSdw?oc=5",
-            "analyzed": true
+            "source": "LG · Mar 10, 2026",
+            "publisher": "LG",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbGcyS3lhQUxHbHgydkc2bU1IZmVCY2FLYzdoZzBOWGZpYXF2NzgtdXlEdER6dm1DQ3pKT1I1dzBKam1XTWRUVXI1a0RPTnJIaUt5am9MLU04bjZJbUNSMFNFQW1hNlBsbVVKSlpKZ1R4cnU2eUlQYUN4bFcyX3p5QWNBM0hnSXJQZHRpZml6QTdnMDN4X1MxV09sSHJGNDlEaDFiNkxIRmczam5rSGZBQ0tmdjJmYTRIUWdsaDBoY3Rad0laaFRnZnNOUG1NbHc?oc=5",
+            "analyzed": false
           },
           {
             "id": "11e271aaec",
@@ -2275,6 +2275,25 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
+            "id": "03bd0e86be",
+            "region": "AUSTRALIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "prefabAUS WA event examines housing delivery at scale",
+            "insight": "Signal via Built Offsite — click to inspect source & wire context.",
+            "summary": "Reported by Built Offsite on Dec 4, 2026.",
+            "bullets": [
+              "Region & Wire: AUSTRALIA via Built Offsite (Dec 4, 2026)",
+              "Source excerpt: Reported by Built Offsite on Dec 4, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Built Offsite · Dec 4, 2026",
+            "publisher": "Built Offsite",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTVyT2dYOHRMakljNkgyWEQ2N255WmpMbC04eC11a0tBRlJsNU1hQ0xNRTFSN0ZjUG1JMzRabUNHeXZ3UFM0aERKb29aOFJTMzhHeFRiVjE0Y2g3R2hxUVdZYi1YNEtiNUxfOThpVWlUT1hEVkd3TFFPWUlPbWtEaTVQMW5iQmJURGpwNy11Sm44eGM?oc=5",
+            "analyzed": false
+          },
+          {
             "id": "b79181360f",
             "region": "AUSTRALIA",
             "signal": "ATTENTION",
@@ -2330,25 +2349,6 @@ window.FM_DATA = {
             "publisher": "CFOtech Australia",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1I5N0pOMnBvZnMxczlYekUzeElIRy1laENXMjk5VGNfRm1Yb3dnZWdQYVpadW1tQ1pMS2g4V0hrb2JzV25qUzRDYUpUNW9pb0JRVmlOQjRMX0k0MG1ib0dUOEVZQ1BSWmFnbWVxcy1XSU1GbExvTC0yNEhqbTBWdk1PUkVPdXozYnZKX3p3WDE1SVBIMnVpUVU4ZGJYVDFpVDRQVlpnZzhJQQ?oc=5",
             "analyzed": false
-          },
-          {
-            "id": "23984728a9",
-            "region": "AUSTRALIA",
-            "signal": "TAILWIND",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "Daikin opens Perth HVAC warehouse to support Australian manufacturing ops",
-            "insight": "Daikin is localizing WA HVAC stock in Perth, tightening equipment and parts supply chains.",
-            "summary": "Reported by Australian Manufacturing on Nov 30, 2026.",
-            "bullets": [
-              "Daikin opened a Perth HVAC warehouse to back its Australian manufacturing operations.",
-              "Faster regional parts access reduces HVAC repair turnaround times for WA facility teams.",
-              "Tailwind lens: OEM supply localization boosts uptime and preventive maintenance execution."
-            ],
-            "source": "Australian Manufacturing · Nov 30, 2026",
-            "publisher": "Australian Manufacturing",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1cycDBOUlBsQmI5RjRCTkNPSFN6ZkQyTEtEbno4R2Rqa0p2V1NJTVA1RU9sOXY2TzJkUVBLdkRyNFIyZkE5aXRYT0s2RmY0SFg0S0dJQ1FSRnZ0U0NBVzJyZTIzdk5jUndzMWVjQ3BITTJaOHV4WXN2NDlFUVBRVkxmeEFJc0ZTWERqSzVqNXZVRFQ2dFlPb1RmNGJMd0xRMGtLV0lRekdoeTREY0dlZkJfOXF4Z3gt?oc=5",
-            "analyzed": true
           }
         ],
         "centerHeader": "LEAD SIGNAL · AUSTRALIA",
@@ -2373,6 +2373,25 @@ window.FM_DATA = {
         },
         "centerList": [
           {
+            "id": "23984728a9",
+            "region": "AUSTRALIA",
+            "signal": "TAILWIND",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "Daikin opens Perth HVAC warehouse to support Australian manufacturing ops",
+            "insight": "Daikin is localizing WA HVAC stock in Perth, tightening equipment and parts supply chains.",
+            "summary": "Reported by Australian Manufacturing on Nov 30, 2026.",
+            "bullets": [
+              "Daikin opened a Perth HVAC warehouse to back its Australian manufacturing operations.",
+              "Faster regional parts access reduces HVAC repair turnaround times for WA facility teams.",
+              "Tailwind lens: OEM supply localization boosts uptime and preventive maintenance execution."
+            ],
+            "source": "Australian Manufacturing · Nov 30, 2026",
+            "publisher": "Australian Manufacturing",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1cycDBOUlBsQmI5RjRCTkNPSFN6ZkQyTEtEbno4R2Rqa0p2V1NJTVA1RU9sOXY2TzJkUVBLdkRyNFIyZkE5aXRYT0s2RmY0SFg0S0dJQ1FSRnZ0U0NBVzJyZTIzdk5jUndzMWVjQ3BITTJaOHV4WXN2NDlFUVBRVkxmeEFJc0ZTWERqSzVqNXZVRFQ2dFlPb1RmNGJMd0xRMGtLV0lRekdoeTREY0dlZkJfOXF4Z3gt?oc=5",
+            "analyzed": true
+          },
+          {
             "id": "8b55437e1a",
             "region": "AUSTRALIA",
             "signal": "TAILWIND",
@@ -2390,7 +2409,10 @@ window.FM_DATA = {
             "publisher": "Logistics Magazine - Australia",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVlYRFdGQllxcm96UmdLV0cxZUhLZG5nOUNSemNMQlUyVk1WeFZaQ1hfNklMcUhtbmdIZmw5bmRlcV9TNnVyVFRqdWtTM1N3SFVRNzNpX0tlcVFIOHk2QmpRQkVSMl9ZRWJJZlZFZU9JT1Z2anBxWE9FQXdXQU95R0RMS3NZRkpFNUlmYXBPbWlDSFh1MmdsbjNRdERQM2FvZkZLT3Q2Y0g?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "rightHeader": "AUSTRALIA · BUILDINGS & OPS",
+        "rightList": [
           {
             "id": "beaa09cd69",
             "region": "AUSTRALIA",
@@ -2409,10 +2431,7 @@ window.FM_DATA = {
             "publisher": "Climate Control News",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkk1VmtWcUdtdzNYZ2RrTVJRMmljMlc1QVZpQ0YxbFk2RUNvNVU5SExWSmFkdTN0aEdQLVFGZWF5Q3dscDJkT2x5N2M4RjNiSTJ5eDE5elIwWkdTQ0lmSThCSDJHbjNsb2NRU0QycC1MNmMtejJJTkhSN0JiTmdPRjlEN3d2MW8?oc=5",
             "analyzed": true
-          }
-        ],
-        "rightHeader": "AUSTRALIA · BUILDINGS & OPS",
-        "rightList": [
+          },
           {
             "id": "324517fd82",
             "region": "AUSTRALIA",
@@ -2469,25 +2488,6 @@ window.FM_DATA = {
             "publisher": "JLL",
             "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORS11eklvVDRtcERySXhHMkRjR1lCNWlFd1dPT002ejdYOWxONWV6UjNHZngzcHJLMzNjcU45VVN6MW9kai1icnBsWFloR0xmZjhpYWhoRlAzS2swMUdibnBxOVViWUNRSzc5MzFEVGJoUTJXeUNFZ2xQZEVmZENaalpoc1Z4a0RvbGhOU2NKTWpkUHJReU9hb1o3b2JhRUZ6VFdyM3BFR1lCYnAwSUhFVEE0S1V5UEdUaEhIVlUtNGRGUVc0czU2U2d1Vng?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "a2f875ea07",
-            "region": "AUSTRALIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "City Facilities Management secures decade-long Coles deal",
-            "insight": "Signal via HVAC&R News — click to inspect source & wire context.",
-            "summary": "Reported by HVAC&R News on Oct 14, 2026.",
-            "bullets": [
-              "Region & Wire: AUSTRALIA via HVAC&R News (Oct 14, 2026)",
-              "Source excerpt: Reported by HVAC&R News on Oct 14, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "HVAC&R News · Oct 14, 2026",
-            "publisher": "HVAC&R News",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFpZMjE0N08wLXotZVFRWW5zeWswOGNpUnpsbEtCZ0g5cGxlUUptRWJvaW9FbTBBSy1hNGZPeGFwdXdybGRqQVc4dmtjQzRfUThNQnAtc3dMQVZzdmZJNFpsdUdDTFBFUjNvcTZPMktaZElJNlpDTG02M3FoeHJhVTNFU2QtejM0Y2FsS2Rub0FjZjZUNW5R?oc=5",
-            "analyzed": false
           }
         ]
       },
@@ -2515,25 +2515,6 @@ window.FM_DATA = {
         },
         "col2": [
           {
-            "id": "63d6bcdfc8",
-            "region": "AUSTRALIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "AUSTRALIA",
-            "title": "REA Group Agrees To Housing.com Divestment To Aurum Proptech",
-            "insight": "Signal via Property Portal Watch — click to inspect source & wire context.",
-            "summary": "Reported by Property Portal Watch on Jul 16, 2026.",
-            "bullets": [
-              "Region & Wire: AUSTRALIA via Property Portal Watch (Jul 16, 2026)",
-              "Source excerpt: Reported by Property Portal Watch on Jul 16, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "Property Portal Watch · Jul 16, 2026",
-            "publisher": "Property Portal Watch",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejRvb2l4Y0x4bjFkNGhnUnJaM0xSY1BHbGtfYllweGExVHItRWluYkNacjZPaGV4OWQzdnhyNlpYWkxxbDRMUUN1N2lqSlNyYXFtRUQ3cm1mYm5qUWRBWFJ5SFU0MkNqbmE0OVdySDNVbWJNWU14dzZQYmVNc0RUcVFrR2Z5TDlibHBIaGI0bUNnWUl3TzJBck90QzdZazN4aWt5RkpsZ0w?oc=5",
-            "analyzed": false
-          },
-          {
             "id": "17ae4ae8eb",
             "region": "AUSTRALIA",
             "signal": "HEADWIND",
@@ -2551,9 +2532,7 @@ window.FM_DATA = {
             "publisher": "Elite Agent",
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcV9oUVAzRmRPRTB1ZUpWYU02RnBwbTVSekZ0QWJiYzFwNml2NUZJX1hQb2xNRE5WTUJ0LXdQemFzN0JBUHBIcTRhOWNJY0h2cjNrR3NUUXBRbDRjbW1YdkVjaERQSXJFVFlRV25ZWkM3VTRseEtvOVhweWVtWlZQc3V5OUJoRWZzQ0hfWGlB?oc=5",
             "analyzed": true
-          }
-        ],
-        "col3": [
+          },
           {
             "id": "6739af1e3f",
             "region": "AUSTRALIA",
@@ -2572,7 +2551,9 @@ window.FM_DATA = {
             "publisher": "Inside Construction",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUt4U1M1alEtUkZUTnBUZW5VZEhUdUhCSzQtRVUxWVFKYVZhZlcxMHN2TnRzbHFrSXJuck4xY0F6REd3aVhLdEV2X0FjdXNqejhqN01MamdMRURvSXphempoeEFob0JueEFrclJOSzBKV01GaGxFdFFEcjZMVHZQcGp2THprOFJLdjlxbTBrSWtycWNUWHFzRkcxcWZvTWlm?oc=5",
             "analyzed": false
-          },
+          }
+        ],
+        "col3": [
           {
             "id": "b12d9e4987",
             "region": "AUSTRALIA",
@@ -2591,9 +2572,7 @@ window.FM_DATA = {
             "publisher": "Elite Agent",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanZ3WGkwTTY5ejV4bUNaYVk5VHN3bGQ3OXB3dkw2ZWdVNG50MmxmaDlSOVBwMld6Z2lnZDhqa0VjRVV6V2p1dlZIM1liVHRhN3g4ZkVCZnpJc09oLXJCbVlzeTBvU0lpMWk2a2JfUUVwd3NQWWlWeE90RzVleGY5c2Y0QzdKYV9fYU9XdEJoM3V2MmFWOVlrREJ3?oc=5",
             "analyzed": true
-          }
-        ],
-        "ycWatch": [
+          },
           {
             "id": "63874b0d37",
             "region": "AUSTRALIA",
@@ -2612,6 +2591,27 @@ window.FM_DATA = {
             "publisher": "Microsoft Source",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXpZOTM4anQ1ejVDV3hrZFVXaXRGbm55SG9sZHFwU2VLa29PNXU1VHJNOHFJMTd0T21LNjF4aDhGazFVR0dKb2JrSkNPMG8xLTJ5WVdFNm41MUhmX1RiVkVCNGUycFpOdGZ1dVIyd2FDQmVlbmpwT1hWUDBsQ1V3LUVqNkRNUVk2YlRONG4wSG9naUozYmNqZGFUZk5GTEtBamZXRW5PX2hKRE9sTzFsT3Izcmg?oc=5",
             "analyzed": true
+          }
+        ],
+        "ycWatch": [
+          {
+            "id": "a2f875ea07",
+            "region": "AUSTRALIA",
+            "signal": "MONEY",
+            "access": "open",
+            "kicker": "AUSTRALIA",
+            "title": "City Facilities Management secures decade-long Coles deal",
+            "insight": "Signal via HVAC&R News — click to inspect source & wire context.",
+            "summary": "Reported by HVAC&R News on Oct 14, 2026.",
+            "bullets": [
+              "Region & Wire: AUSTRALIA via HVAC&R News (Oct 14, 2026)",
+              "Source excerpt: Reported by HVAC&R News on Oct 14, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "HVAC&R News · Oct 14, 2026",
+            "publisher": "HVAC&R News",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFpZMjE0N08wLXotZVFRWW5zeWswOGNpUnpsbEtCZ0g5cGxlUUptRWJvaW9FbTBBSy1hNGZPeGFwdXdybGRqQVc4dmtjQzRfUThNQnAtc3dMQVZzdmZJNFpsdUdDTFBFUjNvcTZPMktaZElJNlpDTG02M3FoeHJhVTNFU2QtejM0Y2FsS2Rub0FjZjZUNW5R?oc=5",
+            "analyzed": false
           },
           {
             "id": "23c7c4c5a1",
@@ -2715,23 +2715,23 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "5502b004b2",
+            "id": "ebd9453f0d",
             "region": "AUSTRALIA",
-            "signal": "TAILWIND",
+            "signal": "MONEY",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "Australia & New Zealand property markets stay resilient",
-            "insight": "Resilient ANZ property fundamentals are protecting operating budgets and asset tech spend.",
-            "summary": "Reported by IT Brief Australia on Jun 29, 2026.",
+            "title": "Aussie landlords urged to consider 'misunderstood' way to invest after negative gearing change",
+            "insight": "Signal via Yahoo Finance Australia — click to inspect source & wire context.",
+            "summary": "Reported by Yahoo Finance Australia on Jul 25, 2026.",
             "bullets": [
-              "Coverage reports that Australia and New Zealand property markets remain resilient.",
-              "Steady occupancy and valuations reduce the risk of sudden commercial maintenance cuts.",
-              "Tailwind lens: macro resilience in ANZ supports steady SaaS renewal and expansion cycles."
+              "Region & Wire: AUSTRALIA via Yahoo Finance Australia (Jul 25, 2026)",
+              "Source excerpt: Reported by Yahoo Finance Australia on Jul 25, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "IT Brief Australia · Jun 29, 2026",
-            "publisher": "IT Brief Australia",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRldaMmh2VkFOVmtJc2tSaVhXMTA4bzdFbW9ZbUZfT0pSbEJZY2ZfN21CT21YVkZWVWtvV1VfT3N6YU9GNzJYTHJ6Uzl6LVB3QnJSTldyUnBfeEhSajF2cUNVU3FjbzJZUGNGdDVXcUFHTDZiQ3pQbUc1U0JqZ3hqQXBadzN1UlZfNXc?oc=5",
-            "analyzed": true
+            "source": "Yahoo Finance Australia · Jul 25, 2026",
+            "publisher": "Yahoo Finance Australia",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXRScS1NbERiaG90VG9iQVd4WGdvMVllbldSbDhDdVdDUUdQSHdvT3NkZWx1eUxvMEYySWxCbDBQQVhwbGlxWGIyNjhHZU1kcFBkbDkxNEl6R0Z0cDFKd1lyQzR1ZUZyWUR6WUpJcmZFdnRKcUo4ck1fejVzdGp5Z3V6RVlaR3l5Ynh3OG5DZ1RSMXhHeGx1U0tXWE1vVTR4OGN2a0VheHJmemZ5UnVKZlBrMGZycW5XQkc1Snl4dUFfdUIyZ2c0anlybnlRV0ZqTHBJOHVMaXk?oc=5",
+            "analyzed": false
           }
         ],
         "side": [
@@ -2814,23 +2814,23 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
-            "id": "287370631a",
+            "id": "1687f231b5",
             "region": "AUSTRALIA",
-            "signal": "ATTENTION",
+            "signal": "MONEY",
             "access": "open",
             "kicker": "AUSTRALIA",
-            "title": "Why Australia's industrial property sector is impossible to ignore",
-            "insight": "Signal via Australian Property Investor Magazine — click to inspect source & wire context.",
-            "summary": "Reported by Australian Property Investor Magazine on Mar 18, 2026.",
+            "title": "Downer EDI signs five-year facilities management contract with Stockland",
+            "insight": "Downer won a 5-year Stockland FM mandate, reinforcing major REIT outsourcing to tier-1s.",
+            "summary": "Reported by Capital Brief on Mar 24, 2026.",
             "bullets": [
-              "Region & Wire: AUSTRALIA via Australian Property Investor Magazine (Mar 18, 2026)",
-              "Source excerpt: Reported by Australian Property Investor Magazine on Mar 18, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+              "Downer EDI signed a five-year facilities management contract with property group Stockland.",
+              "Tier-1 REIT contracts require integrated vendor portals, ESG tracking, and asset telemetry.",
+              "Money lens: institutional landlords continue locking in multi-year FM partners at scale."
             ],
-            "source": "Australian Property Investor Magazine · Mar 18, 2026",
-            "publisher": "Australian Property Investor Magazine",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEw5eDFGYmtsclpjNGdsX0VRRFZvVEFsN0JrNmhkVldiUDhiT0diekFSY0pqSDA0U0xpbm9FNTM4RlUzTGxiZ29mUlFjbjRwdGxEMzVpQ0RrTTBYTkRNS003NmVtQUhwZkhlV2NfSWRselRUbjN1U1c0WTB5T1hTYWV4V3lQRjNLcWRmWE1HenZzT2J1ejFZcXFlWmEyaHgzQUVQMVZoVVpUbjg1aHc?oc=5",
-            "analyzed": false
+            "source": "Capital Brief · Mar 24, 2026",
+            "publisher": "Capital Brief",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM3FDZTV6WVllUVN2MWV3STZDNi1DNXZNSFBtRG9CTHpPVzA2ZTR0YXFUQU90TXVTQUFMRnU0NnVWdEQ4aUwyLTdLNGlVcG1xUmxTZ0JmZTEyb1FIcHRENGJZVzZYZWVwbFNGb2dlVGItd1lQdG1zWDlqTzZZNk5RQm1xQmtSdnhLQVF0b19uWVEycWN0cWFYMjhsdi1CS2lXSkZxNVlCdlBkNEJ1d08xQ0N2SXltdnBzRnJGVVFwMGgzdWYyZjRlSUdSXzFpSHFMdTlEa2dlTlBzY1ZXV1hOSktn?oc=5",
+            "analyzed": true
           },
           {
             "id": "46cf3fb998",
@@ -3227,44 +3227,65 @@ window.FM_DATA = {
         "title": "AI, Capital & Startups",
         "subtitle": "South East Asia · where money and technical attention are moving",
         "lead": {
-          "id": "aae7552f7c",
+          "id": "e7cbdf610e",
           "region": "SOUTH EAST ASIA",
-          "signal": "ACTION",
+          "signal": "ATTENTION",
           "access": "open",
           "kicker": "SOUTH EAST ASIA",
-          "title": "Johnson Controls joins Singapore tropical data centre testbed to cut cooling energy use",
-          "insight": "Johnson Controls joins Singapore's tropical testbed to slash data centre cooling energy.",
-          "summary": "Reported by Data Centre Solutions on Sep 28, 2026.",
+          "title": "Equinix Opens AI Data Centre in Singapore",
+          "insight": "Signal via Data Centre Magazine — click to inspect source & wire context.",
+          "summary": "Reported by Data Centre Magazine on Nov 8, 2026.",
           "bullets": [
-            "Johnson Controls entered Singapore's tropical data centre testbed targeting lower cooling energy.",
-            "Incumbent BMS giant is validating tropical-climate controls to defend hyperscale market share.",
-            "ACTION: Expect commercial BMS updates tuned for higher operating temperatures and lower PUE."
+            "Region & Wire: SOUTH EAST ASIA via Data Centre Magazine (Nov 8, 2026)",
+            "Source excerpt: Reported by Data Centre Magazine on Nov 8, 2026.",
+            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
           ],
-          "source": "Data Centre Solutions · Sep 28, 2026",
-          "publisher": "Data Centre Solutions",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWFrRy1CY1lNZnJ1ejUtajZaS1Q2dW5QdU5qU1RyZHlmT2cybG1zYkRuQ09BTkxSamd4R1Q4ZURhbFpYTFpNVG0tejJ5WjJ2SHRodWx6NHJHWl9XdXRjamFYT09aOVo0N09QV0tZNklHUkFlZjRNblBheDRNcEFhM1hiX0M3U3NYRmtBbDBadFpHSk5rdW1jUHlkOUo3RldSRERyWWZFZVQzY0dOUTRxUHM1YURtOUJ1Y2MzZkY2eEpiQ0JGSUE?oc=5",
-          "analyzed": true
+          "source": "Data Centre Magazine · Nov 8, 2026",
+          "publisher": "Data Centre Magazine",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVEZQdnJaSXdzanFJOV9ISkpacnNZTE5lSmdHRzVBTlpvckhPT0hCRjNaUmZSY1N3RG5lTGx0VlJ0QnhpOUNLNWZMdzlJajAtUjBTRXJKUXoyb0NYSWZNVjNvdXlYWEVYVU1jX3E3VWtweGIyeS1ITHFKZkJ3bkVnclNuYw?oc=5",
+          "analyzed": false
         },
         "col2": [
           {
-            "id": "b1d4ea1272",
+            "id": "aae7552f7c",
+            "region": "SOUTH EAST ASIA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Johnson Controls joins Singapore tropical data centre testbed to cut cooling energy use",
+            "insight": "Johnson Controls joins Singapore's tropical testbed to slash data centre cooling energy.",
+            "summary": "Reported by Data Centre Solutions on Sep 28, 2026.",
+            "bullets": [
+              "Johnson Controls entered Singapore's tropical data centre testbed targeting lower cooling energy.",
+              "Incumbent BMS giant is validating tropical-climate controls to defend hyperscale market share.",
+              "ACTION: Expect commercial BMS updates tuned for higher operating temperatures and lower PUE."
+            ],
+            "source": "Data Centre Solutions · Sep 28, 2026",
+            "publisher": "Data Centre Solutions",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWFrRy1CY1lNZnJ1ejUtajZaS1Q2dW5QdU5qU1RyZHlmT2cybG1zYkRuQ09BTkxSamd4R1Q4ZURhbFpYTFpNVG0tejJ5WjJ2SHRodWx6NHJHWl9XdXRjamFYT09aOVo0N09QV0tZNklHUkFlZjRNblBheDRNcEFhM1hiX0M3U3NYRmtBbDBadFpHSk5rdW1jUHlkOUo3RldSRERyWWZFZVQzY0dOUTRxUHM1YURtOUJ1Y2MzZkY2eEpiQ0JGSUE?oc=5",
+            "analyzed": true
+          },
+          {
+            "id": "325ed51f12",
             "region": "SOUTH EAST ASIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "SOUTH EAST ASIA",
-            "title": "Johnson Controls joins Singapore AI data centre testbed",
-            "insight": "Signal via DataCenterNews Asia Pacific — click to inspect source & wire context.",
-            "summary": "Reported by DataCenterNews Asia Pacific on Sep 28, 2026.",
+            "title": "Singapore faces hot, humid conditions for more than 85% of the year; it has introduced a liquid-cooling s",
+            "insight": "Signal via The Times of India — click to inspect source & wire context.",
+            "summary": "Reported by The Times of India on Sep 26, 2026.",
             "bullets": [
-              "Region & Wire: SOUTH EAST ASIA via DataCenterNews Asia Pacific (Sep 28, 2026)",
-              "Source excerpt: Reported by DataCenterNews Asia Pacific on Sep 28, 2026.",
+              "Region & Wire: SOUTH EAST ASIA via The Times of India (Sep 26, 2026)",
+              "Source excerpt: Reported by The Times of India on Sep 26, 2026.",
               "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "DataCenterNews Asia Pacific · Sep 28, 2026",
-            "publisher": "DataCenterNews Asia Pacific",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZxQ1ZhdmJmVWo5SUVndWl0cUc4cFRhYklpMWJ0X1h4QWhCNmNxM3lVZ0FxeC1vZzRNU3RvWkh4d1RXNl8xWEItalBWdDA4ZkNUU09VOFFMU3NNVWVMSjlvOGpNZnpOR2pqSzNHZjd0V3dTUHU1ME9rRW9EbVpUcWMtQ0VOMlQ0cUwxSl9pNmxTekk?oc=5",
+            "source": "The Times of India · Sep 26, 2026",
+            "publisher": "The Times of India",
+            "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSmdXWndNc0NRVTBDVi1JUWwxNUhJOEthbVZDeGY0N3I1WjVzZ2lyWG1NbUJjdFR1Ri04M0lrMUdNcTU5ek4xdWVoaWFRUkFzNkx5WFU5UHpSMjVwSXZrVG5sdEVidGVJT2dQU0hLZkM3MmZSbGc4Vy1JamMyZlFUNHFVSnVyMnVfc3VPeDhyY3Z5czhidGtrRlQ2RXhRa1MzYkl1S09uZUpIalQtYndLUUc5YW5kOGhDN2VpaUxMMEFxOUU3dThySlNJRnlJTVlKUVJwYUU5NGJmS3JWRVludHpTZm5xY0IzQzZrcU11VjlJWDRFSFIxc3JNajc3Y1pJY0FPQWtnY0NHenRpeXlXc1RnQ1ItOTE1R2F3emVTa1d2V2VXSjA3YTRxM2FzMGROblHSAbcCQVVfeXFMTTB4blNyOGlqT2NPQUZLSXJWZWM4SW1QelVRXzB6SDNNMmxrS2E4T3dJZ1MyMFdETlNRR3N1akwtRUUyS0ZxUDJwS2RCNlcxdGIzR2R1VVFfWjFpVTdWU0xGLXlsSU5SMDM0MFpJZ2E3WElPY19PUmVTTnZfNkpkT19BYUVGdlNPTlhjZ0I4dmRjY2pyMXItZ3AyZVhWNGdZOTA1OG54VklhRFhpYVRGZTJZMEZLaDNiS1ZGWjRpQjVFNmpVeFlTaHNDU2lZZWZTZEdZcEtManZGVWcxT0hWYklkUzNIUFZNSmpSOVpUSmhDNlNvVzdrLUI5dHZsNmktT0ZsVlRxQnBtTFk3ZU1Gcm9ka2w5Q0FBbTVGbllvNUp2UHpvaTJwQXlWLTR6bjRnZjF1VkQwQWM?oc=5",
             "analyzed": false
-          },
+          }
+        ],
+        "col3": [
           {
             "id": "4aa0795a24",
             "region": "SOUTH EAST ASIA",
@@ -3283,9 +3304,7 @@ window.FM_DATA = {
             "publisher": "Techgoondu",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjdYTDI5d0llVnk0RVA4aDN0S2FIOHhldDc4djFLNlVwbTd0UEVVaXdsc1Bvci1RcFNRRUJwODZTaWNOOG1HUUxoMjlmUHNac2t1U3NGX0tYaDQzQUwtckxXWVNfdEZVZDdqcU1tNzNvdjJDYkNELUo2M1MxVmpBempVajRJaU5iU19ITUlxU2RjenVYV1lNYndwSnd5MG0tQWVvQ1FGb3dzVzFYazZ6Yjlua0s2UQ?oc=5",
             "analyzed": true
-          }
-        ],
-        "col3": [
+          },
           {
             "id": "7c10fbb436",
             "region": "SOUTH EAST ASIA",
@@ -3303,6 +3322,27 @@ window.FM_DATA = {
             "source": "Singapore Business Review · Aug 28, 2026",
             "publisher": "Singapore Business Review",
             "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmYyVDN3MW9VejVEY1U4SjdkeUFPQUFXeDZCVFV3VzJITTAyam92U0IySWVfSVlUcWYyZGhMbWhGZ3BWNkJXanplRkp6U0Y5M0U4VHAxaUp1eHFJbDRUTkt2Tnd6UUtMT05VYW9WYjRiQlpFNXFHU0lpRjJ5bnFLVEx5TTJadVJGN0FyQUlCbHJaRHVkSXU4dXdhVnFIdWl2d2YzaHpac0ZsQXF4azRkaEdsNWdtM2FobmNfNw?oc=5",
+            "analyzed": false
+          }
+        ],
+        "ycWatch": [
+          {
+            "id": "c714739a2a",
+            "region": "SOUTH EAST ASIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Malaysia Turns Palm Oil Into Water-Free Cooling Liquid For Data Centres",
+            "insight": "Signal via SAYS — click to inspect source & wire context.",
+            "summary": "Reported by SAYS on Aug 13, 2026.",
+            "bullets": [
+              "Region & Wire: SOUTH EAST ASIA via SAYS (Aug 13, 2026)",
+              "Source excerpt: Reported by SAYS on Aug 13, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "SAYS · Aug 13, 2026",
+            "publisher": "SAYS",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94UGQ2cFA0R1BJbk1xWUE2LVZINGVGNHRKMC1SRGN4a3g3NGgtVHVqTjM5UHB0em1va2lPdXA4a1BWSEtORmw3d210MWtBbUxyUndHVVdmVmpydE9kTWt0V3VLenA4eTVmSkJUd2xTVmtxZw?oc=5",
             "analyzed": false
           },
           {
@@ -3323,45 +3363,24 @@ window.FM_DATA = {
             "publisher": "The Malaysian Reserve",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPekVnRGFoS0FBaGxpd1BRcV8tWXZ5cnVmQWJBV3dWYWdqUFBoWmdaRDdrWTJoSk1qRkxhdWdjQ0llNzdrdmRLNmY5WVdqR3dnNGlrMHlIQ3E4YmFDZ1JVTXJIMWdFLUM1NGFJYzZtQlBjRlEtM1VFWFZYQ2N2dUdqZWM3MjdaaThwMmc0UTRRQ2lzN1RtS3RmMXUya1FpTi11QkdkVUsxMkNFOFlxQU1KdkozaFlTQQ?oc=5",
             "analyzed": false
-          }
-        ],
-        "ycWatch": [
-          {
-            "id": "6ca80e3e2a",
-            "region": "SOUTH EAST ASIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Daikin deal to advance data centre cooling",
-            "insight": "Daikin strikes a strategic deal to expand its data centre cooling technology portfolio.",
-            "summary": "Reported by Cooling Post on May 12, 2026.",
-            "bullets": [
-              "HVAC major Daikin inked a deal aimed at advancing its data centre cooling offerings.",
-              "Global chiller OEMs are locking up thermal IP as commercial office HVAC growth slows.",
-              "MONEY: Dealmaking confirms data centres as the premier growth vertical for HVAC vendors."
-            ],
-            "source": "Cooling Post · May 12, 2026",
-            "publisher": "Cooling Post",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMVlwUTNUMkVkbTIzVm1XZHQzU0VpcmNYVXdVbmtKbFhUNWFZTFlfSm9jbmVGY2pkX0dDQnpzZUxsYWphTUxhbTdRNjIwbHJ1cV93VHh1VEc0NnNVaXVCWnVHZHNkYmdGbG04eGpUc2FDT1o5bFBsNHl1eEZmcVA5dlhsdG85UUU5anc?oc=5",
-            "analyzed": true
           },
           {
-            "id": "53f3580f2b",
+            "id": "7f5cd79d71",
             "region": "SOUTH EAST ASIA",
-            "signal": "ATTENTION",
-            "access": "locked",
+            "signal": "TAILWIND",
+            "access": "open",
             "kicker": "SOUTH EAST ASIA",
-            "title": "Powering AI sustainably: How S’pore platform is rethinking energy for the data centre age",
-            "insight": "Singapore energy platforms are re-architecting grid and facility power for sustainable AI loads.",
-            "summary": "Reported by The Straits Times on Mar 23, 2026.",
+            "title": "Synopsys joins Singapore tropical data centre testbed",
+            "insight": "Synopsys enters Singapore's tropical data centre testbed to validate high-temp cooling tech.",
+            "summary": "Reported by DataCenterNews Asia Pacific on Nov 10, 2026.",
             "bullets": [
-              "A Singapore platform is rethinking sustainable energy delivery for AI-era data centres.",
-              "Highlights tighter integration between grid renewables, storage, and facility load software.",
-              "ATTENTION: Energy orchestration is becoming core to mission-critical facility management."
+              "Chip-design software firm Synopsys joined Singapore's tropical data centre testbed program.",
+              "Adds physics-based simulation to live testbeds optimizing airflow and liquid cooling in humidity.",
+              "TAILWIND: Ecosystem testing de-risks next-gen thermal management before commercial rollout."
             ],
-            "source": "The Straits Times · Mar 23, 2026",
-            "publisher": "The Straits Times",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1hLTVEyNkZ3bUF6b25DTE44Z0FPVnlTWDZUVWxNQVpnbE5aYXY4NUVJX2NsdFg4TVlaNEplSDNOR01QYzc0dTRQZ2N6RHJuSlJQT3hfc3pQLVRYN3FXbWxwMVkwNDNxZ3NxeTZtbTRxVEhtLWtIWVNzRm8xNmFiLWdPSEpmQnBhUWVCNUlCLWVMOU84MUNURXlFZUlFWnRPOFJPWjNCS3ZOalYydnJn?oc=5",
+            "source": "DataCenterNews Asia Pacific · Nov 10, 2026",
+            "publisher": "DataCenterNews Asia Pacific",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUJIX3dOckl5X2hwZVFYV1pYNk56YzRtcU1ETDVXR0lmRlhkYXpKX0t3LUJ6blcxdzJaZkdiNV9uQ0JrbHg0ZXNnajU4S0tRcFJJS3VEY2J3SHAyc0RQNWRCRFg0UXRDTnc3eVhLbkk4YWNvYkRGYUo0NVBjYUlYMzlFYXNhUTRxdWZ6OGpHZW0?oc=5",
             "analyzed": true
           },
           {
@@ -3382,25 +3401,6 @@ window.FM_DATA = {
             "publisher": "hrtoday.in",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2RWQnpIWUR4aDFrUmx6RUtHTG1WVnU1eGYzLUY2R3g2ZTJvU2g5cDJzeG9RVUZZcjlrR3dJQmZtdndDREpuamFtSVNNMFJfQmdnTm1wVnlxMTUydmhiWnRRdVBGdWpNWWZmNTNDUkMyMFFVOFBrOW96a2NsS3phSkc3ampvZzQ?oc=5",
             "analyzed": false
-          },
-          {
-            "id": "70e9336298",
-            "region": "SOUTH EAST ASIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "C&W Services Singapore's Christopher Loh joins Savills Singapore as head of facilities management",
-            "insight": "Savills Singapore hires C&W Services veteran Christopher Loh to lead its FM business.",
-            "summary": "Reported by Yahoo Finance Singapore on Oct 22, 2026.",
-            "bullets": [
-              "Christopher Loh moved from C&W Services Singapore to head FM at Savills Singapore.",
-              "Senior leadership moves among Tier-1 CRE firms signal fierce competition for large IFM accounts.",
-              "ATTENTION: Watch Savills Singapore for refreshed FM delivery and tech vendor reviews."
-            ],
-            "source": "Yahoo Finance Singapore · Oct 22, 2026",
-            "publisher": "Yahoo Finance Singapore",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTJMQzRwQVpFOVQxaE5EWmlHMFdhSHBySlljNlpuSkRnS19CWmhxaDRucUJybzBkZHNsMXd1d1Qtc0VnNTU2M3RDWlhoenFaclBlb3dKcXRUdi1FbGs1RnNGcWJRRFF3cVg2RlJteDY1QkgtaVppdmg1d1BEcEdiUjZmYVgwNUl2V3hpYg?oc=5",
-            "analyzed": true
           }
         ]
       },
@@ -3408,25 +3408,65 @@ window.FM_DATA = {
         "title": "Field & Operator Pulse",
         "subtitle": "South East Asia · tailwinds, headwinds & what operators are doing",
         "lead": {
-          "id": "7501665423",
+          "id": "70e9336298",
           "region": "SOUTH EAST ASIA",
           "signal": "ATTENTION",
           "access": "open",
           "kicker": "SOUTH EAST ASIA",
-          "title": "Knight Frank's Nicholas Keong expands role to helm auction business; Christopher Loh joins Savills as facilities management head",
-          "insight": "Singapore CRE brokerages shuffle leadership, with Savills appointing a new FM head.",
-          "summary": "Reported by EdgeProp Singapore on Oct 22, 2026.",
+          "title": "C&W Services Singapore's Christopher Loh joins Savills Singapore as head of facilities management",
+          "insight": "Savills Singapore hires C&W Services veteran Christopher Loh to lead its FM business.",
+          "summary": "Reported by Yahoo Finance Singapore on Oct 22, 2026.",
           "bullets": [
-            "Knight Frank expanded Nicholas Keong's role while Savills tapped Christopher Loh to lead FM.",
-            "Executive transitions at major property consultancies often precede contract and tool refreshes.",
-            "ATTENTION: Account relationships in Singapore CRE-managed portfolios are actively shifting."
+            "Christopher Loh moved from C&W Services Singapore to head FM at Savills Singapore.",
+            "Senior leadership moves among Tier-1 CRE firms signal fierce competition for large IFM accounts.",
+            "ATTENTION: Watch Savills Singapore for refreshed FM delivery and tech vendor reviews."
           ],
-          "source": "EdgeProp Singapore · Oct 22, 2026",
-          "publisher": "EdgeProp Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1Ezd051NmhGc0MzcWxuX0ZucndBWmxWd1BmZkI4azJ2bjhLR2ZuVTNtVDJDVmlZMV9pWTF6MnAtX1hQWk1pWFF0cEpiV2pGM2s1N0JIcjQxa1I0bUxFUjZoTHN6a1EzQ3ZkNzRfcmZxZlhESnhTOHdOWGZPWUJmTktQY1BhWDFTUENmSWpjaWhvMHBMbGpyUEQ2SHNWNFhnSlk3QnpMaFlUMVlmZ2JZcmhfc0ZWZnRBSHN4eE5yTnBIOTNZM1h6SnB1RQ?oc=5",
+          "source": "Yahoo Finance Singapore · Oct 22, 2026",
+          "publisher": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYTJMQzRwQVpFOVQxaE5EWmlHMFdhSHBySlljNlpuSkRnS19CWmhxaDRucUJybzBkZHNsMXd1d1Qtc0VnNTU2M3RDWlhoenFaclBlb3dKcXRUdi1FbGs1RnNGcWJRRFF3cVg2RlJteDY1QkgtaVppdmg1d1BEcEdiUjZmYVgwNUl2V3hpYg?oc=5",
           "analyzed": true
         },
         "twoSub": [
+          {
+            "id": "7501665423",
+            "region": "SOUTH EAST ASIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "Knight Frank's Nicholas Keong expands role to helm auction business; Christopher Loh joins Savills as facilities management head",
+            "insight": "Singapore CRE brokerages shuffle leadership, with Savills appointing a new FM head.",
+            "summary": "Reported by EdgeProp Singapore on Oct 22, 2026.",
+            "bullets": [
+              "Knight Frank expanded Nicholas Keong's role while Savills tapped Christopher Loh to lead FM.",
+              "Executive transitions at major property consultancies often precede contract and tool refreshes.",
+              "ATTENTION: Account relationships in Singapore CRE-managed portfolios are actively shifting."
+            ],
+            "source": "EdgeProp Singapore · Oct 22, 2026",
+            "publisher": "EdgeProp Singapore",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1Ezd051NmhGc0MzcWxuX0ZucndBWmxWd1BmZkI4azJ2bjhLR2ZuVTNtVDJDVmlZMV9pWTF6MnAtX1hQWk1pWFF0cEpiV2pGM2s1N0JIcjQxa1I0bUxFUjZoTHN6a1EzQ3ZkNzRfcmZxZlhESnhTOHdOWGZPWUJmTktQY1BhWDFTUENmSWpjaWhvMHBMbGpyUEQ2SHNWNFhnSlk3QnpMaFlUMVlmZ2JZcmhfc0ZWZnRBSHN4eE5yTnBIOTNZM1h6SnB1RQ?oc=5",
+            "analyzed": true
+          },
+          {
+            "id": "5566b4c649",
+            "region": "SOUTH EAST ASIA",
+            "signal": "ATTENTION",
+            "access": "locked",
+            "kicker": "SOUTH EAST ASIA",
+            "title": "JLL commentary on JTC Quarterly Market Report 3Q2026",
+            "insight": "JLL's 3Q2026 JTC industrial review signals steady institutional demand for Singapore space.",
+            "summary": "Reported by JLL on Oct 22, 2026.",
+            "bullets": [
+              "JLL issued commentary analyzing Singapore's JTC 3Q2026 industrial property market report.",
+              "Industrial and business-park occupancy trends steer preventive maintenance and energy budgets.",
+              "ATTENTION: Monitor JTC industrial absorption as a leading indicator for SEA FM contracts."
+            ],
+            "source": "JLL · Oct 22, 2026",
+            "publisher": "JLL",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2NYdnhLbXdXeHIwVFQyVHZpWnh4RWR6VXdiZVJjRWFUeVRuSmNkaDlFWTRZVng4R1ZvWmw1Zzlfa0pkZ1pJRm5BUlZoMHFjQ3k0RFIycjNWSjc4WjRzTzlpZ0xlUnVlam5KOXdPRUdnN0VqZXNNZlcxS0NJaGt5R0lMazN2Q0dW?oc=5",
+            "analyzed": true
+          }
+        ],
+        "side": [
           {
             "id": "164bad68e7",
             "region": "SOUTH EAST ASIA",
@@ -3464,9 +3504,7 @@ window.FM_DATA = {
             "publisher": "facilities.economictimes.indiatimes.com",
             "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZm5zV2dKWjRHVVNNRFpKTjRKMGU4cEZyclRETUNZTEJ6ZWRWbUhtY1BqcWlCMVpUSE9YeXp5LUYzUFFZQVJDMHFpUC00V2JfSTV1YTBpM0xTeVBwZVVNeGNOUUdjTlV6WkNiZGFVTHJfUENTc1lRT1pza0hEamNyRm1nM2JSWEp0SXhDOVc1Z3lrS1JSRW1QYWNNV2U5YWtuNzVlOWpta01naWI5YXNuVkRGQm1DMVdoaWZHOUs5UlZGYlBZRkMwRmh0YzZEeUtHODNHRThGX0Rya2hpakJKV2t6dzU4bHZra1dvaDk5VVZIcVg0N3E2VWc0OEhXR0HSAYQCQVVfeXFMT2xuQ2Z6Z1JYRVJXZ09JT3VJeHR5Z21VNE1nU3NNc294NHhLd3BVZmp3emlEOXA0WFh3bTJMT1lEMGZjWlN6WUVUaGtKY0xacndoM0NIM0hnZUJVODNFM1lPNGRkcUFiWXlkd1owcjdtQndrY2JrR0ZPYmoyVG5td09fYllqcmlNVzZvQ1JfUzdkU1ZwRExkX0xlS01EUU1NMEgwN3Q5ZkN6UzJXYnljMWxOSzFBZzF0WGVLNVZJelVRMlRIMGFyVnZTeFJ2VEZLbmg5UUtmYmhyV2pJY2d3TXRPT0ZUUW9VUUQzUS1BOHYyUlJVcHY1Sk95UEtCV0hXdzNSNG0?oc=5",
             "analyzed": true
-          }
-        ],
-        "side": [
+          },
           {
             "id": "997e017386",
             "region": "SOUTH EAST ASIA",
@@ -3485,7 +3523,9 @@ window.FM_DATA = {
             "publisher": "Aboitiz Eyes",
             "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUU1wdkIxOXljOFBDOHQ3Yk1idUU0Y09XZE9SbXhjWWxKMkprN0t6cGRHOXBySUg3XzF1Vy1RV0NQR256d2FtOUdGVUNHeW1HaUN6aEl2QnlFRVFfZVBkSEtUcF9NT0xaMWJHYklNaGtVZmpEeXZhakEzUUgxSGI0VlBqS2hLRXl0cUYteVgyU0dTZHF5SFFHeEpDVUdpeV9seDBYX081QzN3LWxvRW1Qems1a2p2TkxRUHZ2UndDbmhySnFMTncxX2p0Mnd5RnBRMlhmMXVtNA?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "grid3": [
           {
             "id": "63ac6d043a",
             "region": "SOUTH EAST ASIA",
@@ -3523,27 +3563,6 @@ window.FM_DATA = {
             "publisher": "JLL",
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGxYZzE0Ry05cUFqT0IyMlRJOGU0eHYyNGJCVHpVNzZaUmhCVmZyR2txcmlEZjlkaTl3ZVJRUEt0X1N2QWRQTTlJM2RrWmcyTzRaY3E1dEo2YllXYkozTTVYclQxQ0FmMWhUVkhDMjhwT1c5R3pSamxzclJENFhLRHNqRGdjTC15MENaem16bXNBV1E?oc=5",
             "analyzed": true
-          }
-        ],
-        "grid3": [
-          {
-            "id": "f201f75906",
-            "region": "SOUTH EAST ASIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Freehold hilltop site with greater southern waterfront views launches at s$70 million",
-            "insight": "A S$70M Singapore freehold site launch highlights active capital deployment in prime land.",
-            "summary": "Reported by JLL on Jul 29, 2026.",
-            "bullets": [
-              "A freehold hilltop site near Singapore's Greater Southern Waterfront launched for S$70 million.",
-              "Redevelopment of prime freehold parcels feeds medium-term demand for smart building specs.",
-              "MONEY: Selective S$70M+ land transactions show steady investor appetite in Singapore."
-            ],
-            "source": "JLL · Jul 29, 2026",
-            "publisher": "JLL",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNFBqVnFheGllVi0tX3g5WWluOXk2UFhpREFzam5VMDZqaWlzWFBISTVVU1JwVXFudEEwb1lEa254eUZ6RG5WU1I5ZlVodkxQYnNzNDJMUVpqNUlSUG01X1M0aVAxU0FWamtFOW5FTGpzTktVaGhLZ3ZuMDJjR0NidlRTNGhDSmhUOGN1ZzFlWUNMd2Fm?oc=5",
-            "analyzed": true
           },
           {
             "id": "bc90bed557",
@@ -3563,25 +3582,6 @@ window.FM_DATA = {
             "publisher": "The Edge Singapore",
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNHVya0hFTmN4UGhtUklnV29jNzhJQVJpUlJNS1Jyd2JidzVIS20wYVFiV1lHX2FRYVFHdXE0aWUyLUU0NUFqdDJ1d1NZTFZhMnk3OExuc2RDNHRVcktUd0lFaFk0aGo4OE1PZmV1aktRV21xVklTbTBLQk15TWRLcmRrZ1EwdkhmNkJIMkc5ZDIyaEU2cWtzSGJ1UDNaNFgxc29MUWpTRWxyZFBsLXF1SG1sZTdUQUpqLXE2M1lLUzBwZzNQekhN?oc=5",
             "analyzed": true
-          },
-          {
-            "id": "f8e88d48bf",
-            "region": "SOUTH EAST ASIA",
-            "signal": "ATTENTION",
-            "access": "open",
-            "kicker": "SOUTH EAST ASIA",
-            "title": "Inside Vertiv's Manufacturing Expansion in Johor, Malaysia",
-            "insight": "Signal via Data Centre Magazine — click to inspect source & wire context.",
-            "summary": "Reported by Data Centre Magazine on Jul 2, 2026.",
-            "bullets": [
-              "Region & Wire: SOUTH EAST ASIA via Data Centre Magazine (Jul 2, 2026)",
-              "Source excerpt: Reported by Data Centre Magazine on Jul 2, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "Data Centre Magazine · Jul 2, 2026",
-            "publisher": "Data Centre Magazine",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnFyZF9ZVXdtSWw4NjBQZTN1RHN4VGowVXgtQS04V1paQ05ESmQ5amg2WFZZSnBlVEJtUUVOU3NtNHNqTUtUZUpsNjBWVS01bWtaZjdnclc1Znk5aE50VHRvZ0FFa2F4NjU0RU1WVGdRN201RlhTVmk0THYzR25hTWdrOGFBOHBHNV9EMkpyS09sYVM2OGlJ?oc=5",
-            "analyzed": false
           }
         ]
       },
@@ -4374,22 +4374,22 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
-            "id": "7c0e77ca83",
+            "id": "fc8d510791",
             "region": "INDIA",
             "signal": "ATTENTION",
             "access": "open",
             "kicker": "INDIA",
-            "title": "“The conversation is moving beyond cooling capacity”",
-            "insight": "Signal via Manufacturing Today India — click to inspect source & wire context.",
-            "summary": "Reported by Manufacturing Today India on Nov 13, 2026.",
+            "title": "AI is changing what APAC occupiers want from FM outsourcing",
+            "insight": "Signal via JLL — click to inspect source & wire context.",
+            "summary": "Reported by JLL on Dec 14, 2026.",
             "bullets": [
-              "Region & Wire: INDIA via Manufacturing Today India (Nov 13, 2026)",
-              "Source excerpt: Reported by Manufacturing Today India on Nov 13, 2026.",
+              "Region & Wire: INDIA via JLL (Dec 14, 2026)",
+              "Source excerpt: Reported by JLL on Dec 14, 2026.",
               "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "Manufacturing Today India · Nov 13, 2026",
-            "publisher": "Manufacturing Today India",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPelRocnhhVU50alEtcHhPS0NpYVl1bWNNYm1qVkFhLXZKVG5FMnBDQkpCcGZUaUlnRUFvUEFvOWg5ckthOWtCOVhaZF9zZ21jX05hWHhYSUN0U3FXeUZTaFNwSEVCNEdsWjAyVFZNYWlyQ1lKMWswbVIyUW9VSXNQdDg1blQ1b0syZTNCSjlCSXh6YzhR?oc=5",
+            "source": "JLL · Dec 14, 2026",
+            "publisher": "JLL",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVpMa29JMktMUFQtQ08zMjZmcm56bXVBblBZWVBiYmFGWjE2QW5aZGpwX0wtYXpqS3k4VEhVMXFVZ3lTVG44X1JuQzEzQy1WS2dOZTdJSVJXeUlEZ0M0S0RIaTdqci1OM3dWcmlYc0xROW5iUXIwRFFqNFo0VTNUREkxcEM4Umd3cVpRSENFYjdzcFdyc3ExR1Zn?oc=5",
             "analyzed": false
           },
           {
@@ -4453,28 +4453,6 @@ window.FM_DATA = {
             "analyzed": true
           },
           {
-            "id": "b692daa38c",
-            "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "locked",
-            "kicker": "INDIA",
-            "title": "Subros shares surge 10% after securing Rs 1,225 crore HVAC supply order from Maruti Suzuki",
-            "insight": "Signal via The Economic Times — click to inspect source & wire context.",
-            "summary": "Reported by The Economic Times on Oct 28, 2026.",
-            "bullets": [
-              "Region & Wire: INDIA via The Economic Times (Oct 28, 2026)",
-              "Source excerpt: Reported by The Economic Times on Oct 28, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
-            ],
-            "source": "The Economic Times · Oct 28, 2026",
-            "publisher": "The Economic Times",
-            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ3U5cGUyVFdSN2huLVhGSDZ2UzZ3cE5GdGJ6em1ickdxV3BGazhPUGsyMVc0UU9uQ2JhVXppYmdUaHJUcFZ6eG0ya3h2Y2JCTEZGZEtHd0R5UnFWaWdkbVo5MnRJaFZ1VzJ4alY1b3RwdW5TWmhJMGVXSnp6UGVrTXlFMzZMNDdac01MVlpNa0E5ZlVBTVVWSjVPaktnM3dyNE9Scy1LNWVYalFNSEN5U0RnUUM2ZXVLVWxMdW9URVMtc2lXYmtRVHpNSHVlSEh1NHV5MVM1RmZKUDJrUmt1TXFfRXc3RG45SXp6RzdpYmFUTkRY0gH6AUFVX3lxTFBJT19GN2ZGeHM0Nk5JNk9LcnJ3bThEdXhUMWJpTFlBVWFtRW9taFVVMW5uSVFfSmZzVm1xMDFoVnI4WENsV2ZES3JFUWVyTlR0THZMUG5iRC1QRkotQjVlS2w5MEhURU56bjlTR01WWm9kS1M2NU1EUUNBTnd1WGNxaUx3aUhnci15U0xTQlY4eGl1NEt6VXF0T0FXdkpEOEdPa0c3QktIZ3hDYVdiZ2dOaXU5RG5td2xmRmsxaEl5cnl4X3Z0azRkd0h4dUNUYnY1Mmx4emtWWGRFUWdpWjRIQWszT2xOQlNxTDhsRWxuMEV0eTlUVmxfcmc?oc=5",
-            "analyzed": false
-          }
-        ],
-        "rightHeader": "INDIA · BUILDINGS & OPS",
-        "rightList": [
-          {
             "id": "5b7f756c3a",
             "region": "INDIA",
             "signal": "TAILWIND",
@@ -4492,7 +4470,10 @@ window.FM_DATA = {
             "publisher": "Property Portal Watch",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWZ1bElvZ0dqU3MxS2ZHRXV0VHVNUUVjM2Jma0RDYW5yZWQtMllRRmJPZHkwVllBSWExcGo2bVhxbDNqVVNybVNUQm9hNW5rdkF2TWdrdkJjUUlMc0Y4MUpJMDI0R29YTjQ0bFVSa3NLdktQWlNxXzh0N3ZJaEdKVDYyeVdVQ1N6UVJKN0hpbDI4S014MHlQNXJjTTJSRURFbmFITGdJbXlYd2lmQ2RCNWE0dktGd2hR?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "rightHeader": "INDIA · BUILDINGS & OPS",
+        "rightList": [
           {
             "id": "eff3d534a6",
             "region": "INDIA",
@@ -4549,6 +4530,25 @@ window.FM_DATA = {
             "publisher": "The Times of India",
             "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMUx4WXRTRjZwNFg5M2F4RjBnS0kzSDJsMTliZTAtc1BnM1dLYlBTbkJpaENCSE5PQkljRFR1MWltbmFHMEh4YnJzUThHNjlhb0lrUV92NXVqeFR5c0dxWU5Xa01LYmhVZVlyeTZPQnR0dHlRdWNKTVQzckl2bjBWRFNLNWsteVhaeHhDNVdGMUozU1Bjd2J2MlZxRTZ5bkdXVURnNFBRQV9Bem5MYjFxaEowa2NXYlBLT3BnR2hiLXFBWi1oVjhiSjVfNmJRY2k1WW9GN1g5TUFpTGxoeGJ5SXk0emx0Mi1SeW9YQzl2ZGNZM3paM2p6VThaTjlkTVRiRzlCbFhIUlAzbVM0OTNtaDRaYV9NcENL0gGeAkFVX3lxTFAxQmg1ZXBIVVd4MTR4aV9ESVFpakpwZGdFbzFsejdBdFhjLXpMbGJBMUh0c05hTjZKUHp0eUY4RHo2ZXhVRTdfay1wTktQOF9QLVZaWjlMdm80S3JtdEMxLUpCdkVjbk5NelBKQ2NMX21lVGN2VUszQU53Q2ViSUtNdGp6ZWt1UFdISXlXTEhYdlhSZjJwdjRSUWdVYUZBbnVfLXEyVFd0bVMzbzZBcXVWclRXT1VUMnI0emlmVjBaV0JPa1lNWkpwVUtwV2pURVNkN0JFVzBHS3NhMVJZZVhBNnB4WFhYbEw0b05halZfNTJnZ0pFS3BNM2FhVnpyY0RYR2hFSUcxY0RSQmJwSnJURmI2VW13RW1DN01CX2c?oc=5",
             "analyzed": true
+          },
+          {
+            "id": "17a340bae8",
+            "region": "INDIA",
+            "signal": "ATTENTION",
+            "access": "open",
+            "kicker": "INDIA",
+            "title": "REA India lifts Aurum PropTech stake to 24.49% via share swap",
+            "insight": "Signal via Dealroom — click to inspect source & wire context.",
+            "summary": "Reported by Dealroom on Oct 1, 2026.",
+            "bullets": [
+              "Region & Wire: INDIA via Dealroom (Oct 1, 2026)",
+              "Source excerpt: Reported by Dealroom on Oct 1, 2026.",
+              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            ],
+            "source": "Dealroom · Oct 1, 2026",
+            "publisher": "Dealroom",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUc2VTRXOE1GLWNCNFZGcFBpbm9VU1dpUnB5aHN3NGIxZS1jczRfMXRBTGVsbEdGTWlDVkI4MEkxRUZfbmg1ME9KbmpyU2RzcGwzNXdVbTJNc3VrSVJTYU9MX3dsc1N0TU9JMDVGUWd0bkdBakoxcV9vZi1NYWF6d09BR2FMQlJZLV9yRkMyZUJyNXlIeGtnY3Bn?oc=5",
+            "analyzed": false
           }
         ]
       },
@@ -4556,44 +4556,25 @@ window.FM_DATA = {
         "title": "AI, Capital & Startups",
         "subtitle": "India · where money and technical attention are moving",
         "lead": {
-          "id": "17a340bae8",
+          "id": "bf010b3735",
           "region": "INDIA",
-          "signal": "ATTENTION",
+          "signal": "MONEY",
           "access": "open",
           "kicker": "INDIA",
-          "title": "REA India lifts Aurum PropTech stake to 24.49% via share swap",
-          "insight": "Signal via Dealroom — click to inspect source & wire context.",
-          "summary": "Reported by Dealroom on Oct 1, 2026.",
+          "title": "Samsung Starts AI Data Centre Cooling Equipment Production In Pune",
+          "insight": "Samsung begins Pune production of AI data centre cooling gear to serve local hyperscalers.",
+          "summary": "Reported by Electronics For You BUSINESS on Sep 16, 2026.",
           "bullets": [
-            "Region & Wire: INDIA via Dealroom (Oct 1, 2026)",
-            "Source excerpt: Reported by Dealroom on Oct 1, 2026.",
-            "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+            "Samsung commenced manufacturing AI data centre cooling equipment at its Pune facility.",
+            "Localized production cuts import lead times for India's surging AI server infrastructure.",
+            "MONEY: Capex deployed into local manufacturing locks in domestic data centre cooling supply."
           ],
-          "source": "Dealroom · Oct 1, 2026",
-          "publisher": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUc2VTRXOE1GLWNCNFZGcFBpbm9VU1dpUnB5aHN3NGIxZS1jczRfMXRBTGVsbEdGTWlDVkI4MEkxRUZfbmg1ME9KbmpyU2RzcGwzNXdVbTJNc3VrSVJTYU9MX3dsc1N0TU9JMDVGUWd0bkdBakoxcV9vZi1NYWF6d09BR2FMQlJZLV9yRkMyZUJyNXlIeGtnY3Bn?oc=5",
-          "analyzed": false
+          "source": "Electronics For You BUSINESS · Sep 16, 2026",
+          "publisher": "Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVRyN2ZDc1JSaE9jWjhDcE5SRFdYSXlMNWFNeTkzNFFsUmNoODNnaFBiejhWY0kyWVBjVi12VDgzNzBUSTVIa2R5enhLcFZPVzMyelRQNHYzdUtXZjF5VTNYcHpMTjExV3NpVkhfbDAxVFBhQ3BUTmc2SXJ3c25nZFhMTkFHMEVfSmxIeUhuck5lRl9heTRKQk1UT3pxdEdxMFFpZF9SWkVOV3BOeFB6bmtzV3lEUQ?oc=5",
+          "analyzed": true
         },
         "col2": [
-          {
-            "id": "bf010b3735",
-            "region": "INDIA",
-            "signal": "MONEY",
-            "access": "open",
-            "kicker": "INDIA",
-            "title": "Samsung Starts AI Data Centre Cooling Equipment Production In Pune",
-            "insight": "Samsung begins Pune production of AI data centre cooling gear to serve local hyperscalers.",
-            "summary": "Reported by Electronics For You BUSINESS on Sep 16, 2026.",
-            "bullets": [
-              "Samsung commenced manufacturing AI data centre cooling equipment at its Pune facility.",
-              "Localized production cuts import lead times for India's surging AI server infrastructure.",
-              "MONEY: Capex deployed into local manufacturing locks in domestic data centre cooling supply."
-            ],
-            "source": "Electronics For You BUSINESS · Sep 16, 2026",
-            "publisher": "Electronics For You BUSINESS",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVRyN2ZDc1JSaE9jWjhDcE5SRFdYSXlMNWFNeTkzNFFsUmNoODNnaFBiejhWY0kyWVBjVi12VDgzNzBUSTVIa2R5enhLcFZPVzMyelRQNHYzdUtXZjF5VTNYcHpMTjExV3NpVkhfbDAxVFBhQ3BUTmc2SXJ3c25nZFhMTkFHMEVfSmxIeUhuck5lRl9heTRKQk1UT3pxdEdxMFFpZF9SWkVOV3BOeFB6bmtzV3lEUQ?oc=5",
-            "analyzed": true
-          },
           {
             "id": "b5c7521009",
             "region": "INDIA",
@@ -4612,9 +4593,7 @@ window.FM_DATA = {
             "publisher": "매일경제",
             "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00U3cxUWVJUVRlQmp1aEpFYkZtVHBrYjk0NTJiN0NIem1HZ3ZyeHlFRTBVVzM3QVNUbzFNRXFYMUNCaEpYb1NGQ3lSYTNYRWxNMmpMVHVPYw?oc=5",
             "analyzed": true
-          }
-        ],
-        "col3": [
+          },
           {
             "id": "5e5cf1f737",
             "region": "INDIA",
@@ -4633,7 +4612,9 @@ window.FM_DATA = {
             "publisher": "The Korea Herald",
             "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRZHhYdDd5TnZCVzNzMldTZkVWZmtDSHdjYkhaM2k4YUhhdGgtRkpvd29qT0JPUW9kMUxMbjMzTjVpNVd6b2k3Z2lWU2Q3UkIyeFJ4MnA4TQ?oc=5",
             "analyzed": true
-          },
+          }
+        ],
+        "col3": [
           {
             "id": "ed3eb716fa",
             "region": "INDIA",
@@ -4652,9 +4633,7 @@ window.FM_DATA = {
             "publisher": "samsung.com",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdTEwOTVJVS1uTVVIX0l1V2pab3JrWFUyYm45alFVRzcwTzI1STVxaWNSWEJBSGphcTVzeHRHSHJKSHVJSDdwZjV2ZEd5ejFXSDFndWZpSl93ejRQTmwyR2lPcnZGYTVNbktzVUY5REVkdzIxcUkxN09qaWtpREM5bUtpa2FZNUhqa3FIRUJzaHJXYnlaVWZxQ1MwQVJ0WTdRUWtPMjZaMlkwWC14WXdzSGlHUG5qTG51OUxFeVNRYTV1Tksy?oc=5",
             "analyzed": true
-          }
-        ],
-        "ycWatch": [
+          },
           {
             "id": "296ecd7be8",
             "region": "INDIA",
@@ -4673,6 +4652,27 @@ window.FM_DATA = {
             "publisher": "Moneycontrol.com",
             "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWW9Fc2FPaFoxZ2VUcmk5VmhuOERmS3JDQVNld19FcW5OazgzSnJNRWREX0NnWTlnMXpRUzcyYmhMa1RzU0dpZjVHRDlvM0VlYzZpUU84aDZaUThUcDZMbUI5MTRhNXlhV0RVSW50T3h2TFFqUm1xdG5IdWxwNnZFOVdGaWJHVzViSklqLVBrTEU3eUFnZWxYUG1OOTlvVjhxbWVTOWlrYUVpeDZSeU5PZFdlZ3lXazk3SGFXbkN3aDFxMERDUDA4c2lIX0xRUVRwTE9tYm9SWlFsTHBWbUt6cHQya01lZlHSAewBQVVfeXFMUEJyUVFLcWFORFIwZmVEam9sQ2dOTjdXaVM5WGN0NklnN0YtMEFPZU5TTF9YWlRDUWd5RmR2RHMxUGU4ZFBHa1NfQjBKaEpuMFRFOE8wZnBYMXJvUWYyZkQydUJHTGVuZGlxa3paWFEwQVhWVUhxejBCNGRzY25NbDZVcXYxem1mbmFobl81SDJTSTR0UnZEbXFXSWNKalZqenFqMDR0WUU3NDdhcDkxRHd2UjA2UzN1clIyRmdUWDJ0SFpiYmZZN1I5cGFndVllZXVOclpVbXduM1l6X0d1VlNIUTdFMmQ0WVBHTlM?oc=5",
             "analyzed": false
+          }
+        ],
+        "ycWatch": [
+          {
+            "id": "7b330a6f9e",
+            "region": "INDIA",
+            "signal": "ACTION",
+            "access": "open",
+            "kicker": "INDIA",
+            "title": "Hitachi opens AI-powered BuilMirai hub in India",
+            "insight": "Hitachi launches an AI-powered BuilMirai hub in India to localize smart building software.",
+            "summary": "Reported by Manufacturing Today India on Jul 22, 2026.",
+            "bullets": [
+              "Hitachi opened an India hub for BuilMirai, its AI-powered smart building management platform.",
+              "Brings cloud BMS analytics, energy optimization, and elevator integration to Indian estates.",
+              "ACTION: FM software teams face direct competition from Hitachi's integrated AI building hub."
+            ],
+            "source": "Manufacturing Today India · Jul 22, 2026",
+            "publisher": "Manufacturing Today India",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Td2Q5cGZUUUM4S1FCZER6dGJXaWhXaXVuQlY3Z20tX0tBcGtHMWwzMEc1RFlBRmMxR1VCMGpDeU13REZ2a2V6MHFrbnFQU1Fqa0MyOHEyeWR1d3d5REs2Wm9LMldQMzZwVXNVQmVUNkVQUlFQQmMzN3dvajJWZms?oc=5",
+            "analyzed": true
           },
           {
             "id": "ea9aa9b2b5",
@@ -4713,23 +4713,23 @@ window.FM_DATA = {
             "analyzed": false
           },
           {
-            "id": "a87865898b",
+            "id": "ddaa4f5b9b",
             "region": "INDIA",
-            "signal": "ATTENTION",
-            "access": "open",
+            "signal": "TAILWIND",
+            "access": "locked",
             "kicker": "INDIA",
-            "title": "Aurum Proptech acquires Housing.com for ₹458 cr, eyes AI integration",
-            "insight": "Signal via Business Standard — click to inspect source & wire context.",
-            "summary": "Reported by Business Standard on Jul 16, 2026.",
+            "title": "LG sees India retaining top spot in global AC sales volume as cooling demand gathers pace",
+            "insight": "LG expects India to remain #1 globally in AC volume as structural cooling demand surges.",
+            "summary": "Reported by Fortune India on Jun 15, 2026.",
             "bullets": [
-              "Region & Wire: INDIA via Business Standard (Jul 16, 2026)",
-              "Source excerpt: Reported by Business Standard on Jul 16, 2026.",
-              "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
+              "LG forecasts India will keep the top global spot in AC sales volume amid rising cooling demand.",
+              "Massive installed HVAC base creates recurring demand for servicing, energy tech, and PM contracts.",
+              "TAILWIND: Secular cooling growth underpins multi-year HVAC maintenance volume in India."
             ],
-            "source": "Business Standard · Jul 16, 2026",
-            "publisher": "Business Standard",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY21aMm1NNm1ydE1aMHVhaWM4XzRyVVF5TXc3cjQ0VzNucmI3R0VhYlU1SHlYZmlLSFFSQUxHM1lEUGx2WnFuMVU0YVBqMnpyazJPOUFMbWZfNEpxMXo4WFpmYV9Ic2VIa0JsTkxKaktNSW9EWktYR1FzeTIxajU5THV0bXBxVlN4OWl0aTd4OHQ3clBWSGpVNmwtTnI1SkZoMmJYbkltSkdXOTlhbHlIRFl5YW1LVHdWZDhHeEhVNlk3RHU2WXh0Yy15LWnSAdIBQVVfeXFMUERCWW1oczRTdlFPYzloX3pfSDIxOEhYWi1ObDNOeFZ4VWFESnFIb0gwTGdxSjhxMVZEanZMeEY1ZU9nVTVrQXpGV28tUFFhaFY0QzRsYXVhamtjeFpWQVBOSHFqb3pyOE1TZURRX29oUU9KcVZNTm1DdFlCUVh4dW5SZXVGZnNydVZuSmRJY04wNy1zSS1mV2lwR1dfaFJLLXFQYW5MRlltWXRnSHNsRUVsRGw2T2VZWkI2aV9xQjRaejN3TEJMU08xeGVxZmNlNVRB?oc=5",
-            "analyzed": false
+            "source": "Fortune India · Jun 15, 2026",
+            "publisher": "Fortune India",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM3RYRHc5V2l3YVN4S3Z4dlZjX29MZ1pwWWVJbTBpWXZVZk9PVTBKY3R4M1JkWEwtU0sySnpza3ZxVGFvOC1pV0ZyVW5VekZCYUZuT1Uta2lpdnZuZFh6Uk4wcVY3ZklqWllkSk9WSENlX2theW1vQUppZ0twQ2xLSlhxb1RRQmhmeDdtZXZlV3FBMlNiU3ozaEVsX243aDM5SjNsX1RxZ3ZSMjF3UlBmV0RVVkF4Q1IwdmRHMWc5R3dxR3UwdE9wSFFweUQ2eVJLVDZXcXNvV0dBOFlNUDFnS0o4a2FKVmfSAfQBQVVfeXFMT0xTeS1XUkFiQ3VMVnVzYzFtX2p4dEpKa3V2NG8wV2lhaDRqNjFRUzJ3UTdNMVdiSElMYkpncFhmc3IyTEZBZnFyTW9HRDhKSDRGLUdmRDByQXBKVHl5aDJMcEtnc3Qtb0VJeDU4UFNDOWtaRkNoZEpmeG82c1V0cnY2ZnE2Uzd0MzlMX0VyTDE1ejFBTm5pdk9QVVU5ZFMtQzZCcVQ4X1ZFVHJGcEVfOXNjNUR3cDVJTk1wR1VqM0k0dDQzZUJ5M3FiNnlNZ2xBSFdfc1JPb2J0Q2xodXRocndBUDZ5MUhZUUZjanhyVERxOTRubQ?oc=5",
+            "analyzed": true
           }
         ]
       },
@@ -4757,22 +4757,22 @@ window.FM_DATA = {
         },
         "twoSub": [
           {
-            "id": "45e3c19e67",
+            "id": "020e6cab6d",
             "region": "INDIA",
-            "signal": "ATTENTION",
+            "signal": "TAILWIND",
             "access": "open",
             "kicker": "INDIA",
-            "title": "Samsung completes new HVAC manufacturing facility in India",
-            "insight": "Signal via The Korea Times — click to inspect source & wire context.",
-            "summary": "Reported by The Korea Times on Aug 13, 2026.",
+            "title": "HVAC industry expresses optimism despite energy, raw material cost rise concerns",
+            "insight": "Signal via The Hindu — click to inspect source & wire context.",
+            "summary": "Reported by The Hindu on Mar 12, 2026.",
             "bullets": [
-              "Region & Wire: INDIA via The Korea Times (Aug 13, 2026)",
-              "Source excerpt: Reported by The Korea Times on Aug 13, 2026.",
+              "Region & Wire: INDIA via The Hindu (Mar 12, 2026)",
+              "Source excerpt: Reported by The Hindu on Mar 12, 2026.",
               "Run local fm-radar in Antigravity to synthesize deeper operator takeaways for newly arrived wire items."
             ],
-            "source": "The Korea Times · Aug 13, 2026",
-            "publisher": "The Korea Times",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTZjZ2NSLXdTR1lBd0FFYkFqTHFBSUtWM1NZZGR5YlBYMlFhMEx0OEtGQVNNVEl0bmVBdEsxWTZwS1RkanZubFZmUS1kTU9XbVh6N3FGMVhlMXVSSGJ1R1JuMlhZdkwxeXFRWXdMWDFUeWJVT1IzSEFRMVlzLUJXeGV5MVl5bGJPd01qaDNIRnZjMEYwYnJ2V1o3cC1WMm1SM0lWUVFZUm51aFhjNVJ5Vlk1bVRFZ9IBuwFBVV95cUxQM1dDaGZ5RFFoU1ZFVGhHcVgyYkp5b1JXcDU3WWFWeWwzVVZCVTd2bzJZd3BxUEVXamlDMHFaNnR5Qml4WldXQXBva0hZRmZWNDVtdFFUQ19ITG1EdkRvcnNrSWdsX2tHVU9lTG1Rdi1VeGxQS0Y1WGUxNng2NEhOMjl0TklhM2dYeEtkbVdrTU5QeE95UnUtdW1LNnRFanZTQTA4RzRIdm1EdzlnVkVTOW1CcmV4NGNDZjl3?oc=5",
+            "source": "The Hindu · Mar 12, 2026",
+            "publisher": "The Hindu",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSGdkVG1nMkhxUzNqcFgzUXhsNk5IM0xBWkJVbE9ZN0ZReU5pbmhXX1k1cXlQR1hiRVpGZ2JjUXJlMFFiSDBxMzh5VWZjN3VjOHROZmpjYjJPRG9jLVh1M2lBY0J6N1RFNXRDZWw3LUVEWFhpcmdvYmRXU0Q3d1VLR2YxNjluZEdQYjhvYzZLaVEwa0RSSURfWEJjTnpTeVhnVDdXby00MklwbXBKaEs3cURrbTRDWHlkdG1ocU5OenNqa29DVkhJdTdDRnB5d9IB1AFBVV95cUxNVURHUWRwQ1VSbjdDc1ZhX0UwSlYtOVA5QlBPUGdsTmNlRnZPLWJqZ2VVeWl5WE9ZaGU4WGxNOHgzUzdtbmFBVjBuNElIMEJ5NFhVdy0tcVJacGV4S21rZzlEODdROHZ2VGpkRmduSTV5VUw1eG5ZZ3VXb3pfcDZ4YXUtV2lSRkd6RXhHQmVfVl9VdTdoMTdJc2lRYXBKX18tWnhxS3Y3Wm0wX3lWRHRpVWFIb01wXzFUS1ZkVzA5bkJ2V1VRQjNrOFBHQ1hocFpockJDQg?oc=5",
             "analyzed": false
           },
           {
